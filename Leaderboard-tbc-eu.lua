@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-11-28 03:59 PM.
+-- Region tbc-eu, season 3, read 2026-11-28 04:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-11-28 03:59 PM",
-	checkedEpoch = 1795899542,
+	checked = "2026-11-28 04:59 PM",
+	checkedEpoch = 1795903142,
 	snapshot = "2026-11-28 20:14",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1474 -- the API stops here, short of the cutoff
@@ -369,10 +369,10 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=330, name="Azularg", realm="spineshatter", rating=2365, won=54, lost=20, faction="ALLIANCE", dr=0, dk=-2 },
 		{ rank=330, name="Bansuri", realm="spineshatter", rating=2365, won=207, lost=182, faction="HORDE", mr=2378, dr=0, dk=-2 },
 		{ rank=330, name="Wando", realm="spineshatter", rating=2365, won=95, lost=77, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=333, name="Lexingtón", realm="spineshatter", rating=2362, won=272, lost=204, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=333, name="Nupnupzer", realm="spineshatter", rating=2362, won=60, lost=39, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=335, name="Ilovejade", realm="spineshatter", rating=2361, won=640, lost=537, faction="ALLIANCE", mr=2516, dr=-23, dk=43 },
-		{ rank=335, name="Invinciblexx", realm="spineshatter", rating=2361, won=481, lost=413, faction="ALLIANCE", mr=2516, dr=-23, dk=43 },
+		{ rank=333, name="Ilovejade", realm="spineshatter", rating=2363, won=641, lost=537, faction="ALLIANCE", mr=2516, dr=-21, dk=41 },
+		{ rank=334, name="Lexingtón", realm="spineshatter", rating=2362, won=272, lost=204, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=334, name="Nupnupzer", realm="spineshatter", rating=2362, won=60, lost=39, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=336, name="Invinciblexx", realm="spineshatter", rating=2361, won=481, lost=413, faction="ALLIANCE", mr=2516, dr=-23, dk=44 },
 		{ rank=337, name="Boxxiye", realm="spineshatter", rating=2360, won=1479, lost=1338, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=337, name="Elmatadör", realm="spineshatter", rating=2360, won=151, lost=137, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=339, name="Màlte", realm="spineshatter", rating=2359, won=192, lost=112, faction="ALLIANCE", mr=2368, dr=0, dk=0 },
