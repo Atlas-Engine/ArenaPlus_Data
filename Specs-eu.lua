@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5366 characters, read 2026-11-28 03:00 PM.
+-- Region eu, 5367 characters, read 2026-11-28 04:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -618,6 +618,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["brywen-shekzeer"]=11,
 	["bs-mirage-raceway"]=20,
 	["bsød-mirage-raceway"]=30,
+	["btix-shekzeer"]=20,
 	["bûbblebärbel-everlook"]=11,
 	["bubblebêé-everlook"]=11,
 	["bubblegmz-mirage-raceway"]=11,
@@ -5749,6 +5750,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["brywen-shekzeer"]=24,
 	["bs-mirage-raceway"]=13,
 	["bsød-mirage-raceway"]=13,
+	["btix-shekzeer"]=4,
 	["bûbblebärbel-everlook"]=15,
 	["bubblebêé-everlook"]=5,
 	["bubblegmz-mirage-raceway"]=12,
@@ -6039,7 +6041,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["cyßerstar-shekzeer"]=21,
 	["czy-shekzeer"]=1,
 	["daçtera-shekzeer"]=7,
-	["daddylloyd-garalon"]=5,
+	["daddylloyd-garalon"]=30,
 	["daddysticks-garalon"]=7,
 	["dadsoldman-shekzeer"]=12,
 	["dadsoldmommy-shekzeer"]=12,

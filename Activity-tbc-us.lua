@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1795895913,
-	builtText = "2026-11-28 02:58 PM",
+	built = 1795899515,
+	builtText = "2026-11-28 03:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,30 +31,26 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 7, 2, 5, 720 },
-			["Jgwentwertj|dreamscythe"] = { 0, 5, -22, 641 },
-			["Pwnsaur|dreamscythe"] = { 0, 5, -25, 641 },
-			["Bbangzz|dreamscythe"] = { 2, 0, 19, 681 },
-			["Kasupi|nightslayer"] = { 2, 0, 9, 715 },
-			["Shikumunss|dreamscythe"] = { 2, 0, 19, 683 },
+			["Jgwentwertj|dreamscythe"] = { 0, 5, -22, 701 },
+			["Pwnsaur|dreamscythe"] = { 0, 5, -25, 701 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 19, 11, 2, 720 },
-			["Gzlol|dreamscythe"] = { 14, 10, 47, 821 },
-			["Shigekazu|nightslayer"] = { 14, 8, -17, 821 },
-			["Wílleh|nightslayer"] = { 14, 8, -17, 821 },
-			["Xczv|dreamscythe"] = { 11, 3, 24, 746 },
-			["Floridachico|nightslayer"] = { 3, 6, -1, 772 },
-			["Jgwentwertj|dreamscythe"] = { 0, 5, -22, 641 },
-			["Pwnsaur|dreamscythe"] = { 0, 5, -25, 641 },
-			["Coneily|nightslayer"] = { 0, 3, -18, 965 },
-			["Thundersháft|nightslayer"] = { 0, 3, -21, 957 },
-			["Bbangzz|dreamscythe"] = { 2, 0, 19, 681 },
-			["Clothfaté|nightslayer"] = { 2, 0, 14, 727 },
-			["Kasupi|nightslayer"] = { 2, 0, 9, 715 },
-			["Shikumunss|dreamscythe"] = { 2, 0, 19, 683 },
+			["Ryanin|dreamscythe"] = { 19, 11, 2, 780 },
+			["Gzlol|dreamscythe"] = { 14, 10, 47, 881 },
+			["Shigekazu|nightslayer"] = { 14, 8, -17, 881 },
+			["Wílleh|nightslayer"] = { 14, 8, -17, 881 },
+			["Xczv|dreamscythe"] = { 11, 3, 24, 806 },
+			["Floridachico|nightslayer"] = { 3, 6, -1, 832 },
+			["Jgwentwertj|dreamscythe"] = { 0, 5, -22, 701 },
+			["Pwnsaur|dreamscythe"] = { 0, 5, -25, 701 },
+			["Coneily|nightslayer"] = { 0, 3, -18, 1025 },
+			["Thundersháft|nightslayer"] = { 0, 3, -21, 1017 },
+			["Bbangzz|dreamscythe"] = { 2, 0, 19, 741 },
+			["Clothfaté|nightslayer"] = { 2, 0, 14, 787 },
+			["Kasupi|nightslayer"] = { 2, 0, 9, 775 },
+			["Shikumunss|dreamscythe"] = { 2, 0, 19, 743 },
 		},
 	},
 }
