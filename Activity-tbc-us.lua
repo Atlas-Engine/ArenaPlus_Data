@@ -20,33 +20,45 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1795906715,
-	builtText = "2026-11-28 05:58 PM",
+	built = 1795910314,
+	builtText = "2026-11-28 06:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Xczv|dreamscythe"] = { 4, 6, -51, 35 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Xczv|dreamscythe"] = { 4, 6, -51, 35 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
+		[1] = {
+			["Xczv|dreamscythe"] = { 4, 6, -51, 35 },
+		},
 	},
 	[12] = {  -- the last 12 hour(s)
+		[1] = {
+			["Xczv|dreamscythe"] = { 4, 6, -51, 35 },
+		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 19, 11, 2, 900 },
-			["Gzlol|dreamscythe"] = { 14, 10, 47, 1001 },
-			["Shigekazu|nightslayer"] = { 14, 8, -17, 1001 },
-			["Wílleh|nightslayer"] = { 14, 8, -17, 1001 },
-			["Xczv|dreamscythe"] = { 11, 3, 24, 926 },
-			["Floridachico|nightslayer"] = { 3, 6, -1, 952 },
-			["Jgwentwertj|dreamscythe"] = { 0, 5, -22, 821 },
-			["Pwnsaur|dreamscythe"] = { 0, 5, -25, 821 },
-			["Coneily|nightslayer"] = { 0, 3, -18, 1145 },
-			["Thundersháft|nightslayer"] = { 0, 3, -21, 1137 },
-			["Bbangzz|dreamscythe"] = { 2, 0, 19, 861 },
-			["Clothfaté|nightslayer"] = { 2, 0, 14, 907 },
-			["Kasupi|nightslayer"] = { 2, 0, 9, 895 },
-			["Shikumunss|dreamscythe"] = { 2, 0, 19, 863 },
+			["Ryanin|dreamscythe"] = { 19, 11, 2, 960 },
+			["Gzlol|dreamscythe"] = { 14, 10, 47, 1061 },
+			["Xczv|dreamscythe"] = { 15, 9, -27, 35 },
+			["Shigekazu|nightslayer"] = { 14, 8, -17, 1061 },
+			["Wílleh|nightslayer"] = { 14, 8, -17, 1061 },
+			["Floridachico|nightslayer"] = { 3, 6, -1, 1012 },
+			["Jgwentwertj|dreamscythe"] = { 0, 5, -22, 881 },
+			["Pwnsaur|dreamscythe"] = { 0, 5, -25, 881 },
+			["Coneily|nightslayer"] = { 0, 3, -18, 1205 },
+			["Thundersháft|nightslayer"] = { 0, 3, -21, 1197 },
+			["Bbangzz|dreamscythe"] = { 2, 0, 19, 921 },
+			["Clothfaté|nightslayer"] = { 2, 0, 14, 967 },
+			["Kasupi|nightslayer"] = { 2, 0, 9, 955 },
+			["Shikumunss|dreamscythe"] = { 2, 0, 19, 923 },
 		},
 	},
 }
