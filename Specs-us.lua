@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5207 characters, read 2026-11-29 12:59 PM.
+-- Region us, 5207 characters, read 2026-11-29 01:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6364,7 +6364,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["eggfooyoung-immerseus"]=4,
 	["eidottnawi-pagle"]=18,
 	["eikou-pagle"]=2,
-	["eixilddam-pagle"]=28,
+	["eixilddam-pagle"]=24,
 	["eka-raden"]=18,
 	["eladriel-pagle"]=0,
 	["elalin-pagle"]=5,
@@ -6388,7 +6388,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["eltoromu-nazgrim"]=5,
 	["elusivenes-raden"]=29,
 	["eluulttv-raden"]=10,
-	["eluveth-pagle"]=21,
+	["eluveth-pagle"]=9,
 	["elvius-raden"]=7,
 	["elyä-pagle"]=16,
 	["elyandris-raden"]=4,
@@ -8772,7 +8772,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["retmainxd-raden"]=18,
 	["rétpáladin-raden"]=16,
 	["retrostance-galakras"]=2,
-	["rettek-raden"]=8,
+	["rettek-raden"]=28,
 	["rettmonk-raden"]=4,
 	["revcole-raden"]=9,
 	["revènge-raden"]=7,
@@ -8821,7 +8821,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["rizzyx-raden"]=7,
 	["rjc-pagle"]=10,
 	["rjwbot-pagle"]=10,
-	["rmplol-raden"]=34,
+	["rmplol-raden"]=14,
 	["rngbullcrit-raden"]=7,
 	["ròach-galakras"]=14,
 	["roach-raden"]=14,
