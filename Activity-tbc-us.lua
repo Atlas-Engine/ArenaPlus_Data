@@ -20,37 +20,43 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1795982312,
-	builtText = "2026-11-29 02:58 PM",
+	built = 1795985914,
+	builtText = "2026-11-29 03:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Möxie|dreamscythe"] = { 0, 3, -25, 64 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
+		[1] = {
+			["Möxie|dreamscythe"] = { 0, 3, -25, 64 },
+		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Möxie|dreamscythe"] = { 9, 1, 34, 641 },
-			["Chankus|nightslayer"] = { 0, 1, -14, 641 },
+			["Möxie|dreamscythe"] = { 1, 3, -23, 64 },
+			["Chankus|nightslayer"] = { 0, 1, -14, 701 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 21, 12, -19, 921 },
-			["Notwzbx|dreamscythe"] = { 16, 10, 85, 1001 },
-			["Gzlol|dreamscythe"] = { 9, 15, -99, 821 },
-			["Möxie|dreamscythe"] = { 12, 4, 42, 641 },
-			["Allbirds|nightslayer"] = { 11, 1, 16, 775 },
-			["Pays|nightslayer"] = { 11, 1, 0, 778 },
-			["Xczv|dreamscythe"] = { 4, 6, -51, 1235 },
-			["Shigekazu|nightslayer"] = { 2, 6, -35, 772 },
-			["Wílleh|nightslayer"] = { 2, 6, -35, 772 },
-			["Belgas|nightslayer"] = { 6, 0, 27, 1118 },
-			["Nesq|nightslayer"] = { 6, 0, 26, 1120 },
-			["Kohhan|nightslayer"] = { 2, 0, 14, 974 },
-			["Tnyni|nightslayer"] = { 2, 0, 14, 976 },
-			["Chankus|nightslayer"] = { 0, 1, -14, 641 },
+			["Ryanin|dreamscythe"] = { 21, 12, -19, 981 },
+			["Notwzbx|dreamscythe"] = { 16, 10, 85, 1061 },
+			["Gzlol|dreamscythe"] = { 9, 15, -99, 881 },
+			["Möxie|dreamscythe"] = { 12, 7, 17, 64 },
+			["Allbirds|nightslayer"] = { 11, 1, 16, 835 },
+			["Pays|nightslayer"] = { 11, 1, 0, 838 },
+			["Xczv|dreamscythe"] = { 4, 6, -51, 1295 },
+			["Shigekazu|nightslayer"] = { 2, 6, -35, 832 },
+			["Wílleh|nightslayer"] = { 2, 6, -35, 832 },
+			["Belgas|nightslayer"] = { 6, 0, 27, 1178 },
+			["Nesq|nightslayer"] = { 6, 0, 26, 1180 },
+			["Kohhan|nightslayer"] = { 2, 0, 14, 1034 },
+			["Tnyni|nightslayer"] = { 2, 0, 14, 1037 },
+			["Chankus|nightslayer"] = { 0, 1, -14, 701 },
 		},
 	},
 }
