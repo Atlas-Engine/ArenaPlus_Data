@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5206 characters, read 2026-11-29 06:59 AM.
+-- Region us, 5207 characters, read 2026-11-29 07:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4418,6 +4418,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["thugabear-raden"]=41,
 	["thugfist-pagle"]=51,
 	["thuggx-pagle"]=51,
+	["thughero-raden"]=10,
 	["thugtar-raden"]=11,
 	["thùgx-pagle"]=21,
 	["thûgx-pagle"]=61,
@@ -5173,7 +5174,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["annoyinghunt-immerseus"]=20,
 	["anobi-pagle"]=13,
 	["ansou-raden"]=15,
-	["antartik-lei-shen"]=1,
+	["antartik-lei-shen"]=11,
 	["anthiel-pagle"]=12,
 	["anthrex-nazgrim"]=0,
 	["antics-pagle"]=10,
@@ -9598,6 +9599,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["thugabear-raden"]=17,
 	["thugfist-pagle"]=10,
 	["thuggx-pagle"]=1,
+	["thughero-raden"]=14,
 	["thugtar-raden"]=28,
 	["thùgx-pagle"]=22,
 	["thûgx-pagle"]=12,
