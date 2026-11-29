@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-11-28 09:59 PM.
+-- Region us, 5204 characters, read 2026-11-28 10:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2120,6 +2120,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["imgnomingit-pagle"]=70,
 	["imhardnow-raden"]=111,
 	["imissbrown-lei-shen"]=11,
+	["immutt-pagle"]=30,
 	["imnorun-raden"]=70,
 	["impaciente-raden"]=10,
 	["impack-raden"]=61,
@@ -7167,7 +7168,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["imgnomingit-pagle"]=6,
 	["imhardnow-raden"]=15,
 	["imissbrown-lei-shen"]=2,
-	["immutt-pagle"]=0,
+	["immutt-pagle"]=15,
 	["imnorun-raden"]=9,
 	["impaciente-raden"]=26,
 	["impack-raden"]=17,
@@ -7693,7 +7694,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["liveforeverr-pagle"]=5,
 	["livekirkly-raden"]=15,
 	["liverr-galakras"]=14,
-	["livingsteak-galakras"]=25,
+	["livingsteak-galakras"]=6,
 	["livlord-pagle"]=20,
 	["lixzos-nazgrim"]=18,
 	["liyarlena-raden"]=14,
@@ -8988,7 +8989,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["segwaymaster-pagle"]=7,
 	["seitanic-pagle"]=6,
 	["sekhmethy-pagle"]=0,
-	["sekyriu-pagle"]=17,
+	["sekyriu-pagle"]=5,
 	["selania-pagle"]=7,
 	["seleste-raden"]=9,
 	["selfplay-raden"]=0,
