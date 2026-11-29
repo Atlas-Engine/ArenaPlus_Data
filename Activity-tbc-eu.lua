@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1795964363,
-	builtText = "2026-11-29 09:59 AM",
+	built = 1795967961,
+	builtText = "2026-11-29 10:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,32 +30,29 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Пиноккио|anniversary"] = { 1, 0, 10, 715 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Ellilol|thunderstrike"] = { 24, 21, -40, 902 },
-			["Shadøwsfall|thunderstrike"] = { 24, 21, -40, 906 },
-			["Orcabrina|spineshatter"] = { 30, 14, 87, 745 },
-			["Sustanøn|spineshatter"] = { 30, 14, 83, 745 },
-			["Пиноккио|anniversary"] = { 16, 10, 14, 715 },
-			["Сократ|anniversary"] = { 16, 10, 14, 756 },
-			["Crymez|thunderstrike"] = { 11, 7, 12, 945 },
-			["Darcula|thunderstrike"] = { 11, 7, 12, 945 },
-			["Daisyqt|spineshatter"] = { 9, 7, 32, 765 },
-			["Bimbolo|spineshatter"] = { 8, 7, 23, 915 },
-			["Davedosx|spineshatter"] = { 7, 3, -5, 1008 },
-			["Milkywetspot|spineshatter"] = { 7, 3, 10, 1019 },
-			["Ilovejade|spineshatter"] = { 5, 2, -21, 1035 },
-			["Invinciblexx|spineshatter"] = { 5, 2, -21, 986 },
-			["Mblol|spineshatter"] = { 3, 4, 8, 1362 },
-			["Notagainqt|spineshatter"] = { 3, 4, 8, 1332 },
-			["Rli|spineshatter"] = { 6, 1, -12, 1099 },
-			["Summerjam|spineshatter"] = { 6, 1, -12, 1098 },
-			["Bonzilla|spineshatter"] = { 0, 1, -6, 1305 },
-			["Desecrætion|spineshatter"] = { 0, 1, -6, 1305 },
+			["Ellilol|thunderstrike"] = { 24, 21, -40, 962 },
+			["Shadøwsfall|thunderstrike"] = { 24, 21, -40, 966 },
+			["Orcabrina|spineshatter"] = { 30, 14, 87, 805 },
+			["Sustanøn|spineshatter"] = { 30, 14, 83, 805 },
+			["Пиноккио|anniversary"] = { 16, 10, 14, 775 },
+			["Сократ|anniversary"] = { 16, 10, 14, 816 },
+			["Crymez|thunderstrike"] = { 11, 7, 12, 1005 },
+			["Darcula|thunderstrike"] = { 11, 7, 12, 1005 },
+			["Daisyqt|spineshatter"] = { 9, 7, 32, 825 },
+			["Bimbolo|spineshatter"] = { 8, 7, 23, 975 },
+			["Davedosx|spineshatter"] = { 7, 3, -5, 1068 },
+			["Milkywetspot|spineshatter"] = { 7, 3, 10, 1079 },
+			["Ilovejade|spineshatter"] = { 5, 2, -21, 1095 },
+			["Invinciblexx|spineshatter"] = { 5, 2, -21, 1046 },
+			["Mblol|spineshatter"] = { 3, 4, 8, 1422 },
+			["Notagainqt|spineshatter"] = { 3, 4, 8, 1392 },
+			["Rli|spineshatter"] = { 6, 1, -12, 1159 },
+			["Summerjam|spineshatter"] = { 6, 1, -12, 1157 },
+			["Bonzilla|spineshatter"] = { 0, 1, -6, 1365 },
+			["Desecrætion|spineshatter"] = { 0, 1, -6, 1365 },
 		},
 	},
 }
