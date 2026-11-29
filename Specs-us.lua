@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-11-28 06:59 PM.
+-- Region us, 5204 characters, read 2026-11-28 07:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4090,7 +4090,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["sockemboper-pagle"]=10,
 	["södah-raden"]=41,
 	["sofeorr-pagle"]=40,
-	["sofí-pagle"]=11,
+	["sofí-pagle"]=10,
 	["softcat-raden"]=41,
 	["solaarflare-pagle"]=11,
 	["solarflaare-pagle"]=10,
@@ -5469,7 +5469,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["blacksclera-pagle"]=24,
 	["blacksiide-pagle"]=4,
 	["blackspades-pagle"]=26,
-	["bladvalery-nazgrim"]=32,
+	["bladvalery-nazgrim"]=2,
 	["blaggie-galakras"]=16,
 	["blaine-raden"]=1,
 	["blakemøre-raden"]=0,
@@ -5477,7 +5477,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["blameblade-pagle"]=2,
 	["blamelucky-pagle"]=6,
 	["blankis-raden"]=6,
-	["blankisa-raden"]=2,
+	["blankisa-raden"]=16,
 	["blapblapblap-lei-shen"]=3,
 	["blappo-nazgrim"]=5,
 	["blasébill-arugal-au"]=3,
