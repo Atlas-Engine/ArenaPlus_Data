@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5207 characters, read 2026-11-29 03:59 PM.
+-- Region us, 5208 characters, read 2026-11-29 04:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1693,6 +1693,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["geddon-raden"]=40,
 	["geebroni-pagle"]=10,
 	["gelania-pagle"]=41,
+	["gelonad-raden"]=11,
 	["genelron-lei-shen"]=10,
 	["gentleman-pagle"]=10,
 	["genuinely-raden"]=11,
@@ -6052,7 +6053,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["dedlyxo-pagle"]=9,
 	["deebonology-pagle"]=8,
 	["dèèdaniels-lei-shen"]=16,
-	["dêêdaniels-lei-shen"]=1,
+	["dêêdaniels-lei-shen"]=31,
 	["deedaniels-raden"]=29,
 	["deedanielss-lei-shen"]=5,
 	["deepwounds-raden"]=7,
@@ -6725,6 +6726,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["geddon-raden"]=17,
 	["geebroni-pagle"]=16,
 	["gelania-pagle"]=18,
+	["gelonad-raden"]=1,
 	["genelron-lei-shen"]=16,
 	["gentleman-pagle"]=6,
 	["genuinely-raden"]=1,
