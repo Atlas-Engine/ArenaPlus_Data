@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5371 characters, read 2026-11-29 12:00 PM.
+-- Region eu, 5372 characters, read 2026-11-29 01:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -629,6 +629,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["bubulockete-shekzeer"]=11,
 	["buddyholy-norushen"]=11,
 	["bugati-shekzeer"]=10,
+	["bulba-auberdine"]=21,
 	["bullencop-ook-ook"]=100,
 	["bullencoq-ook-ook"]=100,
 	["bullred-shekzeer"]=10,
@@ -3827,7 +3828,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["ßonnießlue-shekzeer"]=11,
 	["ßoss-everlook"]=11,
 	["ßøßép-shekzeer"]=11,
-	["ßráhmálølz-shekzeer"]=11,
 	["ßuckfiddy-shekzeer"]=31,
 	["ßvvz-everlook"]=30,
 	["ssydney-shekzeer"]=11,
@@ -3978,6 +3978,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["talisalia-everlook"]=11,
 	["tallaq-shekzeer"]=41,
 	["tallaque-shekzeer"]=41,
+	["tamr-auberdine"]=101,
 	["tankkicker-norushen"]=11,
 	["taopiepie-shekzeer"]=11,
 	["tarhya-everlook"]=31,
@@ -5050,7 +5051,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["Саммерфиннх-flamegor"]=41,
 	["Санекэ-flamegor"]=11,
 	["Санжик-flamegor"]=60,
-	["Санлолз-flamegor"]=50,
 	["Санястояк-flamegor"]=11,
 	["Саняюфс-flamegor"]=10,
 	["Сархан-flamegor"]=10,
@@ -5763,6 +5763,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["bubulockete-shekzeer"]=17,
 	["buddyholy-norushen"]=5,
 	["bugati-shekzeer"]=24,
+	["bulba-auberdine"]=1,
 	["bullencop-ook-ook"]=15,
 	["bullencoq-ook-ook"]=5,
 	["bullred-shekzeer"]=15,
@@ -9131,7 +9132,6 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ßonnießlue-shekzeer"]=9,
 	["ßoss-everlook"]=1,
 	["ßøßép-shekzeer"]=1,
-	["ßráhmálølz-shekzeer"]=4,
 	["ßuckfiddy-shekzeer"]=16,
 	["ßvvz-everlook"]=1,
 	["ssydney-shekzeer"]=26,
@@ -9290,6 +9290,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["talisalia-everlook"]=9,
 	["tallaq-shekzeer"]=11,
 	["tallaque-shekzeer"]=11,
+	["tamr-auberdine"]=9,
 	["tankerpiva-shekzeer"]=0,
 	["tankkicker-norushen"]=17,
 	["taopaípaí-auberdine"]=0,
@@ -10420,7 +10421,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["Саммерфиннх-flamegor"]=3,
 	["Санекэ-flamegor"]=1,
 	["Санжик-flamegor"]=3,
-	["Санлолз-flamegor"]=26,
+	["Санлолз-flamegor"]=0,
 	["Санястояк-flamegor"]=4,
 	["Саняюфс-flamegor"]=1,
 	["Сархан-flamegor"]=15,

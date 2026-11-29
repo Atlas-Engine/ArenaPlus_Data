@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9607 characters, read 2026-11-29 11:59 AM.
+-- Region tbc-eu, 9607 characters, read 2026-11-29 12:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -12631,7 +12631,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["grashokk-thunderstrike"]=13,
 	["gratitu-spineshatter"]=2,
 	["grausig-spineshatter"]=4,
-	["gravicius-thunderstrike"]=11,
+	["gravicius-thunderstrike"]=12,
 	["gravitypro-spineshatter"]=11,
 	["greåzy-spineshatter"]=5,
 	["greedyfox-spineshatter"]=2,
@@ -15828,7 +15828,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["pikkukamu-spineshatter"]=2,
 	["pikkuliha-spineshatter"]=5,
 	["pikkulusti-spineshatter"]=23,
-	["pikkup-spineshatter"]=8,
+	["pikkup-spineshatter"]=2,
 	["pikkusuili-spineshatter"]=2,
 	["piljak-spineshatter"]=8,
 	["pillarhug-spineshatter"]=2,
@@ -16816,7 +16816,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["setoo-spineshatter"]=11,
 	["settea-thunderstrike"]=10,
 	["setups-spineshatter"]=5,
-	["setupxd-spineshatter"]=8,
+	["setupxd-spineshatter"]=17,
 	["seventeen-spineshatter"]=9,
 	["severalx-spineshatter"]=2,
 	["seyaqt-spineshatter"]=24,
