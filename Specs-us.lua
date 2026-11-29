@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-11-29 12:59 AM.
+-- Region us, 5205 characters, read 2026-11-29 01:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3620,6 +3620,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["rellah-pagle"]=11,
 	["rellsx-nazgrim"]=60,
 	["relyt-pagle"]=100,
+	["relzo-nazgrim"]=21,
 	["rëmièl-pagle"]=101,
 	["remix-nazgrim"]=80,
 	["rendfury-pagle"]=10,
@@ -4430,7 +4431,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["tiamak-galakras"]=60,
 	["tiarussel-pagle"]=11,
 	["tictactoetem-nazgrim"]=21,
-	["tigrexwp-raden"]=10,
+	["tigrexwp-raden"]=11,
 	["tikky-raden"]=41,
 	["tilted-galakras"]=10,
 	["tiltedx-galakras"]=11,
@@ -8743,6 +8744,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["rellah-pagle"]=9,
 	["rellsx-nazgrim"]=16,
 	["relyt-pagle"]=14,
+	["relzo-nazgrim"]=3,
 	["rëmièl-pagle"]=16,
 	["remix-nazgrim"]=21,
 	["remytwotimes-pagle"]=0,
