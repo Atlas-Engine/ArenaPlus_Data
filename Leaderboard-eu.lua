@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-11-28 08:00 PM.
+-- Region eu, season 14, read 2026-11-28 09:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-11-28 08:00 PM",
-	checkedEpoch = 1795914014,
+	checked = "2026-11-28 09:00 PM",
+	checkedEpoch = 1795917606,
 	snapshot = "2026-11-28 23:13",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1048 -- the API stops here, short of the cutoff
@@ -65,21 +65,21 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=24, name="Fiftyzen", realm="everlook", rating=2760, won=126, lost=52, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=25, name="Cavitonnee", realm="everlook", rating=2756, won=137, lost=73, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=26, name="Squeezyxz", realm="shekzeer", rating=2751, won=99, lost=15, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=27, name="Aereus", realm="shekzeer", rating=2747, won=169, lost=97, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=27, name="Cavitas", realm="everlook", rating=2747, won=117, lost=39, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=29, name="Cavitaas", realm="ook-ook", rating=2743, won=143, lost=43, faction="HORDE", dr=0, dk=0 },
+		{ rank=27, name="Cavitaas", realm="ook-ook", rating=2748, won=148, lost=45, faction="HORDE", dr=5, dk=-2 },
+		{ rank=28, name="Aereus", realm="shekzeer", rating=2747, won=169, lost=97, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=28, name="Cavitas", realm="everlook", rating=2747, won=117, lost=39, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=30, name="Rofmagexy", realm="mirage-raceway", rating=2741, won=253, lost=126, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=30, name="Türtle", realm="garalon", rating=2741, won=90, lost=10, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=32, name="Királyfickó", realm="shekzeer", rating=2739, won=359, lost=198, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=33, name="Biggestegoeu", realm="shekzeer", rating=2735, won=334, lost=166, faction="ALLIANCE", mr=2745, dr=11, dk=-3 },
 		{ rank=33, name="Sixtyzen", realm="everlook", rating=2735, won=121, lost=36, faction="HORDE", dr=0, dk=0 },
-		{ rank=34, name="Biggestegoeu", realm="shekzeer", rating=2729, won=333, lost=166, faction="ALLIANCE", mr=2745, dr=5, dk=-2 },
-		{ rank=34, name="Madaurpapa", realm="shekzeer", rating=2729, won=153, lost=43, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=35, name="Madaurpapa", realm="shekzeer", rating=2729, won=153, lost=43, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=36, name="Jagerovich", realm="shekzeer", rating=2727, won=148, lost=75, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=37, name="Xuen", realm="everlook", rating=2724, won=116, lost=32, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=38, name="Luxzys", realm="shekzeer", rating=2722, won=264, lost=115, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=38, name="Wheelkick", realm="shekzeer", rating=2722, won=255, lost=142, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=40, name="Zemillion", realm="shekzeer", rating=2721, won=185, lost=56, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=41, name="Yhwatch", realm="shekzeer", rating=2719, won=243, lost=102, faction="ALLIANCE", mr=2739, dr=5, dk=-2 },
+		{ rank=37, name="Yhwatch", realm="shekzeer", rating=2726, won=244, lost=102, faction="ALLIANCE", mr=2739, dr=12, dk=-6 },
+		{ rank=38, name="Xuen", realm="everlook", rating=2724, won=116, lost=32, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=39, name="Luxzys", realm="shekzeer", rating=2722, won=264, lost=115, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=39, name="Wheelkick", realm="shekzeer", rating=2722, won=255, lost=142, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=41, name="Zemillion", realm="shekzeer", rating=2721, won=185, lost=56, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=42, name="Scvrecrow", realm="shekzeer", rating=2718, won=100, lost=34, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=43, name="Maxiwho", realm="shekzeer", rating=2717, won=79, lost=33, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=44, name="ßonnießlue", realm="shekzeer", rating=2711, won=402, lost=205, faction="ALLIANCE", mr=2816, dr=40, dk=-12 },
