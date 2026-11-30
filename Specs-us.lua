@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5207 characters, read 2026-11-30 01:59 AM.
+-- Region us, 5207 characters, read 2026-11-30 02:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1205,7 +1205,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["doontsx-pagle"]=11,
 	["doorsil-galakras"]=11,
 	["Ðøøzy-pagle"]=11,
-	["Ðøra-pagle"]=11,
+	["Ðøra-pagle"]=10,
 	["dorayeda-galakras"]=101,
 	["dorris-raden"]=41,
 	["dorrsil-galakras"]=60,
@@ -6217,7 +6217,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["doontsx-pagle"]=7,
 	["doorsil-galakras"]=29,
 	["Ðøøzy-pagle"]=25,
-	["Ðøra-pagle"]=24,
+	["Ðøra-pagle"]=28,
 	["dorayeda-galakras"]=10,
 	["dorris-raden"]=17,
 	["dorrsil-galakras"]=12,
@@ -8166,7 +8166,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nebubanana-raden"]=8,
 	["nebuboom-nazgrim"]=17,
 	["nebugrape-raden"]=8,
-	["nebupeach-nazgrim"]=8,
+	["nebupeach-nazgrim"]=28,
 	["nebuplum-raden"]=8,
 	["necris-galakras"]=6,
 	["necrodo-pagle"]=6,
@@ -8187,7 +8187,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nerdrage-raden"]=7,
 	["nerdslayer-raden"]=4,
 	["nergal-lei-shen"]=24,
-	["nerull-pagle"]=7,
+	["nerull-pagle"]=30,
 	["nerxxiz-raden"]=16,
 	["neshard-galakras"]=7,
 	["neterô-raden"]=4,
@@ -8415,7 +8415,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["oxzi-pagle"]=1,
 	["oy-pagle"]=1,
 	["oyo-pagle"]=1,
-	["pablosanchez-raden"]=21,
+	["pablosanchez-raden"]=9,
 	["paegar-raden"]=16,
 	["paeszera-nazgrim"]=7,
 	["pagbstabbin-galakras"]=34,
