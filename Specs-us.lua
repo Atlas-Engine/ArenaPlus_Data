@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5207 characters, read 2026-11-29 08:59 PM.
+-- Region us, 5207 characters, read 2026-11-29 09:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -155,7 +155,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["alecasawomen-raden"]=11,
 	["alejinha-raden"]=11,
 	["alejinho-raden"]=10,
-	["aleves-pagle"]=221,
+	["aleves-pagle"]=220,
 	["aléxandros-nazgrim"]=20,
 	["alexmateo-pagle"]=10,
 	["alexrrbb-raden"]=10,
@@ -5168,7 +5168,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["anikdote-raden"]=16,
 	["animalzx-lei-shen"]=17,
 	["anjurus-pagle"]=3,
-	["annatorius-pagle"]=32,
+	["annatorius-pagle"]=16,
 	["annecrawford-pagle"]=19,
 	["annikà-nazgrim"]=2,
 	["annoyinghunt-immerseus"]=20,
@@ -5224,7 +5224,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["armedknight-pagle"]=7,
 	["armisaél-nazgrim"]=23,
 	["aronm-pagle"]=2,
-	["aronuti-lei-shen"]=5,
+	["aronuti-lei-shen"]=17,
 	["arrowtwist-raden"]=3,
 	["artanissed-pagle"]=6,
 	["arteniss-raden"]=9,
@@ -6364,7 +6364,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["eggfooyoung-immerseus"]=4,
 	["eidottnawi-pagle"]=18,
 	["eikou-pagle"]=2,
-	["eixilddam-pagle"]=24,
+	["eixilddam-pagle"]=28,
 	["eka-raden"]=18,
 	["eladriel-pagle"]=0,
 	["elalin-pagle"]=5,
@@ -9494,7 +9494,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["takyto-nazgrim"]=16,
 	["talksíck-pagle"]=1,
 	["tamerac-raden"]=28,
-	["tamerak-raden"]=28,
+	["tamerak-raden"]=8,
 	["tamhee-immerseus"]=4,
 	["tammyjane-pagle"]=16,
 	["tamnar-immerseus"]=20,
