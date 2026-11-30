@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9607 characters, read 2026-11-29 07:59 PM.
+-- Region tbc-eu, 9607 characters, read 2026-11-29 08:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6620,6 +6620,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["rageslave-spineshatter"]=71,
 	["ragewl-spineshatter"]=50,
 	["ragexd-spineshatter"]=20,
+	["ragnarache-spineshatter"]=50,
 	["ragtar-spineshatter"]=50,
 	["ragtarx-spineshatter"]=50,
 	["rahelxøxø-spineshatter"]=41,
@@ -10131,7 +10132,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["bangtohereox-spineshatter"]=9,
 	["bangtoherex-spineshatter"]=13,
 	["bannedagane-spineshatter"]=5,
-	["bannedbyai-spineshatter"]=2,
+	["bannedbyai-spineshatter"]=17,
 	["bannedonmain-spineshatter"]=1,
 	["bannedpöv-spineshatter"]=9,
 	["banshewallah-spineshatter"]=17,
@@ -16192,7 +16193,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["rageslave-spineshatter"]=5,
 	["ragewl-spineshatter"]=18,
 	["ragexd-spineshatter"]=5,
-	["ragnarache-spineshatter"]=0,
+	["ragnarache-spineshatter"]=3,
 	["ragnih-spineshatter"]=0,
 	["ragtar-spineshatter"]=9,
 	["ragtarx-spineshatter"]=2,
