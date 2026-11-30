@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5372 characters, read 2026-11-29 06:00 PM.
+-- Region eu, 5374 characters, read 2026-11-29 07:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -261,6 +261,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["aptukk-shekzeer"]=10,
 	["aptukxexe-shekzeer"]=11,
 	["apxangel-shekzeer"]=11,
+	["aquohard-shekzeer"]=11,
 	["arabarb-ook-ook"]=20,
 	["arabicanoo-shekzeer"]=41,
 	["aram-everlook"]=10,
@@ -5377,6 +5378,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["aptukk-shekzeer"]=4,
 	["aptukxexe-shekzeer"]=4,
 	["apxangel-shekzeer"]=5,
+	["aquohard-shekzeer"]=2,
 	["arabarb-ook-ook"]=25,
 	["arabicano-shekzeer"]=0,
 	["arabicanoo-shekzeer"]=3,
@@ -6786,6 +6788,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["hannamontana-hoptallus"]=14,
 	["hánnibál-shekzeer"]=0,
 	["hannibllc-mirage-raceway"]=15,
+	["hanteryaga-shekzeer"]=0,
 	["haølod-hoptallus"]=1,
 	["haori-shekzeer"]=9,
 	["hapless-everlook"]=7,
@@ -9217,7 +9220,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["sùsette-shekzeer"]=11,
 	["sushunt-shekzeer"]=14,
 	["susker-shekzeer"]=15,
-	["susmonk-shekzeer"]=29,
+	["susmonk-shekzeer"]=7,
 	["suspriest-shekzeer"]=9,
 	["susrog-shekzeer"]=26,
 	["sussham-shekzeer"]=13,
