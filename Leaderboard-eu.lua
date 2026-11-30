@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-11-30 11:00 AM.
+-- Region eu, season 14, read 2026-11-30 12:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-11-30 11:00 AM",
-	checkedEpoch = 1796054407,
+	checked = "2026-11-30 12:00 PM",
+	checkedEpoch = 1796058010,
 	snapshot = "2026-11-30 14:13",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -5086,7 +5086,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=40, name="Trachea", realm="shekzeer", rating=2581, won=76, lost=68, faction="ALLIANCE", mr=2592, dr=0, dk=0 },
 		{ rank=41, name="Soveryx", realm="shekzeer", rating=2576, won=79, lost=88, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=42, name="Wheyx", realm="shekzeer", rating=2575, won=72, lost=31, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=43, name="Therealfq", realm="shekzeer", rating=2564, won=126, lost=132, faction="ALLIANCE", dr=19, dk=-7 },
+		{ rank=43, name="Therealfq", realm="shekzeer", rating=2566, won=127, lost=132, faction="ALLIANCE", dr=21, dk=-7 },
 		{ rank=44, name="Moýo", realm="shekzeer", rating=2560, won=95, lost=62, faction="ALLIANCE", mr=2565, dr=0, dk=1 },
 		{ rank=44, name="Verlyna", realm="shekzeer", rating=2560, won=97, lost=71, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=46, name="Apparition", realm="everlook", rating=2556, won=117, lost=43, faction="ALLIANCE", dr=0, dk=1 },
@@ -5222,10 +5222,10 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=176, name="Shockpowé", realm="shekzeer", rating=2193, won=54, lost=71, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=177, name="Gleenya", realm="everlook", rating=2191, won=65, lost=64, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=177, name="Zuazney", realm="everlook", rating=2191, won=65, lost=66, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=179, name="Playmop", realm="shekzeer", rating=2178, won=50, lost=86, faction="ALLIANCE", mr=2181, dr=0, dk=0 },
-		{ rank=180, name="Bløfke", realm="shekzeer", rating=2175, won=45, lost=25, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=181, name="Sondrish", realm="shekzeer", rating=2173, won=44, lost=53, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=182, name="Aramorth", realm="mirage-raceway", rating=2164, won=77, lost=61, faction="HORDE", dr=28, dk=-4 },
+		{ rank=179, name="Aramorth", realm="mirage-raceway", rating=2179, won=81, lost=61, faction="HORDE", dr=43, dk=-7 },
+		{ rank=180, name="Playmop", realm="shekzeer", rating=2178, won=50, lost=86, faction="ALLIANCE", mr=2181, dr=0, dk=1 },
+		{ rank=181, name="Bløfke", realm="shekzeer", rating=2175, won=45, lost=25, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=182, name="Sondrish", realm="shekzeer", rating=2173, won=44, lost=53, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=183, name="Melatonin", realm="everlook", rating=2158, won=78, lost=62, faction="ALLIANCE", dr=69, dk=-15 },
 		{ rank=184, name="Àsmodai", realm="ook-ook", rating=2154, won=55, lost=91, faction="HORDE", mr=2196, dr=0, dk=2 },
 		{ rank=185, name="Erzfeínd", realm="everlook", rating=2151, won=51, lost=100, faction="HORDE", mr=2186, dr=0, dk=2 },
@@ -5233,20 +5233,20 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=187, name="Isnotmeyony", realm="shekzeer", rating=2141, won=46, lost=42, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=188, name="Gnomidge", realm="hoptallus", rating=2139, won=83, lost=69, faction="ALLIANCE", dr=76, dk=-18 },
 		{ rank=189, name="Тнэш", realm="flamegor", rating=2133, won=52, lost=93, faction="ALLIANCE", mr=2142, dr=0, dk=2 },
-		{ rank=190, name="Àsmodái", realm="everlook", rating=2126, won=96, lost=183, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=191, name="Moppin", realm="shekzeer", rating=2116, won=43, lost=66, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=192, name="Væh", realm="shekzeer", rating=2114, won=41, lost=61, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=193, name="Павлорион", realm="flamegor", rating=2107, won=49, lost=54, faction="ALLIANCE", dr=20, dk=-6 },
-		{ rank=194, name="Atamal", realm="shekzeer", rating=2106, won=66, lost=58, faction="ALLIANCE", dr=53, dk=-16 },
-		{ rank=194, name="Jâgerr", realm="shekzeer", rating=2106, won=40, lost=39, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=196, name="Skorpiys", realm="norushen", rating=2105, won=67, lost=59, faction="HORDE", dr=37, dk=-7 },
-		{ rank=197, name="Asmolol", realm="everlook", rating=2104, won=53, lost=70, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=198, name="Muddywaters", realm="shekzeer", rating=2103, won=41, lost=32, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=199, name="Hugesac", realm="shekzeer", rating=2102, won=45, lost=59, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=200, name="Tlxx", realm="garalon", rating=2101, won=40, lost=24, faction="HORDE", dr=0, dk=5 },
-		{ rank=201, name="Еот", realm="flamegor", rating=2100, won=41, lost=69, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=202, name="Flárin", realm="shekzeer", rating=2092, won=41, lost=38, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=203, name="Holylax", realm="garalon", rating=2090, won=62, lost=57, faction="HORDE", dr=39, dk=-9 },
+		{ rank=190, name="Holylax", realm="garalon", rating=2127, won=69, lost=57, faction="HORDE", dr=76, dk=-22 },
+		{ rank=191, name="Àsmodái", realm="everlook", rating=2126, won=96, lost=183, faction="ALLIANCE", dr=0, dk=3 },
+		{ rank=192, name="Skorpiys", realm="norushen", rating=2117, won=70, lost=60, faction="HORDE", dr=49, dk=-11 },
+		{ rank=193, name="Moppin", realm="shekzeer", rating=2116, won=43, lost=66, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=194, name="Væh", realm="shekzeer", rating=2114, won=41, lost=61, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=195, name="Павлорион", realm="flamegor", rating=2107, won=49, lost=54, faction="ALLIANCE", dr=20, dk=-4 },
+		{ rank=196, name="Atamal", realm="shekzeer", rating=2106, won=66, lost=58, faction="ALLIANCE", dr=53, dk=-14 },
+		{ rank=196, name="Jâgerr", realm="shekzeer", rating=2106, won=40, lost=39, faction="ALLIANCE", dr=0, dk=5 },
+		{ rank=198, name="Asmolol", realm="everlook", rating=2104, won=53, lost=70, faction="ALLIANCE", dr=0, dk=6 },
+		{ rank=199, name="Muddywaters", realm="shekzeer", rating=2103, won=41, lost=32, faction="ALLIANCE", dr=0, dk=6 },
+		{ rank=200, name="Hugesac", realm="shekzeer", rating=2102, won=45, lost=59, faction="ALLIANCE", dr=0, dk=6 },
+		{ rank=201, name="Tlxx", realm="garalon", rating=2101, won=40, lost=24, faction="HORDE", dr=0, dk=6 },
+		{ rank=202, name="Еот", realm="flamegor", rating=2100, won=41, lost=69, faction="ALLIANCE", dr=0, dk=6 },
+		{ rank=203, name="Flárin", realm="shekzeer", rating=2092, won=41, lost=38, faction="ALLIANCE", dr=0, dk=6 },
 		{ rank=204, name="Havana", realm="ook-ook", rating=2078, won=43, lost=65, faction="HORDE", dr=0, dk=4 },
 		{ rank=205, name="Sixtyzen", realm="everlook", rating=2071, won=41, lost=15, faction="HORDE", dr=0, dk=4 },
 		{ rank=205, name="Гаррош", realm="flamegor", rating=2071, won=125, lost=114, faction="HORDE", dr=0, dk=4 },
@@ -5425,7 +5425,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=378, name="Thehrc", realm="auberdine", rating=1596, won=18, lost=10, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=380, name="Takenq", realm="shekzeer", rating=1594, won=19, lost=2, faction="HORDE", dr=0, dk=0 },
 		{ rank=380, name="Санястояк", realm="flamegor", rating=1594, won=19, lost=46, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=382, name="Deathlullaby", realm="gehennas", rating=1590, won=19, lost=36, faction="HORDE" },
+		{ rank=382, name="Deathlullaby", realm="gehennas", rating=1590, won=19, lost=39, faction="HORDE" },
 		{ rank=383, name="Äjäx", realm="auberdine", rating=1587, won=19, lost=31, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=384, name="Flxgodx", realm="shekzeer", rating=1584, won=18, lost=16, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=384, name="Jakele", realm="garalon", rating=1584, won=18, lost=23, faction="HORDE", dr=0, dk=1 },

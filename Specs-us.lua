@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-11-30 10:59 AM.
+-- Region us, 5205 characters, read 2026-11-30 11:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3503,6 +3503,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["pyrofrost-nazgrim"]=10,
 	["qc-pagle"]=10,
 	["qinshihuangt-pagle"]=10,
+	["qjqjsdnltmzl-pagle"]=40,
 	["qrux-pagle"]=40,
 	["qsax-raden"]=10,
 	["qsyo-raden"]=11,
@@ -8618,7 +8619,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["pyrofrost-nazgrim"]=11,
 	["qc-pagle"]=24,
 	["qinshihuangt-pagle"]=18,
-	["qjqjsdnltmzl-pagle"]=0,
+	["qjqjsdnltmzl-pagle"]=4,
 	["qndrn-immerseus"]=0,
 	["qrux-pagle"]=5,
 	["qsax-raden"]=7,
@@ -8725,7 +8726,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["redeast-galakras"]=6,
 	["redentress-galakras"]=21,
 	["redknight-lei-shen"]=7,
-	["rednax-raden"]=24,
+	["rednax-raden"]=28,
 	["redski-pagle"]=0,
 	["redspawn-raden"]=1,
 	["reel-maladath"]=0,
