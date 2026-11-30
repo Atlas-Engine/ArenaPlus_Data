@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5207 characters, read 2026-11-30 03:59 AM.
+-- Region us, 5205 characters, read 2026-11-30 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -185,7 +185,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["alreadydead-nazgrim"]=50,
 	["alswaron-immerseus"]=20,
 	["altec-nazgrim"]=80,
-	["altertime-raden"]=11,
 	["altimate-raden"]=11,
 	["altmw-pagle"]=41,
 	["alucärd-lei-shen"]=40,
@@ -4858,7 +4857,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["xtormk-pagle"]=10,
 	["xtratosphera-nazgrim"]=101,
 	["xttz-raden"]=41,
-	["xunamated-raden"]=20,
 	["xuper-pagle"]=11,
 	["xura-lei-shen"]=10,
 	["xuvia-pagle"]=11,
@@ -5134,7 +5132,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["alreadydead-nazgrim"]=14,
 	["alswaron-immerseus"]=7,
 	["altec-nazgrim"]=7,
-	["altertime-raden"]=1,
 	["altimate-raden"]=18,
 	["altmw-pagle"]=4,
 	["alucärd-lei-shen"]=6,
@@ -8166,7 +8163,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nebubanana-raden"]=8,
 	["nebuboom-nazgrim"]=17,
 	["nebugrape-raden"]=8,
-	["nebupeach-nazgrim"]=28,
+	["nebupeach-nazgrim"]=8,
 	["nebuplum-raden"]=8,
 	["necris-galakras"]=6,
 	["necrodo-pagle"]=6,
@@ -10060,7 +10057,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["xtormk-pagle"]=20,
 	["xtratosphera-nazgrim"]=28,
 	["xttz-raden"]=9,
-	["xunamated-raden"]=3,
 	["xunwinxo-raden"]=0,
 	["xuper-pagle"]=6,
 	["xura-lei-shen"]=3,
