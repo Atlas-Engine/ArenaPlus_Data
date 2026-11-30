@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-11-30 04:59 AM.
+-- Region us, 5205 characters, read 2026-11-30 05:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7360,7 +7360,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["jugganar-raden"]=7,
 	["juggrknot-lei-shen"]=7,
 	["juhquilfa-pagle"]=29,
-	["juicedaddy-pagle"]=16,
+	["juicedaddy-pagle"]=2,
 	["juicedupd-pagle"]=17,
 	["juisytouch-galakras"]=4,
 	["jujubeanz-raden"]=3,
@@ -7764,7 +7764,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["lunchmeat-nazgrim"]=0,
 	["lunishamtwo-raden"]=22,
 	["lunita-galakras"]=7,
-	["lunpi-raden"]=27,
+	["lunpi-raden"]=4,
 	["lusts-raden"]=10,
 	["lüz-pagle"]=16,
 	["luzey-raden"]=1,
