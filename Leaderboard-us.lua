@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-11-30 02:59 AM.
+-- Region us, season 14, read 2026-11-30 03:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-11-30 02:59 AM",
-	checkedEpoch = 1796025570,
+	checked = "2026-11-30 03:59 AM",
+	checkedEpoch = 1796029169,
 	snapshot = "2026-11-30 06:16",
 
 	[1] = {  -- 2v2, 5005 places, down to rating 1134 -- the API stops here, short of the cutoff
@@ -259,11 +259,11 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=216, name="Mistyxo", realm="raden", rating=2438, won=108, lost=54, faction="ALLIANCE", dr=10, dk=-8 },
 		{ rank=218, name="Guesswho", realm="pagle", rating=2437, won=195, lost=29, faction="ALLIANCE", dr=0, dk=-2 },
 		{ rank=218, name="Gúrú", realm="pagle", rating=2437, won=105, lost=87, faction="HORDE", dr=0, dk=-2 },
-		{ rank=220, name="Qtx", realm="raden", rating=2432, won=140, lost=110, faction="HORDE", dr=13, dk=-13 },
-		{ rank=221, name="Lvl", realm="raden", rating=2431, won=353, lost=316, faction="ALLIANCE", mr=2445, dr=0, dk=-1 },
-		{ rank=222, name="Demonhome", realm="raden", rating=2430, won=87, lost=18, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=223, name="Äñtòñçhígûrh", realm="raden", rating=2427, won=155, lost=137, faction="ALLIANCE", mr=2527, dr=-38, dk=43 },
-		{ rank=223, name="Virtuoso", realm="raden", rating=2427, won=155, lost=137, faction="ALLIANCE", mr=2527, dr=-38, dk=43 },
+		{ rank=220, name="Äñtòñçhígûrh", realm="raden", rating=2435, won=156, lost=137, faction="ALLIANCE", mr=2527, dr=-30, dk=40 },
+		{ rank=220, name="Virtuoso", realm="raden", rating=2435, won=156, lost=137, faction="ALLIANCE", mr=2527, dr=-30, dk=40 },
+		{ rank=222, name="Qtx", realm="raden", rating=2432, won=140, lost=110, faction="HORDE", dr=13, dk=-11 },
+		{ rank=223, name="Lvl", realm="raden", rating=2431, won=353, lost=316, faction="ALLIANCE", mr=2445, dr=0, dk=1 },
+		{ rank=224, name="Demonhome", realm="raden", rating=2430, won=87, lost=18, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=225, name="Qjqjsdnltmzl", realm="pagle", rating=2426, won=163, lost=95, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=226, name="Xatyka", realm="pagle", rating=2425, won=594, lost=506, faction="ALLIANCE", mr=2437, dr=0, dk=-1 },
 		{ rank=227, name="Sandbunny", realm="pagle", rating=2424, won=432, lost=347, faction="ALLIANCE", mr=2475, dr=14, dk=-16 },
@@ -3704,7 +3704,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=3658, name="Legendqt", realm="raden", rating=1701, won=66, lost=79, faction="ALLIANCE", dr=0, dk=6 },
 		{ rank=3658, name="Mops", realm="pagle", rating=1701, won=40, lost=52, faction="HORDE", dr=0, dk=6 },
 		{ rank=3664, name="Badanhaa", realm="nazgrim", rating=1700, won=72, lost=143, faction="HORDE", dr=0, dk=6 },
-		{ rank=3664, name="Blaine", realm="raden", rating=1700, won=33, lost=26, faction="ALLIANCE", dr=0, dk=6 },
+		{ rank=3664, name="Blaine", realm="raden", rating=1700, won=33, lost=27, faction="ALLIANCE", dr=0, dk=6 },
 		{ rank=3664, name="Delgars", realm="galakras", rating=1700, won=67, lost=75, faction="ALLIANCE", dr=0, dk=6 },
 		{ rank=3664, name="Frostbunnyy", realm="pagle", rating=1700, won=28, lost=44, faction="ALLIANCE", dr=0, dk=6 },
 		{ rank=3664, name="Jedicowie", realm="pagle", rating=1700, won=57, lost=86, faction="ALLIANCE", dr=0, dk=6 },
