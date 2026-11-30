@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796065113,
-	builtText = "2026-11-30 01:58 PM",
+	built = 1796068712,
+	builtText = "2026-11-30 02:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,31 +31,30 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Couchman|dreamscythe"] = { 2, 8, -29, 653 },
-			["Ðade|nightslayer"] = { 8, 2, 25, 656 },
-			["Floridaboi|nightslayer"] = { 5, 0, 20, 672 },
+			["Couchman|dreamscythe"] = { 2, 8, -29, 713 },
+			["Ðade|nightslayer"] = { 8, 2, 25, 716 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 30, 17, -71, 761 },
-			["Gzlol|dreamscythe"] = { 19, 16, -21, 761 },
-			["Kiyt|dreamscythe"] = { 16, 14, 74, 1214 },
-			["Xczv|dreamscythe"] = { 16, 14, -36, 1215 },
-			["Notwzbx|dreamscythe"] = { 13, 7, 25, 761 },
-			["Couchman|dreamscythe"] = { 4, 9, -31, 653 },
-			["Ðade|nightslayer"] = { 11, 2, 39, 656 },
-			["Lizzygrey|nightslayer"] = { 8, 3, 40, 892 },
-			["Mopz|nightslayer"] = { 8, 3, 36, 885 },
-			["Floridachico|nightslayer"] = { 5, 2, 21, 731 },
-			["Floridaboi|nightslayer"] = { 5, 0, 20, 672 },
-			["Floridaboy|nightslayer"] = { 1, 0, 10, 725 },
-			["Probear|nightslayer"] = { 0, 1, -6, 841 },
+			["Ryanin|dreamscythe"] = { 30, 17, -71, 821 },
+			["Gzlol|dreamscythe"] = { 19, 16, -21, 821 },
+			["Kiyt|dreamscythe"] = { 16, 14, 74, 1274 },
+			["Xczv|dreamscythe"] = { 16, 14, -36, 1275 },
+			["Notwzbx|dreamscythe"] = { 13, 7, 25, 821 },
+			["Couchman|dreamscythe"] = { 4, 9, -31, 713 },
+			["Ðade|nightslayer"] = { 11, 2, 39, 716 },
+			["Lizzygrey|nightslayer"] = { 8, 3, 40, 952 },
+			["Mopz|nightslayer"] = { 8, 3, 36, 945 },
+			["Floridachico|nightslayer"] = { 5, 2, 21, 791 },
+			["Floridaboi|nightslayer"] = { 5, 0, 20, 732 },
+			["Floridaboy|nightslayer"] = { 1, 0, 10, 785 },
+			["Probear|nightslayer"] = { 0, 1, -6, 901 },
 		},
 		[3] = {
-			["Nytyny|nightslayer"] = { 4, 0, 16, 842 },
-			["Probear|nightslayer"] = { 4, 0, 7, 841 },
-			["Showhan|nightslayer"] = { 4, 0, 8, 848 },
+			["Nytyny|nightslayer"] = { 4, 0, 16, 902 },
+			["Probear|nightslayer"] = { 4, 0, 7, 901 },
+			["Showhan|nightslayer"] = { 4, 0, 8, 908 },
 		},
 	},
 }
