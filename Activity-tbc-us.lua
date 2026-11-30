@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796068712,
-	builtText = "2026-11-30 02:58 PM",
+	built = 1796072312,
+	builtText = "2026-11-30 03:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,31 +30,27 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Couchman|dreamscythe"] = { 2, 8, -29, 713 },
-			["Ðade|nightslayer"] = { 8, 2, 25, 716 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 30, 17, -71, 821 },
-			["Gzlol|dreamscythe"] = { 19, 16, -21, 821 },
-			["Kiyt|dreamscythe"] = { 16, 14, 74, 1274 },
-			["Xczv|dreamscythe"] = { 16, 14, -36, 1275 },
-			["Notwzbx|dreamscythe"] = { 13, 7, 25, 821 },
-			["Couchman|dreamscythe"] = { 4, 9, -31, 713 },
-			["Ðade|nightslayer"] = { 11, 2, 39, 716 },
-			["Lizzygrey|nightslayer"] = { 8, 3, 40, 952 },
-			["Mopz|nightslayer"] = { 8, 3, 36, 945 },
-			["Floridachico|nightslayer"] = { 5, 2, 21, 791 },
-			["Floridaboi|nightslayer"] = { 5, 0, 20, 732 },
-			["Floridaboy|nightslayer"] = { 1, 0, 10, 785 },
-			["Probear|nightslayer"] = { 0, 1, -6, 901 },
+			["Ryanin|dreamscythe"] = { 30, 17, -71, 881 },
+			["Gzlol|dreamscythe"] = { 19, 16, -21, 881 },
+			["Kiyt|dreamscythe"] = { 16, 14, 74, 1334 },
+			["Xczv|dreamscythe"] = { 16, 14, -36, 1335 },
+			["Notwzbx|dreamscythe"] = { 13, 7, 25, 881 },
+			["Couchman|dreamscythe"] = { 4, 9, -31, 773 },
+			["Ðade|nightslayer"] = { 11, 2, 39, 776 },
+			["Lizzygrey|nightslayer"] = { 8, 3, 40, 1012 },
+			["Mopz|nightslayer"] = { 8, 3, 36, 1005 },
+			["Floridachico|nightslayer"] = { 5, 2, 21, 851 },
+			["Floridaboi|nightslayer"] = { 5, 0, 20, 792 },
+			["Floridaboy|nightslayer"] = { 1, 0, 10, 845 },
+			["Probear|nightslayer"] = { 0, 1, -6, 961 },
 		},
 		[3] = {
-			["Nytyny|nightslayer"] = { 4, 0, 16, 902 },
-			["Probear|nightslayer"] = { 4, 0, 7, 901 },
-			["Showhan|nightslayer"] = { 4, 0, 8, 908 },
+			["Nytyny|nightslayer"] = { 4, 0, 16, 962 },
+			["Probear|nightslayer"] = { 4, 0, 7, 961 },
+			["Showhan|nightslayer"] = { 4, 0, 8, 968 },
 		},
 	},
 }

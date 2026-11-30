@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5380 characters, read 2026-11-30 03:00 PM.
+-- Region eu, 5381 characters, read 2026-11-30 04:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4102,6 +4102,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["tøøgøød-shekzeer"]=41,
 	["tophizzle-everlook"]=11,
 	["topkeck-mirage-raceway"]=10,
+	["topshotta-everlook"]=41,
 	["topspal-shekzeer"]=11,
 	["topspalz-shekzeer"]=10,
 	["topyas-mirage-raceway"]=10,
@@ -6219,7 +6220,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["Ðjsvrxzy-shekzeer"]=2,
 	["djwashedup-shekzeer"]=29,
 	["dksecouille-auberdine"]=31,
-	["dkv-garalon"]=8,
+	["dkv-garalon"]=31,
 	["dméndez-mirage-raceway"]=15,
 	["dnglo-mirage-raceway"]=1,
 	["dobanda-hoptallus"]=4,
@@ -9433,6 +9434,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["tøøgøød-shekzeer"]=3,
 	["tophizzle-everlook"]=2,
 	["topkeck-mirage-raceway"]=7,
+	["topshotta-everlook"]=3,
 	["topspal-shekzeer"]=5,
 	["topspalz-shekzeer"]=15,
 	["topyas-mirage-raceway"]=15,

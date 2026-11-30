@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-11-30 02:59 PM.
+-- Region us, season 14, read 2026-11-30 03:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-11-30 02:59 PM",
-	checkedEpoch = 1796068768,
+	checked = "2026-11-30 03:59 PM",
+	checkedEpoch = 1796072369,
 	snapshot = "2026-11-30 18:16",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1133 -- the API stops here, short of the cutoff
@@ -2518,31 +2518,31 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=2472, name="Chillgirl", realm="raden", rating=1842, won=52, lost=39, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=2472, name="Fistfurryz", realm="pagle", rating=1842, won=52, lost=68, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=2472, name="Jæý", realm="raden", rating=1842, won=31, lost=21, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=2472, name="Lôukî", realm="pagle", rating=1842, won=483, lost=491, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=2472, name="Nahfr", realm="pagle", rating=1842, won=81, lost=105, faction="ALLIANCE", mr=1856, dr=0, dk=3 },
 		{ rank=2472, name="Oshamabnladn", realm="immerseus", rating=1842, won=47, lost=124, faction="HORDE", dr=0, dk=3 },
 		{ rank=2472, name="Shinjî", realm="galakras", rating=1842, won=247, lost=265, faction="HORDE", dr=0, dk=3 },
 		{ rank=2472, name="Ursoc", realm="lei-shen", rating=1842, won=79, lost=54, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=2484, name="Bondiola", realm="pagle", rating=1841, won=70, lost=95, faction="HORDE", dr=0, dk=3 },
-		{ rank=2484, name="Gandolfthgey", realm="raden", rating=1841, won=77, lost=78, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=2484, name="Jabzul", realm="galakras", rating=1841, won=65, lost=89, faction="HORDE", mr=1843, dr=0, dk=3 },
-		{ rank=2484, name="Jurrasícbark", realm="pagle", rating=1841, won=188, lost=264, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=2484, name="Monktoohigh", realm="pagle", rating=1841, won=146, lost=178, faction="ALLIANCE", mr=1972, dr=0, dk=3 },
-		{ rank=2484, name="Plaguesqt", realm="raden", rating=1841, won=57, lost=47, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=2484, name="Taurenmen", realm="immerseus", rating=1841, won=44, lost=44, faction="HORDE", dr=0, dk=3 },
-		{ rank=2484, name="Xxpurgexs", realm="pagle", rating=1841, won=34, lost=28, faction="HORDE", dr=0, dk=3 },
-		{ rank=2492, name="Bowjo", realm="lei-shen", rating=1840, won=74, lost=60, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2492, name="Icydeadppl", realm="pagle", rating=1840, won=161, lost=176, faction="ALLIANCE", mr=1940, dr=0, dk=2 },
-		{ rank=2492, name="Laynerz", realm="raden", rating=1840, won=30, lost=0, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2492, name="Ohjustshifts", realm="pagle", rating=1840, won=59, lost=48, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2496, name="Anabiotix", realm="pagle", rating=1839, won=92, lost=112, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2496, name="Calmish", realm="lei-shen", rating=1839, won=143, lost=152, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2496, name="Nucleargnome", realm="raden", rating=1839, won=45, lost=64, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2496, name="Quickvanish", realm="pagle", rating=1839, won=38, lost=25, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2496, name="Relikemong", realm="pagle", rating=1839, won=54, lost=108, faction="HORDE", mr=1847, dr=0, dk=2 },
-		{ rank=2496, name="Skirmsherman", realm="pagle", rating=1839, won=89, lost=84, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2496, name="Theægnt", realm="raden", rating=1839, won=31, lost=16, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=2496, name="Velmat", realm="pagle", rating=1839, won=123, lost=150, faction="ALLIANCE", mr=1840, dr=54, dk=-395 },
+		{ rank=2483, name="Bondiola", realm="pagle", rating=1841, won=70, lost=95, faction="HORDE", dr=0, dk=2 },
+		{ rank=2483, name="Gandolfthgey", realm="raden", rating=1841, won=77, lost=78, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=2483, name="Jabzul", realm="galakras", rating=1841, won=65, lost=89, faction="HORDE", mr=1843, dr=0, dk=2 },
+		{ rank=2483, name="Jurrasícbark", realm="pagle", rating=1841, won=188, lost=264, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=2483, name="Monktoohigh", realm="pagle", rating=1841, won=146, lost=178, faction="ALLIANCE", mr=1972, dr=0, dk=2 },
+		{ rank=2483, name="Plaguesqt", realm="raden", rating=1841, won=57, lost=47, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=2483, name="Taurenmen", realm="immerseus", rating=1841, won=44, lost=44, faction="HORDE", dr=0, dk=2 },
+		{ rank=2483, name="Xxpurgexs", realm="pagle", rating=1841, won=34, lost=28, faction="HORDE", dr=0, dk=2 },
+		{ rank=2491, name="Bowjo", realm="lei-shen", rating=1840, won=74, lost=60, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2491, name="Icydeadppl", realm="pagle", rating=1840, won=161, lost=176, faction="ALLIANCE", mr=1940, dr=0, dk=1 },
+		{ rank=2491, name="Laynerz", realm="raden", rating=1840, won=30, lost=0, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2491, name="Ohjustshifts", realm="pagle", rating=1840, won=59, lost=48, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2495, name="Anabiotix", realm="pagle", rating=1839, won=92, lost=112, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2495, name="Calmish", realm="lei-shen", rating=1839, won=143, lost=152, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2495, name="Lôukî", realm="pagle", rating=1839, won=483, lost=492, faction="ALLIANCE", mr=1842, dr=-3, dk=26 },
+		{ rank=2495, name="Nucleargnome", realm="raden", rating=1839, won=45, lost=64, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2495, name="Quickvanish", realm="pagle", rating=1839, won=38, lost=25, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2495, name="Relikemong", realm="pagle", rating=1839, won=54, lost=108, faction="HORDE", mr=1847, dr=0, dk=1 },
+		{ rank=2495, name="Skirmsherman", realm="pagle", rating=1839, won=89, lost=84, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2495, name="Theægnt", realm="raden", rating=1839, won=31, lost=16, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2495, name="Velmat", realm="pagle", rating=1839, won=123, lost=150, faction="ALLIANCE", mr=1840, dr=54, dk=-396 },
 		{ rank=2504, name="Apocalypsiss", realm="pagle", rating=1838, won=55, lost=46, faction="HORDE", dr=0, dk=2 },
 		{ rank=2504, name="Nyxxi", realm="lei-shen", rating=1838, won=116, lost=161, faction="HORDE", dr=0, dk=2 },
 		{ rank=2506, name="Brothercoel", realm="raden", rating=1837, won=64, lost=57, faction="ALLIANCE", dr=0, dk=2 },

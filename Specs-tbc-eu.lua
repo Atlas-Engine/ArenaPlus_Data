@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9606 characters, read 2026-11-30 02:59 PM.
+-- Region tbc-eu, 9606 characters, read 2026-11-30 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1015,7 +1015,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["brame-spineshatter"]=30,
 	["brandone-spineshatter"]=10,
 	["brandyford-thunderstrike"]=50,
-	["branscombe-spineshatter"]=50,
 	["braph-spineshatter"]=20,
 	["brasileiros-spineshatter"]=50,
 	["braská-spineshatter"]=20,
@@ -1408,6 +1407,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["climaxd-spineshatter"]=50,
 	["clinchensbae-spineshatter"]=111,
 	["clivlol-spineshatter"]=11,
+	["clivv-spineshatter"]=10,
 	["clochette-spineshatter"]=11,
 	["clodini-thunderstrike"]=71,
 	["clonefullbtw-spineshatter"]=41,
@@ -10513,7 +10513,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["brame-spineshatter"]=5,
 	["brandone-spineshatter"]=3,
 	["brandyford-thunderstrike"]=13,
-	["branscombe-spineshatter"]=2,
 	["braph-spineshatter"]=15,
 	["brasileiros-spineshatter"]=9,
 	["braská-spineshatter"]=0,
@@ -10910,6 +10909,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["climaxd-spineshatter"]=2,
 	["clinchensbae-spineshatter"]=12,
 	["clivlol-spineshatter"]=3,
+	["clivv-spineshatter"]=3,
 	["clochette-spineshatter"]=3,
 	["clodini-thunderstrike"]=9,
 	["clonefullbtw-spineshatter"]=1,
