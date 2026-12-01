@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9352 characters, read 2026-11-30 09:58 PM.
+-- Region tbc-us, 9353 characters, read 2026-11-30 10:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -362,6 +362,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["ariiana-nightslayer"]=31,
 	["arisdotle-nightslayer"]=21,
 	["aristhotle-nightslayer"]=81,
+	["Ärk-dreamscythe"]=10,
 	["arkelos-nightslayer"]=41,
 	["arkeo-nightslayer"]=21,
 	["arlofox-nightslayer"]=61,
@@ -9578,6 +9579,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["ariiana-nightslayer"]=1,
 	["arisdotle-nightslayer"]=23,
 	["aristhotle-nightslayer"]=6,
+	["Ärk-dreamscythe"]=2,
 	["arkelos-nightslayer"]=7,
 	["arkeo-nightslayer"]=18,
 	["arlofox-nightslayer"]=7,
@@ -12712,7 +12714,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["healobot-nightslayer"]=7,
 	["healqaida-nightslayer"]=1,
 	["healteamsix-nightslayer"]=1,
-	["healtheory-dreamscythe"]=1,
+	["healtheory-dreamscythe"]=14,
 	["healthls-nightslayer"]=11,
 	["healthz-nightslayer"]=1,
 	["heartwork-nightslayer"]=4,
@@ -14747,7 +14749,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["narkosis-nightslayer"]=5,
 	["narthil-nightslayer"]=3,
 	["nashnah-nightslayer"]=1,
-	["nashraketh-dreamscythe"]=2,
+	["nashraketh-dreamscythe"]=18,
 	["nassan-nightslayer"]=22,
 	["nastyjake-dreamscythe"]=5,
 	["nastynax-nightslayer"]=5,
@@ -16883,7 +16885,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["spicycarp-nightslayer"]=3,
 	["spicyeliza-nightslayer"]=4,
 	["spicypasta-dreamscythe"]=3,
-	["spiffaru-nightslayer"]=3,
+	["spiffaru-nightslayer"]=7,
 	["spikeyshadow-nightslayer"]=15,
 	["spiorc-dreamscythe"]=2,
 	["spiralon-nightslayer"]=10,
@@ -18145,7 +18147,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["willu-nightslayer"]=18,
 	["windfurrys-nightslayer"]=19,
 	["windfuryo-nightslayer"]=19,
-	["windprocs-dreamscythe"]=24,
+	["windprocs-dreamscythe"]=19,
 	["windsofsht-nightslayer"]=10,
 	["wingp-nightslayer"]=1,
 	["winnebango-nightslayer"]=10,
