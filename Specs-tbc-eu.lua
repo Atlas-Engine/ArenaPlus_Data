@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9606 characters, read 2026-11-30 05:49 PM.
+-- Region tbc-eu, 9607 characters, read 2026-11-30 06:17 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -9383,6 +9383,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["zelky-spineshatter"]=21,
 	["zélra-spineshatter"]=21,
 	["zelysium-thunderstrike"]=111,
+	["zên-spineshatter"]=50,
 	["zenetixs-spineshatter"]=31,
 	["zennji-spineshatter"]=10,
 	["zenodisco-spineshatter"]=50,
@@ -10983,7 +10984,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["coreshock-spineshatter"]=11,
 	["corneherb-spineshatter"]=3,
 	["cornelr-spineshatter"]=19,
-	["corness-thunderstrike"]=1,
+	["corness-thunderstrike"]=6,
 	["cornettot-spineshatter"]=9,
 	["cornflex-spineshatter"]=2,
 	["còrnflex-spineshatter"]=23,
@@ -11078,7 +11079,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["crusax-spineshatter"]=5,
 	["crutuz-spineshatter"]=26,
 	["cruuo-spineshatter"]=18,
-	["crúyff-spineshatter"]=5,
+	["crúyff-spineshatter"]=15,
 	["crydictus-spineshatter"]=5,
 	["cryeth-spineshatter"]=23,
 	["crymez-thunderstrike"]=19,
@@ -18994,6 +18995,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["zelky-spineshatter"]=24,
 	["zélra-spineshatter"]=13,
 	["zelysium-thunderstrike"]=12,
+	["zên-spineshatter"]=3,
 	["zenetixs-spineshatter"]=2,
 	["zennji-spineshatter"]=14,
 	["zenodisco-spineshatter"]=2,
