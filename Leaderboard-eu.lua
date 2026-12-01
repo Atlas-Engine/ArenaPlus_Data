@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-01 11:00 AM.
+-- Region eu, season 14, read 2026-12-01 12:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-01 11:00 AM",
-	checkedEpoch = 1796140809,
+	checked = "2026-12-01 12:00 PM",
+	checkedEpoch = 1796144407,
 	snapshot = "2026-12-01 14:13",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -5086,7 +5086,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=40, name="Trachea", realm="shekzeer", rating=2581, won=76, lost=68, faction="ALLIANCE", mr=2592, dr=0, dk=0 },
 		{ rank=41, name="Soveryx", realm="shekzeer", rating=2576, won=79, lost=88, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=42, name="Wheyx", realm="shekzeer", rating=2575, won=72, lost=31, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=43, name="Therealfq", realm="shekzeer", rating=2566, won=127, lost=132, faction="ALLIANCE", dr=21, dk=-7 },
+		{ rank=43, name="Therealfq", realm="shekzeer", rating=2568, won=128, lost=132, faction="ALLIANCE", dr=23, dk=-7 },
 		{ rank=44, name="Moýo", realm="shekzeer", rating=2560, won=95, lost=62, faction="ALLIANCE", mr=2565, dr=0, dk=1 },
 		{ rank=44, name="Verlyna", realm="shekzeer", rating=2560, won=97, lost=71, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=46, name="Apparition", realm="everlook", rating=2556, won=117, lost=43, faction="ALLIANCE", dr=0, dk=1 },
@@ -5134,11 +5134,11 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=88, name="Elfie", realm="shekzeer", rating=2463, won=68, lost=19, faction="ALLIANCE", mr=2470, dr=0, dk=0 },
 		{ rank=89, name="Titanuranuz", realm="mirage-raceway", rating=2462, won=80, lost=65, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=90, name="Элементовик", realm="flamegor", rating=2461, won=74, lost=77, faction="ALLIANCE", mr=2469, dr=0, dk=0 },
-		{ rank=91, name="Эрмантраутх", realm="flamegor", rating=2456, won=89, lost=78, faction="ALLIANCE", mr=2465, dr=0, dk=0 },
-		{ rank=92, name="Aargat", realm="shekzeer", rating=2455, won=59, lost=23, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=92, name="Wnky", realm="shekzeer", rating=2455, won=144, lost=155, faction="ALLIANCE", mr=2506, dr=0, dk=0 },
-		{ rank=94, name="Savexx", realm="shekzeer", rating=2454, won=114, lost=106, faction="ALLIANCE", mr=2512, dr=49, dk=-14 },
-		{ rank=95, name="Derxibro", realm="shekzeer", rating=2453, won=99, lost=66, faction="ALLIANCE", dr=45, dk=-11 },
+		{ rank=91, name="Savexx", realm="shekzeer", rating=2458, won=115, lost=106, faction="ALLIANCE", mr=2512, dr=53, dk=-17 },
+		{ rank=92, name="Derxibro", realm="shekzeer", rating=2457, won=100, lost=66, faction="ALLIANCE", dr=49, dk=-14 },
+		{ rank=93, name="Эрмантраутх", realm="flamegor", rating=2456, won=89, lost=78, faction="ALLIANCE", mr=2465, dr=0, dk=2 },
+		{ rank=94, name="Aargat", realm="shekzeer", rating=2455, won=59, lost=23, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=94, name="Wnky", realm="shekzeer", rating=2455, won=144, lost=155, faction="ALLIANCE", mr=2506, dr=0, dk=2 },
 		{ rank=96, name="Ròèls", realm="shekzeer", rating=2447, won=60, lost=55, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=97, name="Plåýbøt", realm="shekzeer", rating=2444, won=84, lost=64, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=98, name="ßøßép", realm="shekzeer", rating=2443, won=74, lost=59, faction="ALLIANCE", dr=0, dk=2 },
