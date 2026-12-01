@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-11-30 10:59 PM.
+-- Region us, 5205 characters, read 2026-11-30 11:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6202,7 +6202,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["domoalis-pagle"]=18,
 	["donameagle-galakras"]=30,
 	["donarnds-nazgrim"]=16,
-	["donceno-nazgrim"]=29,
+	["donceno-nazgrim"]=14,
 	["donchi-raden"]=4,
 	["dondemarco-pagle"]=19,
 	["donniedark-pagle"]=14,
@@ -6258,7 +6258,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["dreckk-nazgrim"]=3,
 	["drekthâr-nazgrim"]=15,
 	["drellus-pagle"]=15,
-	["Ðressrøsa-immerseus"]=10,
+	["Ðressrøsa-immerseus"]=27,
 	["drewdipsy-pagle"]=7,
 	["drewleon-pagle"]=5,
 	["drewwd-nazgrim"]=5,
