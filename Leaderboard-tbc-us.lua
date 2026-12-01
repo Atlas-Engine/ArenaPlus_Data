@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-11-30 11:58 PM.
+-- Region tbc-us, season 3, read 2026-12-01 12:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-11-30 11:58 PM",
-	checkedEpoch = 1796101096,
+	checked = "2026-12-01 12:58 AM",
+	checkedEpoch = 1796104697,
 	snapshot = "2026-12-01 03:18",
 
 	[1] = {  -- 2v2, 5008 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -13034,7 +13034,7 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=2954, name="Deucepolo", realm="dreamscythe", rating=1873, won=33, lost=21, faction="ALLIANCE", mr=1874, dr=0, dk=0 },
 		{ rank=2954, name="Flexcraft", realm="dreamscythe", rating=1873, won=35, lost=25, faction="ALLIANCE", mr=1876, dr=0, dk=0 },
 		{ rank=2954, name="Gnorf", realm="nightslayer", rating=1873, won=70, lost=67, faction="HORDE", mr=1964, dr=0, dk=0 },
-		{ rank=2954, name="Nashraketh", realm="dreamscythe", rating=1873, won=134, lost=83, faction="ALLIANCE", dr=26, dk=-520 },
+		{ rank=2954, name="Nashraketh", realm="dreamscythe", rating=1873, won=139, lost=84, faction="ALLIANCE", dr=26, dk=-520 },
 		{ rank=2954, name="Parsed", realm="dreamscythe", rating=1873, won=56, lost=44, faction="HORDE", mr=2009, dr=0, dk=0 },
 		{ rank=2954, name="Sacredx", realm="dreamscythe", rating=1873, won=35, lost=24, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=2954, name="Sìxma", realm="nightslayer", rating=1873, won=101, lost=89, faction="HORDE", mr=1976, dr=0, dk=0 },
