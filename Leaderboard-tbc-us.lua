@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-01 04:58 AM.
+-- Region tbc-us, season 3, read 2026-12-01 05:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-01 04:58 AM",
-	checkedEpoch = 1796119095,
+	checked = "2026-12-01 05:58 AM",
+	checkedEpoch = 1796122695,
 	snapshot = "2026-12-01 09:18",
 
 	[1] = {  -- 2v2, 5009 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -1638,7 +1638,7 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=1598, name="Arthill", realm="nightslayer", rating=1917, won=141, lost=129, faction="HORDE", mr=2030, dr=0, dk=0 },
 		{ rank=1598, name="Eigor", realm="nightslayer", rating=1917, won=83, lost=66, faction="HORDE", dr=0, dk=0 },
 		{ rank=1598, name="Khameini", realm="dreamscythe", rating=1917, won=167, lost=162, faction="HORDE", mr=2036, dr=0, dk=0 },
-		{ rank=1598, name="Ryanin", realm="dreamscythe", rating=1917, won=473, lost=303, faction="ALLIANCE", mr=2048, dr=-109, dk=662 },
+		{ rank=1598, name="Ryanin", realm="dreamscythe", rating=1917, won=476, lost=303, faction="ALLIANCE", mr=2048, dr=-109, dk=662 },
 		{ rank=1598, name="Swiftys", realm="dreamscythe", rating=1917, won=50, lost=23, faction="ALLIANCE", mr=1971, dr=0, dk=0 },
 		{ rank=1598, name="Thebigkitty", realm="nightslayer", rating=1917, won=478, lost=427, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=1605, name="Agarrala", realm="nightslayer", rating=1916, won=68, lost=50, faction="ALLIANCE", dr=0, dk=1 },

@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5380 characters, read 2026-12-01 05:00 AM.
+-- Region eu, 5380 characters, read 2026-12-01 06:00 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4932,7 +4932,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["Изиреккордс-flamegor"]=41,
 	["Ильлич-flamegor"]=50,
 	["Инфхх-flamegor"]=111,
-	["Камбрес-flamegor"]=100,
 	["Камишечка-flamegor"]=101,
 	["Канва-flamegor"]=90,
 	["Канонисса-chromie"]=11,
@@ -9736,7 +9735,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["wahtsup-shekzeer"]=6,
 	["waitwhatbro-shekzeer"]=3,
 	["waix-shekzeer"]=10,
-	["wakkabayashi-norushen"]=5,
+	["wakkabayashi-norushen"]=15,
 	["wãlter-shekzeer"]=9,
 	["warcrimes-shekzeer"]=25,
 	["wardz-mirage-raceway"]=2,
@@ -10297,7 +10296,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["Ильлич-flamegor"]=17,
 	["Инфхх-flamegor"]=13,
 	["Кавайняк-flamegor"]=0,
-	["Камбрес-flamegor"]=15,
+	["Камбрес-flamegor"]=0,
 	["Камишечка-flamegor"]=15,
 	["Канва-flamegor"]=16,
 	["Канонисса-chromie"]=15,
