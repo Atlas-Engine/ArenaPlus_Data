@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9353 characters, read 2026-12-01 12:58 AM.
+-- Region tbc-us, 9355 characters, read 2026-12-01 01:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2503,6 +2503,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["erixee-nightslayer"]=21,
 	["erixieqt-nightslayer"]=51,
 	["erm-nightslayer"]=21,
+	["erpaderp-nightslayer"]=20,
 	["erpaderpxx-nightslayer"]=20,
 	["ersh-nightslayer"]=70,
 	["escanorlól-nightslayer"]=71,
@@ -5914,6 +5915,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["paldeez-nightslayer"]=101,
 	["palemonster-dreamscythe"]=50,
 	["paleteroman-nightslayer"]=50,
+	["pallileo-nightslayer"]=101,
 	["pallyblast-nightslayer"]=10,
 	["pallypwr-dreamscythe"]=100,
 	["paloochy-nightslayer"]=101,
@@ -9576,7 +9578,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["areso-nightslayer"]=2,
 	["arguslight-dreamscythe"]=0,
 	["ariiana-dreamscythe"]=1,
-	["ariiana-nightslayer"]=1,
+	["ariiana-nightslayer"]=14,
 	["arisdotle-nightslayer"]=23,
 	["aristhotle-nightslayer"]=6,
 	["Ärk-dreamscythe"]=2,
@@ -11769,6 +11771,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["erixee-nightslayer"]=18,
 	["erixieqt-nightslayer"]=4,
 	["erm-nightslayer"]=10,
+	["erpaderp-nightslayer"]=2,
 	["erpaderpxx-nightslayer"]=2,
 	["ersh-nightslayer"]=6,
 	["escanorlól-nightslayer"]=4,
@@ -14046,7 +14049,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["lospizdos-nightslayer"]=7,
 	["lostangell-nightslayer"]=9,
 	["losthopê-nightslayer"]=1,
-	["losticus-nightslayer"]=5,
+	["losticus-nightslayer"]=8,
 	["lostlol-dreamscythe"]=14,
 	["lotuspocus-nightslayer"]=3,
 	["loudaddy-nightslayer"]=18,
@@ -15227,6 +15230,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["paldeez-nightslayer"]=11,
 	["palemonster-dreamscythe"]=12,
 	["paleteroman-nightslayer"]=6,
+	["pallileo-nightslayer"]=9,
 	["pallyblast-nightslayer"]=11,
 	["pallypwr-dreamscythe"]=9,
 	["paloochy-nightslayer"]=25,

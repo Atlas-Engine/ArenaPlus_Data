@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-12-01 01:00 AM.
+-- Region us, 5206 characters, read 2026-12-01 01:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2913,6 +2913,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["mlzn-raden"]=11,
 	["mmerida-raden"]=41,
 	["mmonk-nazgrim"]=260,
+	["mmoöppmmægee-raden"]=250,
 	["mmrcat-raden"]=40,
 	["mnzak-raden"]=250,
 	["moaana-galakras"]=60,
@@ -4046,7 +4047,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["sludirs-immerseus"]=100,
 	["slumpbucks-raden"]=31,
 	["slumpfoo-raden"]=11,
-	["slumpirlpov-raden"]=250,
 	["slumplord-raden"]=11,
 	["slumplordx-raden"]=11,
 	["smallrass-pagle"]=70,
@@ -4170,6 +4170,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["srmackey-nazgrim"]=20,
 	["ssds-raden"]=11,
 	["ßeon-raden"]=11,
+	["ßjøø-raden"]=80,
 	["ßlåçkårrøw-raden"]=11,
 	["ßlakee-pagle"]=11,
 	["ßløømtoðèàth-raden"]=11,
@@ -8008,6 +8009,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["mlzn-raden"]=1,
 	["mmerida-raden"]=12,
 	["mmonk-nazgrim"]=10,
+	["mmoöppmmægee-raden"]=1,
 	["mmrcat-raden"]=12,
 	["mnzak-raden"]=4,
 	["moaana-galakras"]=17,
@@ -8044,7 +8046,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["moonrip-raden"]=12,
 	["moonspellol-galakras"]=14,
 	["møønstár-arugal-au"]=5,
-	["møonxz-raden"]=17,
+	["møonxz-raden"]=5,
 	["møønzx-galakras"]=17,
 	["mootski-pagle"]=18,
 	["mopdruid-pagle"]=0,
@@ -9203,7 +9205,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["sludirs-immerseus"]=18,
 	["slumpbucks-raden"]=22,
 	["slumpfoo-raden"]=4,
-	["slumpirlpov-raden"]=1,
 	["slumplord-raden"]=14,
 	["slumplordx-raden"]=14,
 	["smallrass-pagle"]=7,
@@ -9337,6 +9338,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["srmackey-nazgrim"]=7,
 	["ssds-raden"]=3,
 	["ßeon-raden"]=2,
+	["ßjøø-raden"]=10,
 	["ßlåçkårrøw-raden"]=3,
 	["ßlakee-pagle"]=2,
 	["ßløømtoðèàth-raden"]=2,
