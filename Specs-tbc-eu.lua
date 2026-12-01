@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9607 characters, read 2026-12-01 02:40 PM.
+-- Region tbc-eu, 9610 characters, read 2026-12-01 03:17 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4828,8 +4828,10 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["lysel-spineshatter"]=111,
 	["lyseria-spineshatter"]=50,
 	["lyssera-spineshatter"]=41,
+	["lyswr-spineshatter"]=11,
 	["lyxos-spineshatter"]=11,
 	["maastaveto-spineshatter"]=60,
+	["maasterxd-spineshatter"]=100,
 	["macancheese-spineshatter"]=81,
 	["macecarries-thunderstrike"]=71,
 	["macestunx-spineshatter"]=30,
@@ -9335,6 +9337,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["zajee-spineshatter"]=60,
 	["zal-spineshatter"]=21,
 	["zala-spineshatter"]=50,
+	["zalguu-spineshatter"]=10,
 	["zall-spineshatter"]=51,
 	["zamarotti-spineshatter"]=20,
 	["zamoria-thunderstrike"]=31,
@@ -14376,8 +14379,10 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["lysel-spineshatter"]=11,
 	["lyseria-spineshatter"]=19,
 	["lyssera-spineshatter"]=1,
+	["lyswr-spineshatter"]=5,
 	["lyxos-spineshatter"]=3,
 	["maastaveto-spineshatter"]=1,
+	["maasterxd-spineshatter"]=10,
 	["macancheese-spineshatter"]=22,
 	["macecarries-thunderstrike"]=5,
 	["macestunx-spineshatter"]=5,
@@ -18945,6 +18950,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["zajee-spineshatter"]=1,
 	["zal-spineshatter"]=12,
 	["zala-spineshatter"]=9,
+	["zalguu-spineshatter"]=10,
 	["zall-spineshatter"]=2,
 	["zamarotti-spineshatter"]=13,
 	["zamoria-thunderstrike"]=17,
