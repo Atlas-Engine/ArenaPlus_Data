@@ -1577,6 +1577,7 @@ ns.TITLES_BY_REGION["us"] = {
 	["bals-pagle"] = "401,402,1174,2090",
 	["hardflip-pagle"] = "401,407,1174",
 	["hedensk-pagle"] = "401,402,1174,2090",
+	["immutt-pagle"] = "407,1159,1174,2090,2092,2093,5266",
 	["mageblackrat-pagle"] = "404,1159,1174,2090,2092,2093,5266",
 	["missrollings-pagle"] = "403,1159,1174,2090,2092,2093",
 	["persa-nazgrim"] = "1159,1174,2090",
