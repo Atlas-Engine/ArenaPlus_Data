@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796234312,
-	builtText = "2026-12-02 12:58 PM",
+	built = 1796237913,
+	builtText = "2026-12-02 01:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,31 +31,26 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 4, 0, 35, 699 },
-			["Quirkydomes|dreamscythe"] = { 4, 0, 34, 699 },
-			["Råe|nightslayer"] = { 3, 1, 7, 700 },
-			["Ariiana|nightslayer"] = { 2, 1, -23, 654 },
-			["Gzlol|dreamscythe"] = { 1, 2, -14, 700 },
-			["Swåcked|nightslayer"] = { 2, 1, 10, 653 },
-			["Notwzbx|dreamscythe"] = { 0, 1, -9, 700 },
+			["Ariiana|nightslayer"] = { 2, 0, 0, 714 },
+			["Swåcked|nightslayer"] = { 2, 0, 10, 713 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Abreez|nightslayer"] = { 13, 3, 51, 745 },
-			["Hotrae|nightslayer"] = { 13, 3, 43, 810 },
-			["Ryanin|dreamscythe"] = { 6, 7, -41, 898 },
-			["Gzlol|dreamscythe"] = { 3, 8, -52, 700 },
-			["Notwzbx|dreamscythe"] = { 4, 2, -6, 700 },
-			["Faeriejane|nightslayer"] = { 3, 1, 4, 786 },
-			["Grazmelkan|dreamscythe"] = { 4, 0, 35, 699 },
-			["Quirkydomes|dreamscythe"] = { 4, 0, 34, 699 },
-			["Råe|nightslayer"] = { 3, 1, 7, 700 },
-			["Ariiana|nightslayer"] = { 2, 1, -23, 654 },
-			["Swåcked|nightslayer"] = { 2, 1, 10, 653 },
-			["Dillytree|dreamscythe"] = { 1, 1, 2, 754 },
-			["Kdawgr|nightslayer"] = { 2, 0, 5, 978 },
-			["Shaky|nightslayer"] = { 2, 0, 5, 978 },
+			["Abreez|nightslayer"] = { 13, 3, 51, 805 },
+			["Hotrae|nightslayer"] = { 13, 3, 43, 870 },
+			["Ryanin|dreamscythe"] = { 6, 7, -41, 959 },
+			["Gzlol|dreamscythe"] = { 3, 8, -52, 760 },
+			["Notwzbx|dreamscythe"] = { 4, 2, -6, 760 },
+			["Faeriejane|nightslayer"] = { 3, 1, 4, 846 },
+			["Grazmelkan|dreamscythe"] = { 4, 0, 35, 759 },
+			["Quirkydomes|dreamscythe"] = { 4, 0, 34, 759 },
+			["Råe|nightslayer"] = { 3, 1, 7, 760 },
+			["Ariiana|nightslayer"] = { 2, 1, -23, 714 },
+			["Swåcked|nightslayer"] = { 2, 1, 10, 713 },
+			["Dillytree|dreamscythe"] = { 1, 1, 2, 814 },
+			["Kdawgr|nightslayer"] = { 2, 0, 5, 1038 },
+			["Shaky|nightslayer"] = { 2, 0, 5, 1038 },
 		},
 	},
 }

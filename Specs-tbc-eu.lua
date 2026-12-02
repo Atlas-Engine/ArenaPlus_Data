@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9610 characters, read 2026-12-02 12:59 PM.
+-- Region tbc-eu, 9610 characters, read 2026-12-02 01:54 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6371,6 +6371,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["prayforng-spineshatter"]=100,
 	["prayforya-spineshatter"]=30,
 	["praysx-spineshatter"]=50,
+	["prazzh-spineshatter"]=11,
 	["prea-spineshatter"]=51,
 	["prebenx-thunderstrike"]=21,
 	["predatorcxd-spineshatter"]=21,
@@ -11000,7 +11001,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["cortêz-spineshatter"]=3,
 	["corvaz-spineshatter"]=8,
 	["cosmicbeing-spineshatter"]=1,
-	["cosmoboy-spineshatter"]=3,
+	["cosmoboy-spineshatter"]=19,
 	["cøunterwømen-spineshatter"]=9,
 	["courixd-thunderstrike"]=1,
 	["covaluu-spineshatter"]=5,
@@ -15944,7 +15945,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["prayforng-spineshatter"]=7,
 	["prayforya-spineshatter"]=2,
 	["praysx-spineshatter"]=3,
-	["prazzh-spineshatter"]=0,
+	["prazzh-spineshatter"]=10,
 	["prea-spineshatter"]=2,
 	["prebenx-thunderstrike"]=5,
 	["predatorcxd-spineshatter"]=5,
