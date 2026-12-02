@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-12-02 04:59 PM.
+-- Region us, 5204 characters, read 2026-12-02 05:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5853,7 +5853,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["concencrapes-pagle"]=2,
 	["conclusive-galakras"]=3,
 	["conjrexcuses-pagle"]=1,
-	["constantinej-raden"]=13,
+	["constantinej-raden"]=9,
 	["coochiemnstr-raden"]=1,
 	["coorsbanq-galakras"]=20,
 	["cooterflute-raden"]=7,
@@ -6172,7 +6172,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["djstinkynutz-pagle"]=6,
 	["djsuds-pagle"]=13,
 	["djswaglordz-raden"]=17,
-	["djwcb-nazgrim"]=13,
+	["djwcb-nazgrim"]=9,
 	["dkboii-pagle"]=25,
 	["dkcovid-galakras"]=6,
 	["dkingg-pagle"]=0,
@@ -6469,7 +6469,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["fáded-pagle"]=21,
 	["fadingstars-pagle"]=17,
 	["faex-arugal-au"]=1,
-	["faexypriest-arugal-au"]=13,
+	["faexypriest-arugal-au"]=9,
 	["faiderh-nazgrim"]=20,
 	["faiders-raden"]=3,
 	["failaxz-raden"]=3,
@@ -7197,7 +7197,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["inorie-raden"]=4,
 	["insomniaxx-pagle"]=14,
 	["instantcarry-raden"]=10,
-	["integrityqt-pagle"]=13,
+	["integrityqt-pagle"]=9,
 	["intercepts-pagle"]=7,
 	["intrerri-pagle"]=34,
 	["intru-raden"]=3,
@@ -8557,7 +8557,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["porkfriedrai-immerseus"]=4,
 	["portholio-pagle"]=4,
 	["potatoes-arugal-au"]=18,
-	["pouletpoulet-pagle"]=13,
+	["pouletpoulet-pagle"]=9,
 	["pöwër-raden"]=16,
 	["ppaozh-raden"]=3,
 	["ppgp-raden"]=1,
@@ -9702,7 +9702,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["trojanbubble-pagle"]=2,
 	["trojanbubble-raden"]=2,
 	["trojanphobia-pagle"]=9,
-	["trolled-pagle"]=13,
+	["trolled-pagle"]=9,
 	["trôth-galakras"]=16,
 	["troyandk-raden"]=6,
 	["troyann-pagle"]=1,
