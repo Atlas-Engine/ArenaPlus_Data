@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-02 04:59 AM.
+-- Region us, season 14, read 2026-12-02 05:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-02 04:59 AM",
-	checkedEpoch = 1796205569,
+	checked = "2026-12-02 05:59 AM",
+	checkedEpoch = 1796209169,
 	snapshot = "2026-12-02 09:15",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1133 -- the API stops here, short of the cutoff
@@ -413,12 +413,12 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=370, name="Letmetrap", realm="pagle", rating=2335, won=104, lost=84, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=370, name="Soapyx", realm="raden", rating=2335, won=82, lost=54, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=373, name="Gordonslaya", realm="pagle", rating=2334, won=145, lost=101, faction="ALLIANCE", mr=2356, dr=0, dk=3 },
-		{ rank=374, name="Bàng", realm="galakras", rating=2333, won=115, lost=96, faction="HORDE", dr=0, dk=2 },
-		{ rank=374, name="Syssian", realm="raden", rating=2333, won=118, lost=108, faction="HORDE", mr=2353, dr=0, dk=2 },
-		{ rank=376, name="Evilxshamwow", realm="raden", rating=2332, won=88, lost=77, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=376, name="Jellybeans", realm="raden", rating=2332, won=74, lost=43, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=376, name="Longbeef", realm="raden", rating=2332, won=99, lost=94, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=379, name="Statticw", realm="arugal-au", rating=2330, won=107, lost=87, faction="ALLIANCE", mr=2341, dr=-11, dk=26 },
+		{ rank=373, name="Statticw", realm="arugal-au", rating=2334, won=109, lost=88, faction="ALLIANCE", mr=2341, dr=-7, dk=20 },
+		{ rank=375, name="Bàng", realm="galakras", rating=2333, won=115, lost=96, faction="HORDE", dr=0, dk=3 },
+		{ rank=375, name="Syssian", realm="raden", rating=2333, won=118, lost=108, faction="HORDE", mr=2353, dr=0, dk=3 },
+		{ rank=377, name="Evilxshamwow", realm="raden", rating=2332, won=88, lost=77, faction="ALLIANCE", dr=0, dk=3 },
+		{ rank=377, name="Jellybeans", realm="raden", rating=2332, won=74, lost=43, faction="ALLIANCE", dr=0, dk=3 },
+		{ rank=377, name="Longbeef", realm="raden", rating=2332, won=99, lost=94, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=380, name="Ecafkcufhi", realm="raden", rating=2329, won=407, lost=379, faction="ALLIANCE", mr=2391, dr=3, dk=1 },
 		{ rank=381, name="Daburghcuz", realm="pagle", rating=2327, won=572, lost=542, faction="HORDE", mr=2463, dr=-24, dk=41 },
 		{ rank=381, name="Ròach", realm="galakras", rating=2327, won=106, lost=92, faction="HORDE", dr=0, dk=3 },
