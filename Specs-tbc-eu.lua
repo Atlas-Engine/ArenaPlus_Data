@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9610 characters, read 2026-12-01 03:17 PM.
+-- Region tbc-eu, 9610 characters, read 2026-12-01 06:41 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -11159,7 +11159,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["daîsho-spineshatter"]=5,
 	["daisycow-spineshatter"]=1,
 	["daisydor-spineshatter"]=1,
-	["daisyqt-spineshatter"]=2,
+	["daisyqt-spineshatter"]=8,
 	["dajmont-spineshatter"]=1,
 	["dakaa-spineshatter"]=4,
 	["dakeria-spineshatter"]=2,
@@ -15659,7 +15659,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["pajdokoma-spineshatter"]=1,
 	["pakidoc-spineshatter"]=2,
 	["pakrestra-spineshatter"]=0,
-	["palabola-spineshatter"]=26,
+	["palabola-spineshatter"]=7,
 	["palacent-spineshatter"]=7,
 	["palachx-spineshatter"]=5,
 	["palarsdin-thunderstrike"]=10,
@@ -17819,7 +17819,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["terradru-thunderstrike"]=1,
 	["terreth-thunderstrike"]=20,
 	["terrorgheist-spineshatter"]=13,
-	["teruska-spineshatter"]=2,
+	["teruska-spineshatter"]=8,
 	["terwind-spineshatter"]=7,
 	["teslash-spineshatter"]=1,
 	["teslash-thunderstrike"]=1,
@@ -18616,7 +18616,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["wickeddiana-spineshatter"]=14,
 	["wickman-spineshatter"]=13,
 	["wifesmasher-spineshatter"]=11,
-	["wikick-thunderstrike"]=5,
+	["wikick-thunderstrike"]=15,
 	["wikous-spineshatter"]=4,
 	["wildmom-spineshatter"]=6,
 	["wildrooster-spineshatter"]=1,
