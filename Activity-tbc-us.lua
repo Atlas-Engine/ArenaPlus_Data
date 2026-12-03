@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796306315,
-	builtText = "2026-12-03 08:58 AM",
+	built = 1796309912,
+	builtText = "2026-12-03 09:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,18 +31,18 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 640 },
-			["Gzlol|dreamscythe"] = { 5, 2, 2, 640 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 640 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 640 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 700 },
+			["Gzlol|dreamscythe"] = { 5, 2, 2, 700 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 700 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 700 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 640 },
-			["Gzlol|dreamscythe"] = { 5, 2, 2, 640 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 640 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 640 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 700 },
+			["Gzlol|dreamscythe"] = { 5, 2, 2, 700 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 700 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 700 },
 		},
 	},
 }
