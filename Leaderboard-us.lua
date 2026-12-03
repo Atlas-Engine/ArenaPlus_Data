@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-02 05:59 PM.
+-- Region us, season 14, read 2026-12-02 06:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-02 05:59 PM",
-	checkedEpoch = 1796252369,
+	checked = "2026-12-02 06:59 PM",
+	checkedEpoch = 1796255970,
 	snapshot = "2026-12-02 21:15",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1135 -- the API stops here, short of the cutoff
@@ -4001,15 +4001,15 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=3949, name="Victhor", realm="pagle", rating=1671, won=121, lost=180, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=3960, name="Aweminuz", realm="nazgrim", rating=1670, won=41, lost=49, faction="HORDE", dr=0, dk=3 },
 		{ rank=3960, name="Cachondilla", realm="pagle", rating=1670, won=43, lost=39, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=3960, name="Firephantom", realm="immerseus", rating=1670, won=1367, lost=2330, faction="HORDE", mr=1746 },
 		{ rank=3960, name="Flapperoni", realm="pagle", rating=1670, won=28, lost=21, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=3960, name="Linearly", realm="pagle", rating=1670, won=96, lost=118, faction="HORDE", mr=1696, dr=0, dk=3 },
 		{ rank=3960, name="Mixupgame", realm="pagle", rating=1670, won=26, lost=48, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=3960, name="Mjhunter", realm="galakras", rating=1670, won=57, lost=47, faction="HORDE", dr=0, dk=3 },
 		{ rank=3960, name="Oakshalaa", realm="benediction", rating=1670, won=55, lost=132, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=3960, name="Roguehl", realm="pagle", rating=1670, won=138, lost=220, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=3969, name="Cacajota", realm="pagle", rating=1669, won=69, lost=83, faction="HORDE", dr=0, dk=4 },
-		{ rank=3969, name="Hairarmpit", realm="benediction", rating=1669, won=56, lost=75, faction="ALLIANCE", mr=1709, dr=0, dk=4 },
+		{ rank=3968, name="Cacajota", realm="pagle", rating=1669, won=69, lost=83, faction="HORDE", dr=0, dk=3 },
+		{ rank=3968, name="Firephantom", realm="immerseus", rating=1669, won=1367, lost=2331, faction="HORDE", mr=1746 },
+		{ rank=3968, name="Hairarmpit", realm="benediction", rating=1669, won=56, lost=75, faction="ALLIANCE", mr=1709, dr=0, dk=3 },
 		{ rank=3971, name="Isbxr", realm="raden", rating=1668, won=27, lost=14, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=3971, name="Kaick", realm="pagle", rating=1668, won=47, lost=44, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=3971, name="Marna", realm="pagle", rating=1668, won=26, lost=23, faction="ALLIANCE", dr=0, dk=4 },

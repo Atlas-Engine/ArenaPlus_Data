@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 440 characters, 393 glyph names, read 2026-12-02 05:20 PM.
+-- Region us, 440 characters, 393 glyph names, read 2026-12-02 06:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -447,46 +447,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[605]="Dominate Mind",
-	[6789]="Mortal Coil",
-	[10060]="Power Infusion",
-	[14062]="Nightstalker",
-	[30283]="Shadowfury",
-	[31230]="Cheat Death",
-	[108210]="Nerve Strike",
-	[108212]="Burst of Speed",
-	[108359]="Dark Regeneration",
-	[108415]="Soul Link",
-	[108482]="Unbound Will",
-	[108499]="Grimoire of Supremacy",
-	[108503]="Grimoire of Sacrifice",
-	[108505]="Archimonde's Darkness",
-	[108920]="Void Tendrils",
-	[108945]="Angelic Bulwark",
-	[109142]="Twist of Fate",
-	[109186]="From Darkness, Comes Light",
 	[109212]="Spirit Bond",
 	[109248]="Binding Shot",
 	[109306]="Thrill of the Hunt",
-	[110744]="Divine Star",
-	[110913]="Dark Bargain",
-	[111397]="Blood Horror",
-	[112833]="Spectral Guise",
-	[115098]="Chi Wave",
-	[115399]="Chi Brew",
-	[116841]="Tiger's Lust",
-	[116847]="Rushing Jade Wind",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
-	[119381]="Leg Sweep",
-	[120517]="Halo",
 	[120679]="Dire Beast",
-	[121536]="Angelic Feather",
-	[122280]="Healing Elixirs",
-	[123904]="Invoke Xuen, the White Tiger",
-	[131511]="Prey on the Weak",
 	[131894]="A Murder of Crows",
-	[137619]="Marked for Death",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.

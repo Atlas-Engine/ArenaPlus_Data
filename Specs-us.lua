@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-12-02 05:59 PM.
+-- Region us, 5204 characters, read 2026-12-02 06:54 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -984,7 +984,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["dankenstein-lei-shen"]=20,
 	["dankorbs-pagle"]=41,
 	["dankshots-lei-shen"]=20,
-	["danuhai-pagle"]=31,
 	["danyshadow-raden"]=10,
 	["dárckness-pagle"]=41,
 	["darcktide-raden"]=10,
@@ -5981,7 +5980,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["dankenstein-lei-shen"]=22,
 	["dankorbs-pagle"]=4,
 	["dankshots-lei-shen"]=3,
-	["danuhai-pagle"]=19,
+	["danuhai-pagle"]=0,
 	["danyshadow-raden"]=21,
 	["dárckness-pagle"]=5,
 	["darcktide-raden"]=7,
@@ -5989,7 +5988,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["darkavengerr-pagle"]=28,
 	["darkcurador-nazgrim"]=13,
 	["darkdankdope-raden"]=10,
-	["darkdeamon-pagle"]=1,
+	["darkdeamon-pagle"]=11,
 	["darkdknight-pagle"]=6,
 	["darkestcyn-galakras"]=28,
 	["darkferocity-pagle"]=21,
