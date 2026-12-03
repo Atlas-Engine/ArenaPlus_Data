@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-12-03 03:54 AM.
+-- Region us, 5204 characters, read 2026-12-03 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2460,7 +2460,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["korlicww-raden"]=11,
 	["korrdruid-raden"]=40,
 	["kosovô-benediction"]=31,
-	["kosutoko-pagle"]=41,
 	["kotatsuya-pagle"]=20,
 	["koval-nazgrim"]=11,
 	["koval-raden"]=11,
@@ -7521,7 +7520,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["korlicww-raden"]=10,
 	["korrdruid-raden"]=5,
 	["kosovô-benediction"]=9,
-	["kosutoko-pagle"]=5,
+	["kosutoko-pagle"]=0,
 	["kotatsuya-pagle"]=7,
 	["koval-nazgrim"]=4,
 	["koval-raden"]=4,
@@ -8035,13 +8034,13 @@ ns.SPECS_BY_REGION["us"] = {
 	["monuei-raden"]=10,
 	["moobookaiyah-galakras"]=7,
 	["mooleone-pagle"]=5,
-	["mòónfirebeam-raden"]=5,
+	["mòónfirebeam-raden"]=12,
 	["moonloon-pagle"]=17,
 	["moonpieelite-immerseus"]=1,
 	["moonrip-raden"]=12,
 	["moonspellol-galakras"]=14,
 	["møønstár-arugal-au"]=5,
-	["møonxz-raden"]=5,
+	["møonxz-raden"]=17,
 	["møønzx-galakras"]=17,
 	["mootski-pagle"]=18,
 	["mopdruid-pagle"]=0,
