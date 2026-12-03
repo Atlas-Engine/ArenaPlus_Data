@@ -20,48 +20,47 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796273921,
-	builtText = "2026-12-02 11:58 PM",
+	built = 1796277519,
+	builtText = "2026-12-03 12:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 100 },
-			["Gzlol|dreamscythe"] = { 5, 2, 2, 100 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 100 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 100 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 160 },
+			["Gzlol|dreamscythe"] = { 5, 2, 2, 160 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 160 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 160 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 100 },
-			["Gzlol|dreamscythe"] = { 5, 2, 2, 100 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 100 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 100 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 160 },
+			["Gzlol|dreamscythe"] = { 5, 2, 2, 160 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 160 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 160 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 100 },
-			["Gzlol|dreamscythe"] = { 5, 2, 2, 100 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 100 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 100 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 160 },
+			["Gzlol|dreamscythe"] = { 5, 2, 2, 160 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 160 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 160 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 6, 4, -12, 100 },
-			["Dillytree|dreamscythe"] = { 6, 3, 20, 100 },
-			["Abreez|nightslayer"] = { 5, 0, 18, 1406 },
-			["Grazmelkan|dreamscythe"] = { 4, 0, 35, 1359 },
-			["Quirkydomes|dreamscythe"] = { 4, 0, 34, 1359 },
-			["Råe|nightslayer"] = { 3, 1, 7, 1360 },
-			["Ariiana|nightslayer"] = { 2, 1, -23, 1315 },
-			["Swåcked|nightslayer"] = { 2, 1, 10, 1314 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 100 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 100 },
-			["Notwzbx|dreamscythe"] = { 0, 1, -9, 1360 },
+			["Gzlol|dreamscythe"] = { 6, 4, -12, 160 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 160 },
+			["Grazmelkan|dreamscythe"] = { 4, 0, 35, 1419 },
+			["Quirkydomes|dreamscythe"] = { 4, 0, 34, 1419 },
+			["Råe|nightslayer"] = { 3, 1, 7, 1420 },
+			["Ariiana|nightslayer"] = { 2, 1, -23, 1375 },
+			["Swåcked|nightslayer"] = { 2, 1, 10, 1374 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 160 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 160 },
+			["Notwzbx|dreamscythe"] = { 0, 1, -9, 1420 },
 		},
 	},
 }
