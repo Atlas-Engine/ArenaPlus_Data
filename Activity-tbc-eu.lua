@@ -20,37 +20,55 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1796309958,
-	builtText = "2026-12-03 09:59 AM",
+	built = 1796313563,
+	builtText = "2026-12-03 10:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Léxington|spineshatter"] = { 2, 0, 13, 15 },
+			["Tiffster|spineshatter"] = { 2, 0, 15, 15 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Léxington|spineshatter"] = { 2, 0, 13, 15 },
+			["Tiffster|spineshatter"] = { 2, 0, 15, 15 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
+		[1] = {
+			["Léxington|spineshatter"] = { 2, 0, 13, 15 },
+			["Tiffster|spineshatter"] = { 2, 0, 15, 15 },
+		},
 	},
 	[12] = {  -- the last 12 hour(s)
+		[1] = {
+			["Léxington|spineshatter"] = { 2, 0, 13, 15 },
+			["Tiffster|spineshatter"] = { 2, 0, 15, 15 },
+		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Zazazazaa|spineshatter"] = { 9, 5, 9, 945 },
-			["Ellilol|thunderstrike"] = { 9, 3, 61, 1129 },
-			["Shadøwsfall|thunderstrike"] = { 9, 3, 61, 1129 },
-			["Hurtie|spineshatter"] = { 9, 2, 37, 876 },
-			["Imgæy|spineshatter"] = { 6, 5, -27, 1048 },
-			["Primár|spineshatter"] = { 6, 5, -34, 1048 },
-			["Zanven|spineshatter"] = { 9, 2, 34, 876 },
-			["Clivv|spineshatter"] = { 3, 7, -30, 860 },
-			["Daisyqt|spineshatter"] = { 3, 7, -31, 858 },
-			["Rubyjunior|thunderstrike"] = { 8, 2, 10, 1218 },
-			["Vidykravicka|thunderstrike"] = { 8, 2, -8, 1218 },
-			["Lôlgroundit|spineshatter"] = { 5, 3, 34, 1012 },
-			["Nutcracky|spineshatter"] = { 5, 3, 17, 1014 },
-			["Snupydawg|spineshatter"] = { 4, 4, -22, 1077 },
-			["Aaliyah|spineshatter"] = { 2, 0, 10, 945 },
-			["Japuni|spineshatter"] = { 1, 0, 2, 1115 },
-			["Morphh|spineshatter"] = { 1, 0, 2, 1119 },
-			["Takbirlol|spineshatter"] = { 0, 1, -15, 945 },
+			["Zazazazaa|spineshatter"] = { 9, 5, 9, 1005 },
+			["Ellilol|thunderstrike"] = { 9, 3, 61, 1189 },
+			["Shadøwsfall|thunderstrike"] = { 9, 3, 61, 1189 },
+			["Hurtie|spineshatter"] = { 9, 2, 37, 936 },
+			["Imgæy|spineshatter"] = { 6, 5, -27, 1108 },
+			["Primár|spineshatter"] = { 6, 5, -34, 1108 },
+			["Zanven|spineshatter"] = { 9, 2, 34, 936 },
+			["Clivv|spineshatter"] = { 3, 7, -30, 920 },
+			["Daisyqt|spineshatter"] = { 3, 7, -31, 918 },
+			["Rubyjunior|thunderstrike"] = { 8, 2, 10, 1278 },
+			["Vidykravicka|thunderstrike"] = { 8, 2, -8, 1278 },
+			["Lôlgroundit|spineshatter"] = { 5, 3, 34, 1072 },
+			["Nutcracky|spineshatter"] = { 5, 3, 17, 1074 },
+			["Snupydawg|spineshatter"] = { 4, 4, -22, 1137 },
+			["Aaliyah|spineshatter"] = { 2, 0, 10, 1005 },
+			["Léxington|spineshatter"] = { 2, 0, 13, 15 },
+			["Tiffster|spineshatter"] = { 2, 0, 15, 15 },
+			["Japuni|spineshatter"] = { 1, 0, 2, 1175 },
+			["Morphh|spineshatter"] = { 1, 0, 2, 1179 },
+			["Takbirlol|spineshatter"] = { 0, 1, -15, 1005 },
 		},
 	},
 }
