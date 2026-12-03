@@ -20,47 +20,37 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796277519,
-	builtText = "2026-12-03 12:58 AM",
+	built = 1796281116,
+	builtText = "2026-12-03 01:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
-		[1] = {
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 160 },
-			["Gzlol|dreamscythe"] = { 5, 2, 2, 160 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 160 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 160 },
-		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 160 },
-			["Gzlol|dreamscythe"] = { 5, 2, 2, 160 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 160 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 160 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 220 },
+			["Gzlol|dreamscythe"] = { 5, 2, 2, 220 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 220 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 220 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 160 },
-			["Gzlol|dreamscythe"] = { 5, 2, 2, 160 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 160 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 160 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 220 },
+			["Gzlol|dreamscythe"] = { 5, 2, 2, 220 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 220 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 220 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 6, 4, -12, 160 },
-			["Dillytree|dreamscythe"] = { 5, 2, 18, 160 },
-			["Grazmelkan|dreamscythe"] = { 4, 0, 35, 1419 },
-			["Quirkydomes|dreamscythe"] = { 4, 0, 34, 1419 },
-			["Råe|nightslayer"] = { 3, 1, 7, 1420 },
-			["Ariiana|nightslayer"] = { 2, 1, -23, 1375 },
-			["Swåcked|nightslayer"] = { 2, 1, 10, 1374 },
-			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 160 },
-			["Oracklol|dreamscythe"] = { 2, 0, 10, 160 },
-			["Notwzbx|dreamscythe"] = { 0, 1, -9, 1420 },
+			["Dillytree|dreamscythe"] = { 5, 2, 18, 220 },
+			["Gzlol|dreamscythe"] = { 5, 2, 2, 220 },
+			["Ariiana|nightslayer"] = { 2, 0, 0, 1434 },
+			["Moosedeuce|dreamscythe"] = { 2, 0, 17, 220 },
+			["Oracklol|dreamscythe"] = { 2, 0, 10, 220 },
+			["Swåcked|nightslayer"] = { 2, 0, 10, 1434 },
 		},
 	},
 }

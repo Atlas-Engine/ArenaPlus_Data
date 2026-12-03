@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-12-03 12:49 AM.
+-- Region us, 5204 characters, read 2026-12-03 01:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1441,7 +1441,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["eyemkr-raden"]=111,
 	["eyep-pagle"]=50,
 	["eyesaa-pagle"]=101,
-	["ezfist-immerseus"]=21,
 	["eziø-raden"]=11,
 	["ezmunk-galakras"]=20,
 	["ezybakeoven-benediction"]=11,
@@ -6459,7 +6458,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["eyemkr-raden"]=22,
 	["eyep-pagle"]=1,
 	["eyesaa-pagle"]=3,
-	["ezfist-immerseus"]=4,
 	["eziø-raden"]=10,
 	["ezmode-nazgrim"]=0,
 	["ezmunk-galakras"]=27,
@@ -8266,7 +8264,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["notemily-raden"]=2,
 	["notgaylordz-raden"]=17,
 	["notinmypants-raden"]=16,
-	["notluke-raden"]=34,
+	["notluke-raden"]=14,
 	["notmystcdark-pagle"]=7,
 	["notsocially-raden"]=2,
 	["noturtype-pagle"]=13,
@@ -8634,7 +8632,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["quartêrmain-pagle"]=3,
 	["quelss-pagle"]=2,
 	["quesø-pagle"]=29,
-	["questopresto-nazgrim"]=4,
+	["questopresto-nazgrim"]=10,
 	["quickscopex-pagle"]=3,
 	["quickvanish-pagle"]=34,
 	["quinton-lei-shen"]=1,
@@ -9612,7 +9610,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["tiamak-galakras"]=7,
 	["tiarussel-pagle"]=2,
 	["tictactoetem-nazgrim"]=22,
-	["tigrexwp-raden"]=9,
+	["tigrexwp-raden"]=21,
 	["tikky-raden"]=17,
 	["tilted-galakras"]=7,
 	["tiltedx-galakras"]=25,
@@ -10102,6 +10100,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["yimchad-raden"]=19,
 	["yitsung-pagle"]=4,
 	["ynotchopper-pagle"]=23,
+	["ynweaver-nazgrim"]=0,
 	["yogurtz-pagle"]=10,
 	["yohio-galakras"]=4,
 	["yoiboosted-galakras"]=15,
