@@ -20,51 +20,48 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796421515,
-	builtText = "2026-12-04 04:58 PM",
+	built = 1796425116,
+	builtText = "2026-12-04 05:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
-		[1] = {
-			["Duranabolol|nightslayer"] = { 0, 3, -51, 40 },
-		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Dembootys|nightslayer"] = { 3, 0, 22, 91 },
-			["Duranabolol|nightslayer"] = { 0, 3, -51, 40 },
-			["Squinttz|nightslayer"] = { 3, 0, 17, 93 },
+			["Dembootys|nightslayer"] = { 3, 0, 22, 151 },
+			["Duranabolol|nightslayer"] = { 0, 3, -51, 100 },
+			["Squinttz|nightslayer"] = { 3, 0, 17, 153 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Dembootys|nightslayer"] = { 3, 0, 22, 91 },
-			["Duranabolol|nightslayer"] = { 0, 3, -51, 40 },
-			["Squinttz|nightslayer"] = { 3, 0, 17, 93 },
+			["Dembootys|nightslayer"] = { 3, 0, 22, 151 },
+			["Duranabolol|nightslayer"] = { 0, 3, -51, 100 },
+			["Squinttz|nightslayer"] = { 3, 0, 17, 153 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dembootys|nightslayer"] = { 3, 0, 22, 91 },
-			["Duranabolol|nightslayer"] = { 0, 3, -51, 40 },
-			["Squinttz|nightslayer"] = { 3, 0, 17, 93 },
+			["Dembootys|nightslayer"] = { 3, 0, 22, 151 },
+			["Duranabolol|nightslayer"] = { 0, 3, -51, 100 },
+			["Squinttz|nightslayer"] = { 3, 0, 17, 153 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 8, 17, -78, 941 },
-			["Yodead|nightslayer"] = { 8, 17, -79, 941 },
-			["Shigekazu|nightslayer"] = { 18, 2, 110, 940 },
-			["Wílleh|nightslayer"] = { 18, 2, 110, 940 },
-			["Couchman|dreamscythe"] = { 4, 4, -7, 940 },
-			["Gzlol|dreamscythe"] = { 4, 4, -31, 940 },
-			["Coneily|nightslayer"] = { 3, 3, 9, 1102 },
-			["Notwzbx|dreamscythe"] = { 6, 0, 29, 1120 },
-			["Ryanin|dreamscythe"] = { 6, 0, 27, 1151 },
-			["Thundersháft|nightslayer"] = { 3, 3, 3, 1102 },
-			["Dembootys|nightslayer"] = { 3, 0, 22, 91 },
-			["Duranabolol|nightslayer"] = { 0, 3, -51, 40 },
-			["Squinttz|nightslayer"] = { 3, 0, 17, 93 },
-			["Lekiz|dreamscythe"] = { 0, 1, -8, 1120 },
+			["Morepower|nightslayer"] = { 8, 17, -78, 1001 },
+			["Yodead|nightslayer"] = { 8, 17, -79, 1001 },
+			["Shigekazu|nightslayer"] = { 18, 2, 110, 1000 },
+			["Wílleh|nightslayer"] = { 18, 2, 110, 1000 },
+			["Couchman|dreamscythe"] = { 4, 4, -7, 1000 },
+			["Gzlol|dreamscythe"] = { 4, 4, -31, 1000 },
+			["Coneily|nightslayer"] = { 3, 3, 9, 1162 },
+			["Notwzbx|dreamscythe"] = { 6, 0, 29, 1180 },
+			["Ryanin|dreamscythe"] = { 6, 0, 27, 1211 },
+			["Thundersháft|nightslayer"] = { 3, 3, 3, 1162 },
+			["Dembootys|nightslayer"] = { 3, 0, 22, 151 },
+			["Duranabolol|nightslayer"] = { 0, 3, -51, 100 },
+			["Squinttz|nightslayer"] = { 3, 0, 17, 153 },
+			["Lekiz|dreamscythe"] = { 0, 1, -8, 1180 },
 		},
 	},
 }
