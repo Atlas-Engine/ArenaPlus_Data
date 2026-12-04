@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9611 characters, read 2026-12-04 11:34 AM.
+-- Region tbc-eu, 9611 characters, read 2026-12-04 12:54 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -315,6 +315,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["annoncelight-spineshatter"]=101,
 	["anntón-spineshatter"]=10,
 	["anoréxica-spineshatter"]=51,
+	["anothertry-spineshatter"]=31,
 	["anoukix-thunderstrike"]=111,
 	["añt-spineshatter"]=61,
 	["antarticx-spineshatter"]=11,
@@ -7534,6 +7535,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=21,
 	["skufessa-spineshatter"]=31,
 	["skuggnäbben-spineshatter"]=50,
+	["skullords-spineshatter"]=50,
 	["skúm-spineshatter"]=50,
 	["skurki-spineshatter"]=70,
 	["skurkish-spineshatter"]=111,
@@ -9805,7 +9807,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["anntón-spineshatter"]=3,
 	["anoréxica-spineshatter"]=9,
 	["anotherheal-spineshatter"]=0,
-	["anothertry-spineshatter"]=0,
+	["anothertry-spineshatter"]=2,
 	["anoukix-thunderstrike"]=12,
 	["añt-spineshatter"]=1,
 	["antarticx-spineshatter"]=9,
@@ -11085,7 +11087,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["crusax-spineshatter"]=5,
 	["crutuz-spineshatter"]=26,
 	["cruuo-spineshatter"]=18,
-	["crúyff-spineshatter"]=15,
+	["crúyff-spineshatter"]=5,
 	["crydictus-spineshatter"]=5,
 	["cryeth-spineshatter"]=23,
 	["crymez-thunderstrike"]=19,
@@ -11209,7 +11211,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["darkfaid-thunderstrike"]=8,
 	["darkflamez-spineshatter"]=14,
 	["darklinxs-thunderstrike"]=9,
-	["darkmid-spineshatter"]=23,
+	["darkmid-spineshatter"]=11,
 	["darkncreamy-spineshatter"]=15,
 	["darkolak-spineshatter"]=11,
 	["darkowl-spineshatter"]=14,
@@ -17122,7 +17124,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=5,
 	["skufessa-spineshatter"]=2,
 	["skuggnäbben-spineshatter"]=3,
-	["skullords-spineshatter"]=0,
+	["skullords-spineshatter"]=3,
 	["skúm-spineshatter"]=2,
 	["skurki-spineshatter"]=4,
 	["skurkish-spineshatter"]=11,

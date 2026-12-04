@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796403519,
-	builtText = "2026-12-04 11:58 AM",
+	built = 1796407117,
+	builtText = "2026-12-04 12:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,27 +31,27 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 8, 17, -78, 641 },
-			["Yodead|nightslayer"] = { 8, 17, -79, 641 },
-			["Shigekazu|nightslayer"] = { 18, 2, 110, 640 },
-			["Wílleh|nightslayer"] = { 18, 2, 110, 640 },
-			["Couchman|dreamscythe"] = { 4, 4, -7, 640 },
-			["Gzlol|dreamscythe"] = { 4, 4, -31, 640 },
+			["Morepower|nightslayer"] = { 8, 17, -78, 701 },
+			["Shigekazu|nightslayer"] = { 18, 2, 110, 700 },
+			["Wílleh|nightslayer"] = { 18, 2, 110, 700 },
+			["Yodead|nightslayer"] = { 5, 7, -17, 701 },
+			["Couchman|dreamscythe"] = { 4, 4, -7, 700 },
+			["Gzlol|dreamscythe"] = { 4, 4, -31, 700 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 8, 17, -78, 641 },
-			["Yodead|nightslayer"] = { 8, 17, -79, 641 },
-			["Shigekazu|nightslayer"] = { 18, 2, 110, 640 },
-			["Wílleh|nightslayer"] = { 18, 2, 110, 640 },
-			["Gzlol|dreamscythe"] = { 5, 4, -25, 640 },
-			["Couchman|dreamscythe"] = { 4, 4, -7, 640 },
-			["Ryanin|dreamscythe"] = { 7, 0, 32, 852 },
-			["Coneily|nightslayer"] = { 3, 3, 9, 802 },
-			["Notwzbx|dreamscythe"] = { 6, 0, 29, 820 },
-			["Thundersháft|nightslayer"] = { 3, 3, 3, 802 },
-			["Lekiz|dreamscythe"] = { 0, 1, -8, 820 },
+			["Morepower|nightslayer"] = { 8, 17, -78, 701 },
+			["Yodead|nightslayer"] = { 8, 17, -79, 701 },
+			["Shigekazu|nightslayer"] = { 18, 2, 110, 700 },
+			["Wílleh|nightslayer"] = { 18, 2, 110, 700 },
+			["Gzlol|dreamscythe"] = { 5, 4, -25, 700 },
+			["Couchman|dreamscythe"] = { 4, 4, -7, 700 },
+			["Ryanin|dreamscythe"] = { 7, 0, 32, 912 },
+			["Coneily|nightslayer"] = { 3, 3, 9, 862 },
+			["Notwzbx|dreamscythe"] = { 6, 0, 29, 880 },
+			["Thundersháft|nightslayer"] = { 3, 3, 3, 862 },
+			["Lekiz|dreamscythe"] = { 0, 1, -8, 880 },
 		},
 	},
 }
