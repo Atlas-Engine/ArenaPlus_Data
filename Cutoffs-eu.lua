@@ -12,14 +12,14 @@ local ns = ArenaPlusData
 -- Arena title cutoffs, written by tools\UpdateFromBlizzard.ps1 from Blizzard's
 -- own API. Do not edit by hand: rerun the script to refresh.
 --
--- Region eu, season 14, cutoffs last changed 2026-12-02 09:14 PM, last checked 2026-12-03 06:00 PM.
+-- Region eu, season 14, cutoffs last changed 2026-12-02 09:14 PM, last checked 2026-12-03 07:00 PM.
 ns.CUTOFFS_BY_REGION = ns.CUTOFFS_BY_REGION or {}
 
 ns.CUTOFFS_BY_REGION["eu"] = {
 	region  = "eu",
 	updated = "2026-12-02 09:14 PM",
-	checked = "2026-12-03 06:00 PM",
-	checkedEpoch = 1796338807,
+	checked = "2026-12-03 07:00 PM",
+	checkedEpoch = 1796342409,
 
 	[1] = { r1=2741, gladiator=2500, duelist=2276, rival=1947, challenger=1048 }, -- 2v2
 	[2] = { r1=2601, gladiator=2100, duelist=1961, rival=1698, challenger=768 }, -- 3v3
@@ -32,7 +32,7 @@ ns.CUTOFFS_BY_REGION["eu"] = {
 ns.CUTOFF_SLOTS_BY_REGION = ns.CUTOFF_SLOTS_BY_REGION or {}
 
 ns.CUTOFF_SLOTS_BY_REGION["eu"] = {
-	[1] = { r1=34, gladiator=218, duelist=616, rival=2197 }, -- 2v2
+	[1] = { r1=34, gladiator=218, duelist=615, rival=2197 }, -- 2v2
 	[2] = { r1=33, gladiator=203, duelist=230, rival=326, challenger=696 }, -- 3v3
 	[3] = { r1=19, gladiator=114, duelist=123, rival=123, challenger=123 }, -- 5v5
 	[4] = { r1=9, duelist=25, rival=106, challenger=432 }, -- rbg
