@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9611 characters, read 2026-12-03 08:59 PM.
+-- Region tbc-eu, 9611 characters, read 2026-12-03 09:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -8856,7 +8856,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["vishyate-spineshatter"]=60,
 	["vitalyazloy-spineshatter"]=61,
 	["vitaøne-spineshatter"]=50,
-	["vitatwø-spineshatter"]=50,
 	["vitziozosx-spineshatter"]=70,
 	["vivalamexica-spineshatter"]=11,
 	["vivalavulva-thunderstrike"]=101,
@@ -17123,6 +17122,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=5,
 	["skufessa-spineshatter"]=2,
 	["skuggnäbben-spineshatter"]=3,
+	["skullords-spineshatter"]=0,
 	["skúm-spineshatter"]=2,
 	["skurki-spineshatter"]=4,
 	["skurkish-spineshatter"]=11,
@@ -18461,7 +18461,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["vishyate-spineshatter"]=1,
 	["vitalyazloy-spineshatter"]=20,
 	["vitaøne-spineshatter"]=3,
-	["vitatwø-spineshatter"]=3,
 	["vitziozosx-spineshatter"]=9,
 	["vivalamexica-spineshatter"]=13,
 	["vivalavulva-thunderstrike"]=7,

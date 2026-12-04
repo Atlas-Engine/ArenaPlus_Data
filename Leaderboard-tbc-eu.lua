@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-03 08:59 PM.
+-- Region tbc-eu, season 3, read 2026-12-03 09:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,9 +32,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-03 08:59 PM",
-	checkedEpoch = 1796349540,
-	snapshot = "2026-12-03 23:14",
+	checked = "2026-12-03 09:58 PM",
+	checkedEpoch = 1796353138,
+	snapshot = "2026-12-04 02:14",
 
 	[1] = {  -- 2v2, 5010 places, down to rating 1474 -- the API stops here, short of the cutoff
 		{ rank=1, name="Beryboss", realm="spineshatter", rating=2741, won=113, lost=39, faction="HORDE", mr=2744, dr=0, dk=0 },
@@ -2295,7 +2295,7 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=2256, name="Aylix", realm="spineshatter", rating=1982, won=76, lost=64, faction="ALLIANCE", mr=2007, dr=0, dk=0 },
 		{ rank=2256, name="Jjks", realm="spineshatter", rating=1982, won=55, lost=50, faction="HORDE", mr=1997, dr=0, dk=0 },
 		{ rank=2256, name="Lurnicouette", realm="spineshatter", rating=1982, won=76, lost=64, faction="ALLIANCE", mr=2007, dr=0, dk=0 },
-		{ rank=2256, name="Vitatwø", realm="spineshatter", rating=1982, won=91, lost=61, faction="HORDE", mr=2155, dr=-140, dk=1225 },
+		{ rank=2256, name="Skullords", realm="spineshatter", rating=1982, won=91, lost=61, faction="HORDE" },
 		{ rank=2260, name="Fionluisant", realm="spineshatter", rating=1981, won=102, lost=95, faction="HORDE", mr=1985, dr=0, dk=1 },
 		{ rank=2260, name="Nawbie", realm="spineshatter", rating=1981, won=60, lost=43, faction="HORDE", dr=0, dk=1 },
 		{ rank=2260, name="Paperpete", realm="spineshatter", rating=1981, won=109, lost=105, faction="HORDE", mr=2038, dr=0, dk=1 },
