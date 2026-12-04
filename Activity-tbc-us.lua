@@ -20,53 +20,47 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796356715,
-	builtText = "2026-12-03 10:58 PM",
+	built = 1796360314,
+	builtText = "2026-12-03 11:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
-		[1] = {
-			["Coneily|nightslayer"] = { 3, 3, 9, 22 },
-			["Notwzbx|dreamscythe"] = { 6, 0, 29, 40 },
-			["Thundersháft|nightslayer"] = { 3, 3, 3, 22 },
-			["Lekiz|dreamscythe"] = { 0, 1, -8, 40 },
-		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Coneily|nightslayer"] = { 3, 3, 9, 22 },
-			["Notwzbx|dreamscythe"] = { 6, 0, 29, 40 },
-			["Ryanin|dreamscythe"] = { 6, 0, 27, 71 },
-			["Thundersháft|nightslayer"] = { 3, 3, 3, 22 },
-			["Lekiz|dreamscythe"] = { 0, 1, -8, 40 },
+			["Coneily|nightslayer"] = { 3, 3, 9, 82 },
+			["Notwzbx|dreamscythe"] = { 6, 0, 29, 100 },
+			["Ryanin|dreamscythe"] = { 6, 0, 27, 131 },
+			["Thundersháft|nightslayer"] = { 3, 3, 3, 82 },
+			["Lekiz|dreamscythe"] = { 0, 1, -8, 100 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Coneily|nightslayer"] = { 3, 3, 9, 22 },
-			["Notwzbx|dreamscythe"] = { 6, 0, 29, 40 },
-			["Ryanin|dreamscythe"] = { 6, 0, 27, 71 },
-			["Thundersháft|nightslayer"] = { 3, 3, 3, 22 },
-			["Lekiz|dreamscythe"] = { 0, 1, -8, 40 },
+			["Coneily|nightslayer"] = { 3, 3, 9, 82 },
+			["Notwzbx|dreamscythe"] = { 6, 0, 29, 100 },
+			["Ryanin|dreamscythe"] = { 6, 0, 27, 131 },
+			["Thundersháft|nightslayer"] = { 3, 3, 3, 82 },
+			["Lekiz|dreamscythe"] = { 0, 1, -8, 100 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 7, 0, 32, 71 },
-			["Coneily|nightslayer"] = { 3, 3, 9, 22 },
-			["Notwzbx|dreamscythe"] = { 6, 0, 29, 40 },
-			["Thundersháft|nightslayer"] = { 3, 3, 3, 22 },
-			["Gzlol|dreamscythe"] = { 1, 0, 6, 400 },
-			["Lekiz|dreamscythe"] = { 0, 1, -8, 40 },
+			["Ryanin|dreamscythe"] = { 7, 0, 32, 131 },
+			["Coneily|nightslayer"] = { 3, 3, 9, 82 },
+			["Notwzbx|dreamscythe"] = { 6, 0, 29, 100 },
+			["Thundersháft|nightslayer"] = { 3, 3, 3, 82 },
+			["Gzlol|dreamscythe"] = { 1, 0, 6, 460 },
+			["Lekiz|dreamscythe"] = { 0, 1, -8, 100 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 7, 0, 32, 71 },
-			["Coneily|nightslayer"] = { 3, 3, 9, 22 },
-			["Notwzbx|dreamscythe"] = { 6, 0, 29, 40 },
-			["Thundersháft|nightslayer"] = { 3, 3, 3, 22 },
-			["Gzlol|dreamscythe"] = { 1, 0, 6, 400 },
-			["Lekiz|dreamscythe"] = { 0, 1, -8, 40 },
+			["Ryanin|dreamscythe"] = { 7, 0, 32, 131 },
+			["Coneily|nightslayer"] = { 3, 3, 9, 82 },
+			["Notwzbx|dreamscythe"] = { 6, 0, 29, 100 },
+			["Thundersháft|nightslayer"] = { 3, 3, 3, 82 },
+			["Gzlol|dreamscythe"] = { 1, 0, 6, 460 },
+			["Lekiz|dreamscythe"] = { 0, 1, -8, 100 },
 		},
 	},
 }
