@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-05 02:58 PM.
+-- Region tbc-us, season 3, read 2026-12-05 03:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-05 02:58 PM",
-	checkedEpoch = 1796500696,
+	checked = "2026-12-05 03:58 PM",
+	checkedEpoch = 1796504296,
 	snapshot = "2026-12-05 18:19",
 
 	[1] = {  -- 2v2, 5011 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -158,15 +158,15 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=119, name="Shunning", realm="nightslayer", rating=2321, won=239, lost=144, faction="ALLIANCE", mr=2351, dr=0, dk=0 },
 		{ rank=120, name="Blondish", realm="nightslayer", rating=2318, won=628, lost=553, faction="ALLIANCE", mr=2353, dr=0, dk=0 },
 		{ rank=121, name="Youngthugysl", realm="nightslayer", rating=2317, won=185, lost=136, faction="ALLIANCE", mr=2340, dr=0, dk=0 },
+		{ rank=122, name="Allbirds", realm="nightslayer", rating=2315, won=102, lost=53, faction="ALLIANCE", mr=2336, dr=9, dk=-11 },
 		{ rank=122, name="Goonergary", realm="nightslayer", rating=2315, won=72, lost=30, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=123, name="Cxo", realm="nightslayer", rating=2314, won=639, lost=540, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=123, name="Kdawgr", realm="nightslayer", rating=2314, won=132, lost=86, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=125, name="Bigfacesb", realm="nightslayer", rating=2313, won=168, lost=120, faction="ALLIANCE", mr=2326, dr=0, dk=0 },
-		{ rank=125, name="Bigsea", realm="nightslayer", rating=2313, won=144, lost=86, faction="ALLIANCE", mr=2324, dr=0, dk=0 },
-		{ rank=125, name="Shaky", realm="nightslayer", rating=2313, won=195, lost=150, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=128, name="Soyamilk", realm="nightslayer", rating=2312, won=127, lost=86, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=128, name="Trakz", realm="nightslayer", rating=2312, won=180, lost=123, faction="HORDE", mr=2337, dr=0, dk=0 },
-		{ rank=130, name="Allbirds", realm="nightslayer", rating=2310, won=97, lost=53, faction="ALLIANCE", mr=2336, dr=4, dk=-3 },
+		{ rank=124, name="Cxo", realm="nightslayer", rating=2314, won=639, lost=540, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=124, name="Kdawgr", realm="nightslayer", rating=2314, won=132, lost=86, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=126, name="Bigfacesb", realm="nightslayer", rating=2313, won=168, lost=120, faction="ALLIANCE", mr=2326, dr=0, dk=1 },
+		{ rank=126, name="Bigsea", realm="nightslayer", rating=2313, won=144, lost=86, faction="ALLIANCE", mr=2324, dr=0, dk=1 },
+		{ rank=126, name="Shaky", realm="nightslayer", rating=2313, won=195, lost=150, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=129, name="Soyamilk", realm="nightslayer", rating=2312, won=127, lost=86, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=129, name="Trakz", realm="nightslayer", rating=2312, won=180, lost=123, faction="HORDE", mr=2337, dr=0, dk=1 },
 		{ rank=131, name="Blakecallow", realm="nightslayer", rating=2309, won=84, lost=39, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=131, name="Lxr", realm="nightslayer", rating=2309, won=131, lost=79, faction="HORDE", dr=0, dk=1 },
 		{ rank=133, name="Pennywies", realm="nightslayer", rating=2307, won=175, lost=140, faction="HORDE", dr=0, dk=1 },
@@ -602,7 +602,7 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=562, name="Figglez", realm="nightslayer", rating=2118, won=120, lost=87, faction="HORDE", mr=2166, dr=0, dk=0 },
 		{ rank=562, name="Rbtnd", realm="nightslayer", rating=2118, won=60, lost=39, faction="HORDE", dr=0, dk=0 },
 		{ rank=562, name="Shancex", realm="nightslayer", rating=2118, won=95, lost=75, faction="HORDE", mr=2183, dr=0, dk=0 },
-		{ rank=562, name="Swky", realm="nightslayer", rating=2118, won=661, lost=515, faction="ALLIANCE", mr=2334, dr=0, dk=0 },
+		{ rank=562, name="Swky", realm="nightslayer", rating=2118, won=666, lost=515, faction="ALLIANCE", mr=2334, dr=0, dk=0 },
 		{ rank=567, name="Ikzmaj", realm="nightslayer", rating=2117, won=441, lost=396, faction="HORDE", dr=0, dk=0 },
 		{ rank=567, name="Lockyzz", realm="nightslayer", rating=2117, won=77, lost=51, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=567, name="Zasekl", realm="nightslayer", rating=2117, won=234, lost=174, faction="HORDE", mr=2316, dr=0, dk=0 },
