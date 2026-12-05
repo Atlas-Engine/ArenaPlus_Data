@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5203 characters, read 2026-12-04 06:59 PM.
+-- Region us, 5203 characters, read 2026-12-04 07:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -699,7 +699,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["calltoarms-galakras"]=10,
 	["calltoarms-pagle"]=10,
 	["calmish-lei-shen"]=41,
-	["camerano-pagle"]=11,
 	["camiloxdja-galakras"]=41,
 	["candity-arugal-au"]=11,
 	["candykanes-pagle"]=11,
@@ -5678,7 +5677,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["calltoarms-galakras"]=7,
 	["calltoarms-pagle"]=16,
 	["calmish-lei-shen"]=10,
-	["camerano-pagle"]=7,
+	["camerano-pagle"]=0,
 	["camiloxdja-galakras"]=13,
 	["candity-arugal-au"]=18,
 	["candykanes-pagle"]=28,
@@ -7003,7 +7002,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["hojosatoru-raden"]=16,
 	["hojreplol-raden"]=16,
 	["hojville-pagle"]=16,
-	["holidayhamii-pagle"]=16,
+	["holidayhamii-pagle"]=32,
 	["holmz-pagle"]=3,
 	["holtxd-raden"]=7,
 	["holyangelz-pagle"]=2,
