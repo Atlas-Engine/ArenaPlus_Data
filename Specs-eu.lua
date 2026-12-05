@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5376 characters, read 2026-12-05 04:00 PM.
+-- Region eu, 5376 characters, read 2026-12-05 05:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -263,6 +263,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["apxangel-shekzeer"]=11,
 	["aquohard-shekzeer"]=11,
 	["arabarb-ook-ook"]=20,
+	["arabicano-shekzeer"]=11,
 	["arabicanoo-shekzeer"]=41,
 	["aram-everlook"]=10,
 	["aramorth-mirage-raceway"]=20,
@@ -5113,7 +5114,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["Фазеркх-flamegor"]=41,
 	["Фазерхх-flamegor"]=11,
 	["Фантомблэйд-flamegor"]=90,
-	["Фармович-flamegor"]=81,
 	["Фене-flamegor"]=101,
 	["Физза-flamegor"]=111,
 	["Фишинг-flamegor"]=221,
@@ -5381,7 +5381,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["apxangel-shekzeer"]=5,
 	["aquohard-shekzeer"]=2,
 	["arabarb-ook-ook"]=25,
-	["arabicano-shekzeer"]=0,
+	["arabicano-shekzeer"]=17,
 	["arabicanoo-shekzeer"]=3,
 	["aram-everlook"]=26,
 	["aramorth-mirage-raceway"]=1,
@@ -10491,7 +10491,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["Фазеркх-flamegor"]=3,
 	["Фазерхх-flamegor"]=17,
 	["Фантомблэйд-flamegor"]=26,
-	["Фармович-flamegor"]=4,
+	["Фармович-flamegor"]=0,
 	["Фене-flamegor"]=26,
 	["Физза-flamegor"]=19,
 	["Филмарис-flamegor"]=0,
