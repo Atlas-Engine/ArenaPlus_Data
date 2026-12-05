@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9611 characters, read 2026-12-04 05:59 PM.
+-- Region tbc-eu, 9614 characters, read 2026-12-04 06:44 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5307,6 +5307,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["monarchboost-thunderstrike"]=50,
 	["monasterya-thunderstrike"]=60,
 	["monerox-spineshatter"]=50,
+	["moneytreez-thunderstrike"]=50,
 	["mongofoogle-spineshatter"]=70,
 	["mongrel-spineshatter"]=20,
 	["monitwo-spineshatter"]=21,
@@ -6956,6 +6957,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["rothy-spineshatter"]=70,
 	["rotorrz-spineshatter"]=111,
 	["rottà-spineshatter"]=20,
+	["rotzig-thunderstrike"]=50,
 	["rouhees-spineshatter"]=21,
 	["roulett-spineshatter"]=11,
 	["rousseline-spineshatter"]=31,
@@ -7687,6 +7689,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["solomoonz-spineshatter"]=81,
 	["sølvøx-spineshatter"]=51,
 	["somme-spineshatter"]=60,
+	["sonickan-thunderstrike"]=31,
 	["sønnyx-spineshatter"]=21,
 	["sonnyxx-spineshatter"]=41,
 	["sonofkatik-spineshatter"]=71,
@@ -14867,6 +14870,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["monarchboost-thunderstrike"]=9,
 	["monasterya-thunderstrike"]=1,
 	["monerox-spineshatter"]=2,
+	["moneytreez-thunderstrike"]=3,
 	["mongofoogle-spineshatter"]=5,
 	["mongrel-spineshatter"]=14,
 	["monitwo-spineshatter"]=12,
@@ -16539,6 +16543,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["rothy-spineshatter"]=5,
 	["rotorrz-spineshatter"]=11,
 	["rottà-spineshatter"]=23,
+	["rotzig-thunderstrike"]=2,
 	["rouhees-spineshatter"]=12,
 	["roulett-spineshatter"]=7,
 	["rousseline-spineshatter"]=17,
@@ -17280,6 +17285,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["solomoonz-spineshatter"]=4,
 	["sølvøx-spineshatter"]=13,
 	["somme-spineshatter"]=1,
+	["sonickan-thunderstrike"]=2,
 	["sønnyx-spineshatter"]=13,
 	["sonnyxx-spineshatter"]=1,
 	["sonofkatik-spineshatter"]=9,
