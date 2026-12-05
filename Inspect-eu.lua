@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region eu, 454 characters, 390 glyph names, read 2026-12-04 08:20 PM.
+-- Region eu, 454 characters, 390 glyph names, read 2026-12-05 05:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -444,54 +444,12 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[19386]="Wyvern Sting",
-	[29838]="Second Wind",
-	[31230]="Cheat Death",
-	[45529]="Blood Tap",
-	[46968]="Shockwave",
-	[48743]="Death Pact",
-	[51052]="Anti-Magic Zone",
-	[51462]="Runic Corruption",
-	[74001]="Combat Readiness",
 	[79008]="Elusiveness",
-	[82726]="Fervor",
-	[85499]="Speed of Light",
-	[85804]="Selfless Healer",
-	[86172]="Divine Purpose",
-	[87172]="Long Arm of the Law",
-	[96268]="Death's Advance",
-	[103827]="Double Time",
-	[105593]="Fist of Justice",
-	[105622]="Clemency",
-	[105809]="Holy Avenger",
-	[107566]="Staggering Shout",
-	[107570]="Storm Bolt",
-	[108170]="Roiling Blood",
-	[108199]="Gorefiend's Grasp",
-	[108201]="Desecrated Ground",
 	[108208]="Subterfuge",
-	[108209]="Shadow Focus",
 	[108210]="Nerve Strike",
-	[108211]="Leeching Poison",
 	[108212]="Burst of Speed",
 	[108215]="Paralytic Poison",
 	[108216]="Dirty Tricks",
-	[109212]="Spirit Bond",
-	[109215]="Posthaste",
-	[109306]="Thrill of the Hunt",
-	[114015]="Anticipation",
-	[114029]="Safeguard",
-	[114154]="Unbreakable Spirit",
-	[114157]="Execution Sentence",
-	[114163]="Eternal Flame",
-	[114165]="Holy Prism",
-	[114556]="Purgatory",
-	[117050]="Glaive Toss",
-	[119975]="Conversion",
-	[123693]="Plague Leech",
-	[130392]="Blink Strikes",
-	[131511]="Prey on the Weak",
-	[131894]="A Murder of Crows",
 	[137619]="Marked for Death",
 }) do ns.TALENT_NAMES[id] = name end
 
