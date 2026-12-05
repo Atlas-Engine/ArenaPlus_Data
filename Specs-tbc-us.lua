@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9357 characters, read 2026-12-04 10:58 PM.
+-- Region tbc-us, 9357 characters, read 2026-12-04 11:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -10367,7 +10367,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["bubzies-nightslayer"]=1,
 	["buckbaclot-dreamscythe"]=4,
 	["bucked-nightslayer"]=14,
-	["bucketthead-nightslayer"]=8,
+	["bucketthead-nightslayer"]=5,
 	["buckley-nightslayer"]=25,
 	["buckme-dreamscythe"]=1,
 	["buckmild-dreamscythe"]=10,
@@ -12860,7 +12860,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["holyfugh-nightslayer"]=25,
 	["holygooners-nightslayer"]=1,
 	["holyhippo-nightslayer"]=14,
-	["holyphool-dreamscythe"]=11,
+	["holyphool-dreamscythe"]=25,
 	["holyrx-nightslayer"]=14,
 	["holyshiilol-nightslayer"]=1,
 	["holytears-nightslayer"]=14,
@@ -17834,7 +17834,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["varnigan-nightslayer"]=14,
 	["varradan-dreamscythe"]=11,
 	["varrain-nightslayer"]=2,
-	["varuus-dreamscythe"]=15,
+	["varuus-dreamscythe"]=17,
 	["vav-nightslayer"]=8,
 	["vays-nightslayer"]=10,
 	["vba-nightslayer"]=10,
