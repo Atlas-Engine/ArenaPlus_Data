@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-04 11:58 PM.
+-- Region tbc-us, season 3, read 2026-12-05 12:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-04 11:58 PM",
-	checkedEpoch = 1796446695,
+	checked = "2026-12-05 12:58 AM",
+	checkedEpoch = 1796450296,
 	snapshot = "2026-12-05 03:19",
 
 	[1] = {  -- 2v2, 5011 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -420,18 +420,18 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=380, name="Zeedøgg", realm="nightslayer", rating=2182, won=63, lost=37, faction="HORDE", mr=2203, dr=0, dk=0 },
 		{ rank=382, name="Billyjimmi", realm="nightslayer", rating=2181, won=167, lost=132, faction="ALLIANCE", mr=2212, dr=0, dk=0 },
 		{ rank=382, name="Enthozzr", realm="nightslayer", rating=2181, won=146, lost=114, faction="HORDE", mr=2252, dr=0, dk=0 },
+		{ rank=382, name="Shigekazu", realm="nightslayer", rating=2181, won=699, lost=636, faction="HORDE", mr=2202, dr=3, dk=-10 },
 		{ rank=382, name="Skrep", realm="nightslayer", rating=2181, won=222, lost=164, faction="HORDE", mr=2194, dr=0, dk=0 },
-		{ rank=385, name="Dustbanned", realm="nightslayer", rating=2180, won=224, lost=153, faction="ALLIANCE", mr=2311, dr=0, dk=0 },
-		{ rank=385, name="Hardx", realm="nightslayer", rating=2180, won=196, lost=148, faction="HORDE", mr=2193, dr=0, dk=0 },
-		{ rank=385, name="Mãgé", realm="nightslayer", rating=2180, won=232, lost=198, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=388, name="Nanixs", realm="nightslayer", rating=2179, won=176, lost=139, faction="ALLIANCE", mr=2213, dr=0, dk=0 },
-		{ rank=388, name="Outtapockets", realm="nightslayer", rating=2179, won=149, lost=103, faction="ALLIANCE", mr=2199, dr=0, dk=0 },
-		{ rank=388, name="Perra", realm="nightslayer", rating=2179, won=699, lost=655, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=388, name="Sacriifice", realm="nightslayer", rating=2179, won=69, lost=34, faction="HORDE", dr=0, dk=0 },
-		{ rank=392, name="Dotterx", realm="nightslayer", rating=2178, won=112, lost=91, faction="HORDE", mr=2219, dr=0, dk=0 },
-		{ rank=392, name="Freegardy", realm="nightslayer", rating=2178, won=104, lost=90, faction="HORDE", mr=2218, dr=0, dk=0 },
-		{ rank=392, name="Shigekazu", realm="nightslayer", rating=2178, won=697, lost=636, faction="HORDE", mr=2202, dr=0, dk=0 },
-		{ rank=392, name="Wílleh", realm="nightslayer", rating=2178, won=749, lost=698, faction="HORDE", mr=2202, dr=0, dk=0 },
+		{ rank=382, name="Wílleh", realm="nightslayer", rating=2181, won=751, lost=698, faction="HORDE", mr=2202, dr=3, dk=-10 },
+		{ rank=387, name="Dustbanned", realm="nightslayer", rating=2180, won=224, lost=153, faction="ALLIANCE", mr=2311, dr=0, dk=2 },
+		{ rank=387, name="Hardx", realm="nightslayer", rating=2180, won=196, lost=148, faction="HORDE", mr=2193, dr=0, dk=2 },
+		{ rank=387, name="Mãgé", realm="nightslayer", rating=2180, won=232, lost=198, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=390, name="Nanixs", realm="nightslayer", rating=2179, won=176, lost=139, faction="ALLIANCE", mr=2213, dr=0, dk=2 },
+		{ rank=390, name="Outtapockets", realm="nightslayer", rating=2179, won=149, lost=103, faction="ALLIANCE", mr=2199, dr=0, dk=2 },
+		{ rank=390, name="Perra", realm="nightslayer", rating=2179, won=699, lost=655, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=390, name="Sacriifice", realm="nightslayer", rating=2179, won=69, lost=34, faction="HORDE", dr=0, dk=2 },
+		{ rank=394, name="Dotterx", realm="nightslayer", rating=2178, won=112, lost=91, faction="HORDE", mr=2219, dr=0, dk=2 },
+		{ rank=394, name="Freegardy", realm="nightslayer", rating=2178, won=104, lost=90, faction="HORDE", mr=2218, dr=0, dk=2 },
 		{ rank=396, name="Dspt", realm="nightslayer", rating=2177, won=123, lost=99, faction="HORDE", mr=2265, dr=0, dk=0 },
 		{ rank=396, name="Dunstantv", realm="nightslayer", rating=2177, won=97, lost=77, faction="ALLIANCE", mr=2180, dr=0, dk=0 },
 		{ rank=398, name="Creation", realm="nightslayer", rating=2176, won=351, lost=269, faction="HORDE", mr=2225, dr=0, dk=0 },

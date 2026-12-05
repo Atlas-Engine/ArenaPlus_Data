@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-05 12:00 AM.
+-- Region eu, season 14, read 2026-12-05 01:00 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-05 12:00 AM",
-	checkedEpoch = 1796446824,
-	snapshot = "2026-12-05 02:13",
+	checked = "2026-12-05 01:00 AM",
+	checkedEpoch = 1796450413,
+	snapshot = "2026-12-05 05:13",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1048 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2944, won=191, lost=38, faction="ALLIANCE", dr=0, dk=0 },
@@ -2725,22 +2725,22 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=2682, name="Owlcapóne", realm="everlook", rating=1877, won=65, lost=66, faction="HORDE", mr=1926, dr=0, dk=1 },
 		{ rank=2682, name="Pðiddy", realm="shekzeer", rating=1877, won=40, lost=52, faction="ALLIANCE", mr=1918, dr=0, dk=1 },
 		{ rank=2682, name="Pyökkis", realm="shekzeer", rating=1877, won=32, lost=23, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2682, name="Zhili", realm="hoptallus", rating=1877, won=296, lost=398, faction="ALLIANCE", mr=1988, dr=0, dk=1 },
-		{ rank=2688, name="Æscanør", realm="everlook", rating=1876, won=83, lost=85, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2688, name="Hîzzle", realm="everlook", rating=1876, won=79, lost=81, faction="ALLIANCE", mr=1972, dr=0, dk=1 },
-		{ rank=2688, name="Mishlen", realm="shekzeer", rating=1876, won=61, lost=53, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2688, name="Tungsten", realm="shekzeer", rating=1876, won=100, lost=122, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2692, name="Cudder", realm="shekzeer", rating=1875, won=65, lost=66, faction="ALLIANCE", mr=1897, dr=0, dk=1 },
-		{ rank=2692, name="Naomiya", realm="shekzeer", rating=1875, won=61, lost=60, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2692, name="Эдаар", realm="flamegor", rating=1875, won=104, lost=99, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2695, name="Antiidiot", realm="shekzeer", rating=1874, won=36, lost=34, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2695, name="Causeram", realm="garalon", rating=1874, won=65, lost=77, faction="ALLIANCE", mr=1884, dr=0, dk=1 },
-		{ rank=2695, name="Cutzeh", realm="shekzeer", rating=1874, won=51, lost=45, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2695, name="Holylightx", realm="shekzeer", rating=1874, won=52, lost=48, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2695, name="Nossing", realm="auberdine", rating=1874, won=115, lost=121, faction="HORDE", mr=1975, dr=0, dk=1 },
-		{ rank=2695, name="Ragnaros", realm="ook-ook", rating=1874, won=86, lost=80, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2695, name="Raßßi", realm="shekzeer", rating=1874, won=69, lost=64, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=2695, name="Tobilock", realm="shekzeer", rating=1874, won=37, lost=32, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=2687, name="Æscanør", realm="everlook", rating=1876, won=83, lost=85, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2687, name="Hîzzle", realm="everlook", rating=1876, won=79, lost=81, faction="ALLIANCE", mr=1972, dr=0, dk=0 },
+		{ rank=2687, name="Mishlen", realm="shekzeer", rating=1876, won=61, lost=53, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2687, name="Tungsten", realm="shekzeer", rating=1876, won=100, lost=122, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2691, name="Cudder", realm="shekzeer", rating=1875, won=65, lost=66, faction="ALLIANCE", mr=1897, dr=0, dk=0 },
+		{ rank=2691, name="Naomiya", realm="shekzeer", rating=1875, won=61, lost=60, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2691, name="Эдаар", realm="flamegor", rating=1875, won=104, lost=99, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2694, name="Antiidiot", realm="shekzeer", rating=1874, won=36, lost=34, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2694, name="Causeram", realm="garalon", rating=1874, won=65, lost=77, faction="ALLIANCE", mr=1884, dr=0, dk=0 },
+		{ rank=2694, name="Cutzeh", realm="shekzeer", rating=1874, won=51, lost=45, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2694, name="Holylightx", realm="shekzeer", rating=1874, won=52, lost=48, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2694, name="Nossing", realm="auberdine", rating=1874, won=115, lost=121, faction="HORDE", mr=1975, dr=0, dk=0 },
+		{ rank=2694, name="Ragnaros", realm="ook-ook", rating=1874, won=86, lost=80, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2694, name="Raßßi", realm="shekzeer", rating=1874, won=69, lost=64, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2694, name="Tobilock", realm="shekzeer", rating=1874, won=37, lost=32, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=2694, name="Zhili", realm="hoptallus", rating=1874, won=296, lost=399, faction="ALLIANCE", mr=1988, dr=-3, dk=13 },
 		{ rank=2703, name="Krispyrog", realm="shekzeer", rating=1873, won=37, lost=40, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=2703, name="Locketqt", realm="norushen", rating=1873, won=75, lost=72, faction="HORDE", dr=0, dk=1 },
 		{ rank=2703, name="Mannen", realm="shekzeer", rating=1873, won=73, lost=76, faction="ALLIANCE", dr=0, dk=1 },
