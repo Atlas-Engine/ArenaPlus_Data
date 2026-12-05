@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796493514,
-	builtText = "2026-12-05 12:58 PM",
+	built = 1796497114,
+	builtText = "2026-12-05 01:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,31 +30,26 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Grazmelkan|dreamscythe"] = { 18, 2, 68, 691 },
-			["Quirkydomes|dreamscythe"] = { 18, 2, 66, 687 },
-			["Dembootys|nightslayer"] = { 0, 1, -13, 694 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 22, 5, 91, 691 },
-			["Quirkydomes|dreamscythe"] = { 22, 5, 89, 687 },
-			["Fanthom|nightslayer"] = { 5, 5, -1, 880 },
-			["Redubbed|nightslayer"] = { 5, 5, -1, 880 },
-			["Gzlol|dreamscythe"] = { 2, 4, -7, 880 },
-			["Allbirds|nightslayer"] = { 4, 0, 4, 892 },
-			["Dembootys|nightslayer"] = { 3, 1, 9, 694 },
-			["Pays|nightslayer"] = { 4, 0, 57, 894 },
-			["Abreez|nightslayer"] = { 2, 1, -10, 880 },
-			["Creationw|nightslayer"] = { 3, 0, 15, 880 },
-			["Duranabolol|nightslayer"] = { 0, 3, -51, 1240 },
-			["Hotrae|nightslayer"] = { 2, 1, -10, 880 },
-			["Indoorcow|nightslayer"] = { 3, 0, 3, 1024 },
-			["Ryanin|dreamscythe"] = { 2, 1, 0, 974 },
-			["Squinttz|nightslayer"] = { 3, 0, 17, 1293 },
-			["Shigekazu|nightslayer"] = { 2, 0, 3, 770 },
-			["Wílleh|nightslayer"] = { 2, 0, 3, 771 },
+			["Grazmelkan|dreamscythe"] = { 22, 5, 91, 751 },
+			["Quirkydomes|dreamscythe"] = { 22, 5, 89, 747 },
+			["Fanthom|nightslayer"] = { 5, 5, -1, 940 },
+			["Redubbed|nightslayer"] = { 5, 5, -1, 940 },
+			["Gzlol|dreamscythe"] = { 2, 4, -7, 940 },
+			["Allbirds|nightslayer"] = { 4, 0, 4, 952 },
+			["Dembootys|nightslayer"] = { 3, 1, 9, 754 },
+			["Pays|nightslayer"] = { 4, 0, 57, 954 },
+			["Abreez|nightslayer"] = { 2, 1, -10, 940 },
+			["Creationw|nightslayer"] = { 3, 0, 15, 940 },
+			["Duranabolol|nightslayer"] = { 0, 3, -51, 1300 },
+			["Hotrae|nightslayer"] = { 2, 1, -10, 940 },
+			["Indoorcow|nightslayer"] = { 3, 0, 3, 1084 },
+			["Ryanin|dreamscythe"] = { 2, 1, 0, 1034 },
+			["Squinttz|nightslayer"] = { 3, 0, 17, 1353 },
+			["Shigekazu|nightslayer"] = { 2, 0, 3, 830 },
+			["Wílleh|nightslayer"] = { 2, 0, 3, 831 },
 		},
 	},
 }

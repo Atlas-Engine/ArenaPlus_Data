@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-05 01:00 PM.
+-- Region eu, season 14, read 2026-12-05 02:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-05 01:00 PM",
-	checkedEpoch = 1796493608,
+	checked = "2026-12-05 02:00 PM",
+	checkedEpoch = 1796497209,
 	snapshot = "2026-12-05 17:13",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1048 -- the API stops here, short of the cutoff
@@ -710,11 +710,11 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=669, name="Anxoqt", realm="shekzeer", rating=2261, won=76, lost=51, faction="ALLIANCE", mr=2263, dr=0, dk=1 },
 		{ rank=669, name="Fellhagra", realm="shekzeer", rating=2261, won=171, lost=151, faction="ALLIANCE", mr=2280, dr=0, dk=1 },
 		{ rank=671, name="Paloma", realm="shekzeer", rating=2260, won=70, lost=58, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=671, name="Seera", realm="shekzeer", rating=2260, won=182, lost=182, faction="ALLIANCE", mr=2336, dr=0, dk=1 },
-		{ rank=673, name="Hearthyeeter", realm="everlook", rating=2259, won=75, lost=70, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=673, name="Ililililili", realm="shekzeer", rating=2259, won=131, lost=85, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=673, name="Lingettesale", realm="auberdine", rating=2259, won=83, lost=57, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=673, name="Yapful", realm="shekzeer", rating=2259, won=101, lost=88, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=672, name="Hearthyeeter", realm="everlook", rating=2259, won=75, lost=70, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=672, name="Ililililili", realm="shekzeer", rating=2259, won=131, lost=85, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=672, name="Lingettesale", realm="auberdine", rating=2259, won=83, lost=57, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=672, name="Seera", realm="shekzeer", rating=2259, won=185, lost=186, faction="ALLIANCE", mr=2336, dr=-1, dk=2 },
+		{ rank=672, name="Yapful", realm="shekzeer", rating=2259, won=101, lost=88, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=677, name="Benny", realm="shekzeer", rating=2258, won=84, lost=36, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=677, name="Dahshi", realm="shekzeer", rating=2258, won=137, lost=108, faction="ALLIANCE", mr=2286, dr=0, dk=1 },
 		{ rank=677, name="Gretabaretta", realm="shekzeer", rating=2258, won=94, lost=66, faction="ALLIANCE", dr=0, dk=1 },

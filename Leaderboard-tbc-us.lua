@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-05 12:58 PM.
+-- Region tbc-us, season 3, read 2026-12-05 01:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,9 +32,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-05 12:58 PM",
-	checkedEpoch = 1796493496,
-	snapshot = "2026-12-05 15:19",
+	checked = "2026-12-05 01:58 PM",
+	checkedEpoch = 1796497096,
+	snapshot = "2026-12-05 18:19",
 
 	[1] = {  -- 2v2, 5011 places, down to rating 1486 -- the API stops here, short of the cutoff
 		{ rank=1, name="Mosquietos", realm="nightslayer", rating=2700, won=381, lost=115, faction="HORDE", dr=0, dk=0 },
@@ -590,12 +590,12 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=551, name="Nickybigdawg", realm="nightslayer", rating=2121, won=42, lost=23, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=552, name="Arpsama", realm="nightslayer", rating=2120, won=67, lost=42, faction="HORDE", dr=0, dk=0 },
 		{ rank=552, name="Drgucci", realm="nightslayer", rating=2120, won=235, lost=220, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=552, name="Inyntz", realm="nightslayer", rating=2120, won=84, lost=45, faction="HORDE", mr=2164, dr=0, dk=0 },
 		{ rank=552, name="Mageperson", realm="nightslayer", rating=2120, won=93, lost=90, faction="HORDE", mr=2186, dr=0, dk=0 },
 		{ rank=552, name="Muffinmanx", realm="nightslayer", rating=2120, won=107, lost=96, faction="HORDE", mr=2186, dr=0, dk=0 },
 		{ rank=552, name="Stealthyman", realm="nightslayer", rating=2120, won=75, lost=37, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=552, name="Studly", realm="nightslayer", rating=2120, won=196, lost=179, faction="ALLIANCE", mr=2263, dr=0, dk=0 },
 		{ rank=552, name="Tófu", realm="nightslayer", rating=2120, won=177, lost=166, faction="ALLIANCE", mr=2263, dr=0, dk=0 },
+		{ rank=552, name="Triylz", realm="nightslayer", rating=2120, won=84, lost=45, faction="HORDE" },
 		{ rank=560, name="Cristíanfeor", realm="nightslayer", rating=2119, won=39, lost=22, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=560, name="Prodo", realm="nightslayer", rating=2119, won=57, lost=51, faction="HORDE", mr=2133, dr=0, dk=0 },
 		{ rank=562, name="Ezgirl", realm="nightslayer", rating=2118, won=48, lost=25, faction="HORDE", dr=0, dk=0 },
@@ -773,7 +773,7 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=733, name="Slammy", realm="nightslayer", rating=2069, won=54, lost=34, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=735, name="Kohhan", realm="nightslayer", rating=2068, won=167, lost=141, faction="HORDE", dr=0, dk=0 },
 		{ rank=735, name="Serinaz", realm="nightslayer", rating=2068, won=354, lost=295, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=735, name="Tnyni", realm="nightslayer", rating=2068, won=97, lost=61, faction="HORDE", dr=0, dk=0 },
+		{ rank=735, name="Triyl", realm="nightslayer", rating=2068, won=97, lost=61, faction="HORDE" },
 		{ rank=735, name="Woodshake", realm="nightslayer", rating=2068, won=184, lost=155, faction="HORDE", mr=2105, dr=0, dk=0 },
 		{ rank=739, name="Drthai", realm="dreamscythe", rating=2067, won=53, lost=42, faction="HORDE", dr=0, dk=0 },
 		{ rank=739, name="Reconus", realm="nightslayer", rating=2067, won=109, lost=91, faction="ALLIANCE", mr=2150, dr=0, dk=0 },
@@ -6843,13 +6843,13 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=1785, name="Haiku", realm="nightslayer", rating=1815, won=35, lost=10, faction="HORDE", dr=0, dk=0 },
 		{ rank=1785, name="Hyderon", realm="nightslayer", rating=1815, won=61, lost=42, faction="ALLIANCE", mr=1894, dr=0, dk=0 },
 		{ rank=1785, name="Hynix", realm="nightslayer", rating=1815, won=45, lost=38, faction="ALLIANCE", mr=1861, dr=0, dk=0 },
-		{ rank=1785, name="Inyntz", realm="nightslayer", rating=1815, won=55, lost=34, faction="HORDE", mr=1826, dr=0, dk=0 },
 		{ rank=1785, name="Kerosiné", realm="nightslayer", rating=1815, won=25, lost=22, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=1785, name="Maxchickens", realm="dreamscythe", rating=1815, won=103, lost=96, faction="ALLIANCE", mr=1935, dr=0, dk=0 },
 		{ rank=1785, name="Mn", realm="nightslayer", rating=1815, won=106, lost=88, faction="HORDE", mr=1827, dr=0, dk=0 },
 		{ rank=1785, name="Neverhere", realm="nightslayer", rating=1815, won=24, lost=16, faction="HORDE", dr=0, dk=0 },
 		{ rank=1785, name="Nyzør", realm="nightslayer", rating=1815, won=503, lost=389, faction="ALLIANCE", mr=1953, dr=0, dk=0 },
 		{ rank=1785, name="Speedoh", realm="nightslayer", rating=1815, won=25, lost=22, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=1785, name="Triylz", realm="nightslayer", rating=1815, won=55, lost=34, faction="HORDE" },
 		{ rank=1785, name="Ttoz", realm="nightslayer", rating=1815, won=17, lost=6, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=1785, name="Zuggio", realm="nightslayer", rating=1815, won=52, lost=37, faction="HORDE", dr=0, dk=0 },
 		{ rank=1803, name="Bakstab", realm="nightslayer", rating=1814, won=52, lost=50, faction="ALLIANCE", dr=0, dk=0 },
@@ -12030,7 +12030,7 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=1941, name="Pullouts", realm="nightslayer", rating=1942, won=50, lost=31, faction="ALLIANCE", mr=1961, dr=0, dk=0 },
 		{ rank=1941, name="Sashimì", realm="nightslayer", rating=1942, won=70, lost=74, faction="ALLIANCE", mr=1957, dr=0, dk=0 },
 		{ rank=1941, name="Sgtholy", realm="nightslayer", rating=1942, won=86, lost=65, faction="HORDE", mr=2020, dr=0, dk=0 },
-		{ rank=1941, name="Tnyni", realm="nightslayer", rating=1942, won=86, lost=47, faction="HORDE", dr=0, dk=0 },
+		{ rank=1941, name="Triyl", realm="nightslayer", rating=1942, won=86, lost=47, faction="HORDE" },
 		{ rank=1941, name="Trufflepigx", realm="nightslayer", rating=1942, won=44, lost=21, faction="HORDE", dr=0, dk=0 },
 		{ rank=1954, name="Amargerixd", realm="nightslayer", rating=1941, won=73, lost=62, faction="ALLIANCE", mr=1960, dr=0, dk=0 },
 		{ rank=1954, name="Archr", realm="dreamscythe", rating=1941, won=149, lost=127, faction="ALLIANCE", mr=1996, dr=0, dk=0 },
@@ -13156,7 +13156,6 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=3074, name="Blaxmagix", realm="nightslayer", rating=1867, won=146, lost=115, faction="HORDE", mr=1939, dr=0, dk=0 },
 		{ rank=3074, name="Chakakhan", realm="nightslayer", rating=1867, won=23, lost=12, faction="HORDE", dr=0, dk=0 },
 		{ rank=3074, name="Elesaar", realm="dreamscythe", rating=1867, won=32, lost=21, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=3074, name="Inyntz", realm="nightslayer", rating=1867, won=31, lost=18, faction="HORDE", mr=1891, dr=0, dk=0 },
 		{ rank=3074, name="Mifaso", realm="dreamscythe", rating=1867, won=49, lost=40, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=3074, name="Milhair", realm="nightslayer", rating=1867, won=46, lost=35, faction="ALLIANCE", mr=1899, dr=0, dk=0 },
 		{ rank=3074, name="Poydiz", realm="dreamscythe", rating=1867, won=63, lost=63, faction="HORDE", mr=1889, dr=0, dk=0 },
@@ -13169,6 +13168,7 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=3074, name="Stepsïs", realm="dreamscythe", rating=1867, won=40, lost=37, faction="HORDE", mr=1892, dr=0, dk=0 },
 		{ rank=3074, name="Storyupbud", realm="dreamscythe", rating=1867, won=104, lost=94, faction="ALLIANCE", mr=1870, dr=0, dk=0 },
 		{ rank=3074, name="Tayhoots", realm="nightslayer", rating=1867, won=23, lost=12, faction="HORDE", dr=0, dk=0 },
+		{ rank=3074, name="Triylz", realm="nightslayer", rating=1867, won=31, lost=18, faction="HORDE" },
 		{ rank=3074, name="Vanhoutte", realm="nightslayer", rating=1867, won=95, lost=100, faction="ALLIANCE", mr=1948, dr=0, dk=0 },
 		{ rank=3074, name="Vism", realm="nightslayer", rating=1867, won=26, lost=13, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=3074, name="Zns", realm="nightslayer", rating=1867, won=24, lost=17, faction="ALLIANCE", dr=0, dk=0 },

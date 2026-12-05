@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9357 characters, read 2026-12-05 12:58 PM.
+-- Region tbc-us, 9357 characters, read 2026-12-05 01:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3842,7 +3842,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["inv-nightslayer"]=10,
 	["invisibull-nightslayer"]=60,
 	["invisy-nightslayer"]=70,
-	["inyntz-nightslayer"]=61,
 	["inyokid-nightslayer"]=10,
 	["inyourgutz-nightslayer"]=10,
 	["iolsmite-nightslayer"]=31,
@@ -8144,7 +8143,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["tmbte-nightslayer"]=51,
 	["tnb-nightslayer"]=11,
 	["tns-nightslayer"]=30,
-	["tnyni-nightslayer"]=101,
 	["toad-nightslayer"]=11,
 	["toadfoot-nightslayer"]=70,
 	["toadqt-dreamscythe"]=21,
@@ -8268,6 +8266,8 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["triohs-nightslayer"]=21,
 	["triptic-nightslayer"]=11,
 	["trixzzi-dreamscythe"]=41,
+	["triyl-nightslayer"]=101,
+	["triylz-nightslayer"]=61,
 	["trizzix-nightslayer"]=71,
 	["trochanteric-nightslayer"]=20,
 	["troggie-nightslayer"]=30,
@@ -13128,7 +13128,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["inv-nightslayer"]=5,
 	["invisibull-nightslayer"]=7,
 	["invisy-nightslayer"]=6,
-	["inyntz-nightslayer"]=7,
 	["inyokid-nightslayer"]=1,
 	["inyourgutz-nightslayer"]=8,
 	["iolsmite-nightslayer"]=1,
@@ -17186,7 +17185,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["sweétbólt-nightslayer"]=10,
 	["sweorcan-dreamscythe"]=1,
 	["swerti-nightslayer"]=5,
-	["swervejr-nightslayer"]=22,
+	["swervejr-nightslayer"]=3,
 	["swervexo-nightslayer"]=10,
 	["swiftd-nightslayer"]=7,
 	["swiftsteps-nightslayer"]=5,
@@ -17484,7 +17483,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["tmbte-nightslayer"]=1,
 	["tnb-nightslayer"]=5,
 	["tns-nightslayer"]=14,
-	["tnyni-nightslayer"]=11,
 	["toad-nightslayer"]=8,
 	["toadfoot-nightslayer"]=8,
 	["toadqt-dreamscythe"]=15,
@@ -17610,6 +17608,8 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["triohs-nightslayer"]=24,
 	["triptic-nightslayer"]=8,
 	["trixzzi-dreamscythe"]=3,
+	["triyl-nightslayer"]=11,
+	["triylz-nightslayer"]=7,
 	["trizzix-nightslayer"]=4,
 	["trochanteric-nightslayer"]=2,
 	["troggie-nightslayer"]=15,
