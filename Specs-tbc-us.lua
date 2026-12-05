@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9357 characters, read 2026-12-05 12:58 AM.
+-- Region tbc-us, 9357 characters, read 2026-12-05 01:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -11778,7 +11778,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["escapex-nightslayer"]=2,
 	["escrimah-dreamscythe"]=2,
 	["esfandina-nightslayer"]=11,
-	["eshie-nightslayer"]=16,
+	["eshie-nightslayer"]=23,
 	["eskashammy-nightslayer"]=10,
 	["eskimokissez-nightslayer"]=15,
 	["eskusemua-nightslayer"]=1,
@@ -12516,7 +12516,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["gravezy-nightslayer"]=1,
 	["graymayne-dreamscythe"]=18,
 	["graypaws-nightslayer"]=7,
-	["grazmelkan-dreamscythe"]=19,
+	["grazmelkan-dreamscythe"]=10,
 	["greasemastrx-nightslayer"]=10,
 	["greaseratx-nightslayer"]=1,
 	["greebz-dreamscythe"]=2,
@@ -13804,7 +13804,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["lanstar-nightslayer"]=11,
 	["lantt-nightslayer"]=19,
 	["lantwar-nightslayer"]=2,
-	["lanwarfan-dreamscythe"]=20,
+	["lanwarfan-dreamscythe"]=18,
 	["largefish-nightslayer"]=7,
 	["largemoot-nightslayer"]=2,
 	["larocheposay-nightslayer"]=24,
