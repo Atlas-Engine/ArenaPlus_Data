@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-04 07:58 PM.
+-- Region tbc-us, season 3, read 2026-12-04 08:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-04 07:58 PM",
-	checkedEpoch = 1796432296,
+	checked = "2026-12-04 08:58 PM",
+	checkedEpoch = 1796435899,
 	snapshot = "2026-12-05 00:19",
 
 	[1] = {  -- 2v2, 5011 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -256,12 +256,12 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=217, name="Aramilly", realm="dreamscythe", rating=2258, won=185, lost=149, faction="HORDE", dr=0, dk=0 },
 		{ rank=217, name="Rdudru", realm="nightslayer", rating=2258, won=428, lost=302, faction="ALLIANCE", mr=2330, dr=0, dk=0 },
 		{ rank=219, name="Spry", realm="nightslayer", rating=2257, won=243, lost=199, faction="ALLIANCE", mr=2286, dr=0, dk=0 },
+		{ rank=220, name="Indoorcow", realm="nightslayer", rating=2256, won=251, lost=153, faction="HORDE", mr=2412, dr=3, dk=-4 },
 		{ rank=220, name="Nesq", realm="nightslayer", rating=2256, won=133, lost=103, faction="ALLIANCE", dr=26, dk=-53 },
-		{ rank=221, name="Pjv", realm="nightslayer", rating=2255, won=195, lost=155, faction="HORDE", mr=2371, dr=0, dk=1 },
-		{ rank=222, name="Allstarsocal", realm="nightslayer", rating=2254, won=97, lost=76, faction="ALLIANCE", mr=2318, dr=0, dk=1 },
-		{ rank=222, name="Boxedkazzy", realm="nightslayer", rating=2254, won=264, lost=160, faction="ALLIANCE", mr=2320, dr=0, dk=1 },
-		{ rank=222, name="Chromattic", realm="nightslayer", rating=2254, won=472, lost=410, faction="ALLIANCE", mr=2315, dr=0, dk=1 },
-		{ rank=225, name="Indoorcow", realm="nightslayer", rating=2253, won=248, lost=153, faction="HORDE", mr=2412, dr=0, dk=1 },
+		{ rank=222, name="Pjv", realm="nightslayer", rating=2255, won=195, lost=155, faction="HORDE", mr=2371, dr=0, dk=2 },
+		{ rank=223, name="Allstarsocal", realm="nightslayer", rating=2254, won=97, lost=76, faction="ALLIANCE", mr=2318, dr=0, dk=2 },
+		{ rank=223, name="Boxedkazzy", realm="nightslayer", rating=2254, won=264, lost=160, faction="ALLIANCE", mr=2320, dr=0, dk=2 },
+		{ rank=223, name="Chromattic", realm="nightslayer", rating=2254, won=472, lost=410, faction="ALLIANCE", mr=2315, dr=0, dk=2 },
 		{ rank=226, name="Belgas", realm="nightslayer", rating=2251, won=133, lost=102, faction="ALLIANCE", dr=27, dk=-55 },
 		{ rank=226, name="Naviorc", realm="nightslayer", rating=2251, won=329, lost=241, faction="HORDE", mr=2392, dr=0, dk=1 },
 		{ rank=226, name="Slimefeld", realm="nightslayer", rating=2251, won=124, lost=80, faction="HORDE", dr=0, dk=1 },
@@ -1694,7 +1694,7 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=1655, name="Burg", realm="nightslayer", rating=1908, won=53, lost=44, faction="HORDE", dr=0, dk=2 },
 		{ rank=1655, name="Pudgeball", realm="dreamscythe", rating=1908, won=58, lost=34, faction="HORDE", dr=0, dk=2 },
 		{ rank=1655, name="Rukiyou", realm="nightslayer", rating=1908, won=51, lost=34, faction="HORDE", mr=1932, dr=0, dk=2 },
-		{ rank=1655, name="Ryanin", realm="dreamscythe", rating=1908, won=489, lost=310, faction="ALLIANCE", mr=2048, dr=-118, dk=719 },
+		{ rank=1655, name="Ryanin", realm="dreamscythe", rating=1908, won=491, lost=311, faction="ALLIANCE", mr=2048, dr=-118, dk=719 },
 		{ rank=1655, name="Seeds", realm="nightslayer", rating=1908, won=31, lost=8, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=1655, name="Skiwy", realm="nightslayer", rating=1908, won=35, lost=17, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=1655, name="Woodbugs", realm="nightslayer", rating=1908, won=139, lost=126, faction="ALLIANCE", mr=2015, dr=0, dk=2 },
