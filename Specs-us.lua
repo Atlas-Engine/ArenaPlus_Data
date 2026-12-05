@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5203 characters, read 2026-12-05 03:59 AM.
+-- Region us, 5204 characters, read 2026-12-05 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1438,6 +1438,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["eyemkr-raden"]=111,
 	["eyep-pagle"]=50,
 	["eyesaa-pagle"]=101,
+	["ezfist-immerseus"]=21,
 	["eziø-raden"]=11,
 	["ezmunk-galakras"]=20,
 	["ezybakeoven-benediction"]=11,
@@ -3675,6 +3676,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["ripah-pagle"]=41,
 	["ripcharlikrk-raden"]=11,
 	["riperonii-pagle"]=41,
+	["riptd-raden"]=11,
 	["riptdd-pagle"]=11,
 	["riptdx-raden"]=11,
 	["riptdy-raden"]=11,
@@ -6453,6 +6455,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["eyemkr-raden"]=22,
 	["eyep-pagle"]=1,
 	["eyesaa-pagle"]=3,
+	["ezfist-immerseus"]=4,
 	["eziø-raden"]=10,
 	["ezmode-nazgrim"]=0,
 	["ezmunk-galakras"]=27,
@@ -7001,7 +7004,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["hojosatoru-raden"]=16,
 	["hojreplol-raden"]=16,
 	["hojville-pagle"]=16,
-	["holidayhamii-pagle"]=32,
+	["holidayhamii-pagle"]=16,
 	["holmz-pagle"]=3,
 	["holtxd-raden"]=7,
 	["holyangelz-pagle"]=2,
@@ -7275,7 +7278,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["jcdk-raden"]=6,
 	["jedicowie-pagle"]=13,
 	["jedimindtriq-pagle"]=7,
-	["jeffatality-nazgrim"]=10,
+	["jeffatality-nazgrim"]=27,
 	["jeffrence-pagle"]=16,
 	["jefmago-raden"]=11,
 	["jellierolls-pagle"]=4,
@@ -8036,7 +8039,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["moonrip-raden"]=12,
 	["moonspellol-galakras"]=14,
 	["møønstár-arugal-au"]=5,
-	["møonxz-raden"]=5,
+	["møonxz-raden"]=17,
 	["møønzx-galakras"]=17,
 	["mootski-pagle"]=18,
 	["mopdruid-pagle"]=0,
@@ -8799,6 +8802,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ripcharlikrk-raden"]=1,
 	["riperonii-pagle"]=17,
 	["rippa-galakras"]=0,
+	["riptd-raden"]=16,
 	["riptdd-pagle"]=1,
 	["riptdx-raden"]=28,
 	["riptdy-raden"]=4,
@@ -9103,7 +9107,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["sïegfrïed-lei-shen"]=16,
 	["siffera-pagle"]=25,
 	["sifudragon-galakras"]=4,
-	["sifus-pagle"]=0,
 	["siiuu-grobbulus"]=7,
 	["silaeriel-raden"]=10,
 	["silhas-galakras"]=21,
@@ -9660,7 +9663,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["trapaholic-raden"]=3,
 	["trapandcrit-pagle"]=3,
 	["trapbot-raden"]=3,
-	["trapfiendx-raden"]=3,
+	["trapfiendx-raden"]=20,
 	["traplauncher-pagle"]=3,
 	["trapreckly-raden"]=3,
 	["träps-pagle"]=3,
