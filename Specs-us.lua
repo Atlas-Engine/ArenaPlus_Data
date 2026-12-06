@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5208 characters, read 2026-12-06 06:54 AM.
+-- Region us, 5208 characters, read 2026-12-06 07:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7362,7 +7362,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["juicedaddy-pagle"]=2,
 	["juicedupd-pagle"]=17,
 	["juisytouch-galakras"]=4,
-	["jujubeanz-raden"]=3,
+	["jujubeanz-raden"]=20,
 	["juleran-pagle"]=8,
 	["jumpercablez-raden"]=19,
 	["jumpinropes-pagle"]=16,
@@ -8043,7 +8043,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["moonpieelite-immerseus"]=1,
 	["moonrip-raden"]=12,
 	["moonspellol-galakras"]=14,
-	["møønstár-arugal-au"]=5,
+	["møønstár-arugal-au"]=17,
 	["møonxz-raden"]=17,
 	["møønzx-galakras"]=5,
 	["mootski-pagle"]=18,
@@ -8432,7 +8432,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["paledeath-immerseus"]=6,
 	["pallyboss-galakras"]=0,
 	["palodan-arugal-au"]=2,
-	["palpatîne-pagle"]=28,
+	["palpatîne-pagle"]=24,
 	["palyvash-galakras"]=16,
 	["palyy-raden"]=2,
 	["panchodelsur-nazgrim"]=1,
