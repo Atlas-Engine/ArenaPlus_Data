@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-05 07:00 PM.
+-- Region eu, season 14, read 2026-12-05 08:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-05 07:00 PM",
-	checkedEpoch = 1796515211,
+	checked = "2026-12-05 08:00 PM",
+	checkedEpoch = 1796518807,
 	snapshot = "2026-12-05 23:13",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1048 -- the API stops here, short of the cutoff
@@ -256,17 +256,17 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=213, name="Hangaku", realm="shekzeer", rating=2502, won=80, lost=56, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=216, name="Ayaya", realm="ook-ook", rating=2501, won=84, lost=76, faction="HORDE", dr=0, dk=1 },
 		{ rank=216, name="Halul", realm="shekzeer", rating=2501, won=180, lost=131, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=216, name="Lilrooster", realm="shekzeer", rating=2501, won=156, lost=118, faction="ALLIANCE", mr=2515, dr=24, dk=-25 },
 		{ rank=216, name="Pät", realm="ook-ook", rating=2501, won=84, lost=76, faction="HORDE", dr=0, dk=1 },
-		{ rank=220, name="Jackson", realm="ook-ook", rating=2500, won=116, lost=123, faction="HORDE", dr=0, dk=2 },
-		{ rank=220, name="Orbese", realm="ook-ook", rating=2500, won=116, lost=123, faction="HORDE", dr=0, dk=2 },
-		{ rank=220, name="Vindictive", realm="shekzeer", rating=2500, won=215, lost=144, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=223, name="Elyannà", realm="shekzeer", rating=2498, won=107, lost=80, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=223, name="Saowa", realm="shekzeer", rating=2498, won=164, lost=159, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=223, name="Szh", realm="shekzeer", rating=2498, won=195, lost=84, faction="ALLIANCE", mr=2607, dr=0, dk=2 },
-		{ rank=226, name="Reminese", realm="shekzeer", rating=2496, won=476, lost=389, faction="ALLIANCE", mr=2505, dr=0, dk=2 },
-		{ rank=227, name="Plâybøybûnny", realm="shekzeer", rating=2493, won=87, lost=57, faction="ALLIANCE", mr=2534, dr=0, dk=2 },
-		{ rank=228, name="Parkettaszeg", realm="shekzeer", rating=2492, won=261, lost=168, faction="ALLIANCE", mr=2569, dr=0, dk=2 },
+		{ rank=219, name="Jackson", realm="ook-ook", rating=2500, won=116, lost=123, faction="HORDE", dr=0, dk=1 },
+		{ rank=219, name="Orbese", realm="ook-ook", rating=2500, won=116, lost=123, faction="HORDE", dr=0, dk=1 },
+		{ rank=219, name="Vindictive", realm="shekzeer", rating=2500, won=215, lost=144, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=222, name="Elyannà", realm="shekzeer", rating=2498, won=107, lost=80, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=222, name="Saowa", realm="shekzeer", rating=2498, won=164, lost=159, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=222, name="Szh", realm="shekzeer", rating=2498, won=195, lost=84, faction="ALLIANCE", mr=2607, dr=0, dk=1 },
+		{ rank=225, name="Reminese", realm="shekzeer", rating=2496, won=476, lost=389, faction="ALLIANCE", mr=2505, dr=0, dk=1 },
+		{ rank=226, name="Plâybøybûnny", realm="shekzeer", rating=2493, won=87, lost=57, faction="ALLIANCE", mr=2534, dr=0, dk=1 },
+		{ rank=227, name="Lilrooster", realm="shekzeer", rating=2492, won=156, lost=121, faction="ALLIANCE", mr=2515, dr=15, dk=-14 },
+		{ rank=227, name="Parkettaszeg", realm="shekzeer", rating=2492, won=261, lost=168, faction="ALLIANCE", mr=2569, dr=0, dk=1 },
 		{ rank=229, name="Sicktwo", realm="shekzeer", rating=2491, won=162, lost=133, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=230, name="Smaxygonziz", realm="shekzeer", rating=2488, won=157, lost=85, faction="ALLIANCE", mr=2506, dr=0, dk=2 },
 		{ rank=231, name="Damagefwcker", realm="shekzeer", rating=2485, won=127, lost=105, faction="ALLIANCE", mr=2502, dr=0, dk=2 },
