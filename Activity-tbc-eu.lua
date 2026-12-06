@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1796565566,
-	builtText = "2026-12-06 08:59 AM",
+	built = 1796569165,
+	builtText = "2026-12-06 09:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,34 +30,27 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Orcabrina|spineshatter"] = { 13, 13, 13, 716 },
-			["Sustanøn|spineshatter"] = { 13, 13, 13, 716 },
-			["Riotx|spineshatter"] = { 13, 6, -14, 705 },
-			["Iggysmalls|spineshatter"] = { 11, 6, -13, 705 },
-			["Halfling|spineshatter"] = { 1, 1, -8, 705 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Clivv|spineshatter"] = { 16, 17, 17, 771 },
-			["Daisyqt|spineshatter"] = { 16, 17, 17, 743 },
-			["Orcabrina|spineshatter"] = { 13, 13, 13, 716 },
-			["Sustanøn|spineshatter"] = { 13, 13, 13, 716 },
-			["Panicspank|spineshatter"] = { 12, 10, -30, 894 },
-			["Aethèl|spineshatter"] = { 12, 7, -17, 918 },
-			["Iggysmalls|spineshatter"] = { 13, 6, -1, 705 },
-			["Riotx|spineshatter"] = { 13, 6, -14, 705 },
-			["Anhedønia|spineshatter"] = { 11, 7, -143, 885 },
-			["Moscuerta|spineshatter"] = { 13, 3, 88, 722 },
-			["Systemhack|spineshatter"] = { 13, 3, 68, 723 },
-			["Crymez|thunderstrike"] = { 8, 5, 22, 885 },
-			["Darcula|thunderstrike"] = { 8, 5, 22, 885 },
-			["Skullords|spineshatter"] = { 7, 3, 31, 1022 },
-			["Mortallovex|spineshatter"] = { 3, 6, -75, 850 },
-			["Moistxo|spineshatter"] = { 2, 2, -36, 812 },
-			["Halfling|spineshatter"] = { 1, 1, -8, 705 },
-			["Qusy|spineshatter"] = { 0, 1, -15, 885 },
+			["Clivv|spineshatter"] = { 16, 17, 17, 831 },
+			["Daisyqt|spineshatter"] = { 16, 17, 17, 803 },
+			["Orcabrina|spineshatter"] = { 13, 13, 13, 776 },
+			["Sustanøn|spineshatter"] = { 13, 13, 13, 776 },
+			["Panicspank|spineshatter"] = { 12, 10, -30, 954 },
+			["Aethèl|spineshatter"] = { 12, 7, -17, 978 },
+			["Iggysmalls|spineshatter"] = { 13, 6, -1, 765 },
+			["Riotx|spineshatter"] = { 13, 6, -14, 765 },
+			["Anhedønia|spineshatter"] = { 11, 7, -143, 945 },
+			["Moscuerta|spineshatter"] = { 13, 3, 88, 782 },
+			["Systemhack|spineshatter"] = { 13, 3, 68, 783 },
+			["Crymez|thunderstrike"] = { 8, 5, 22, 945 },
+			["Darcula|thunderstrike"] = { 8, 5, 22, 945 },
+			["Skullords|spineshatter"] = { 7, 3, 31, 1082 },
+			["Mortallovex|spineshatter"] = { 3, 6, -75, 910 },
+			["Moistxo|spineshatter"] = { 2, 2, -36, 872 },
+			["Halfling|spineshatter"] = { 1, 1, -8, 765 },
+			["Qusy|spineshatter"] = { 0, 1, -15, 945 },
 		},
 	},
 }
