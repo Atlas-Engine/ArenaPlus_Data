@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5207 characters, read 2026-12-06 03:59 AM.
+-- Region us, 5208 characters, read 2026-12-06 04:49 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -299,6 +299,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["atowel-galakras"]=50,
 	["atrâyu-pagle"]=100,
 	["atreyuz-galakras"]=20,
+	["Åuditore-raden"]=11,
 	["augsburg-pagle"]=51,
 	["aurasmith-raden"]=10,
 	["aureate-raden"]=11,
@@ -1248,7 +1249,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["drewwd-nazgrim"]=61,
 	["dreyad-pagle"]=41,
 	["dreyas-pagle"]=10,
-	["drezkalkbek-pagle"]=80,
 	["drfault-immerseus"]=81,
 	["drgewch-raden"]=51,
 	["drgspit-pagle"]=11,
@@ -3008,6 +3008,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["mythle-pagle"]=11,
 	["mythologic-nazgrim"]=10,
 	["mythrunn-pagle"]=40,
+	["mythundenar-pagle"]=40,
 	["næl-pagle"]=11,
 	["naghgrip-pagle"]=10,
 	["naghvoid-pagle"]=10,
@@ -5251,6 +5252,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["atowel-galakras"]=13,
 	["atrâyu-pagle"]=16,
 	["atreyuz-galakras"]=7,
+	["Åuditore-raden"]=10,
 	["augsburg-pagle"]=4,
 	["aurasmith-raden"]=16,
 	["aureate-raden"]=2,
@@ -6261,7 +6263,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["drewwd-nazgrim"]=5,
 	["dreyad-pagle"]=5,
 	["dreyas-pagle"]=7,
-	["drezkalkbek-pagle"]=5,
 	["drfault-immerseus"]=5,
 	["drgewch-raden"]=4,
 	["drgspit-pagle"]=28,
@@ -8113,6 +8114,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["mythle-pagle"]=10,
 	["mythologic-nazgrim"]=7,
 	["mythrunn-pagle"]=17,
+	["mythundenar-pagle"]=5,
 	["næl-pagle"]=7,
 	["naghgrip-pagle"]=25,
 	["naghvoid-pagle"]=21,
@@ -9105,7 +9107,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["shuguk-lei-shen"]=18,
 	["shuna-nazgrim"]=32,
 	["shundodragon-galakras"]=2,
-	["shvfty-pagle"]=4,
+	["shvfty-pagle"]=10,
 	["shyank-pagle"]=34,
 	["sicknessx-nazgrim"]=6,
 	["sidvishus-lei-shen"]=28,
@@ -9798,7 +9800,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ursoc-lei-shen"]=17,
 	["urthehunted-pagle"]=18,
 	["uruka-raden"]=0,
-	["urukghâshob-immerseus"]=19,
+	["urukghâshob-immerseus"]=15,
 	["urukgurumob-immerseus"]=7,
 	["usurero-pagle"]=26,
 	["ut-nazgrim"]=0,
