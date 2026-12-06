@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9357 characters, read 2026-12-06 12:58 AM.
+-- Region tbc-us, 9357 characters, read 2026-12-06 01:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6014,7 +6014,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["penix-nightslayer"]=21,
 	["pennywies-nightslayer"]=51,
 	["pentradora-nightslayer"]=111,
-	["peo-nightslayer"]=31,
 	["pepepig-nightslayer"]=50,
 	["peperoh-dreamscythe"]=20,
 	["peppabear-nightslayer"]=60,
@@ -6420,6 +6419,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["råe-nightslayer"]=20,
 	["raekorx-nightslayer"]=71,
 	["raelamuna-dreamscythe"]=101,
+	["raeswk-nightslayer"]=31,
 	["raethe-nightslayer"]=30,
 	["rafersqt-nightslayer"]=51,
 	["ragdollme-nightslayer"]=11,
@@ -15332,7 +15332,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["penix-nightslayer"]=2,
 	["pennywies-nightslayer"]=4,
 	["pentradora-nightslayer"]=10,
-	["peo-nightslayer"]=1,
 	["pepepig-nightslayer"]=5,
 	["peperoh-dreamscythe"]=2,
 	["peppabear-nightslayer"]=3,
@@ -15742,6 +15741,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["råe-nightslayer"]=2,
 	["raekorx-nightslayer"]=18,
 	["raelamuna-dreamscythe"]=8,
+	["raeswk-nightslayer"]=1,
 	["raethe-nightslayer"]=1,
 	["rafersqt-nightslayer"]=14,
 	["ragdollme-nightslayer"]=4,
