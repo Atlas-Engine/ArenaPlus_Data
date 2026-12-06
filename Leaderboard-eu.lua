@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-06 05:00 AM.
+-- Region eu, season 14, read 2026-12-06 06:00 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-06 05:00 AM",
-	checkedEpoch = 1796551206,
+	checked = "2026-12-06 06:00 AM",
+	checkedEpoch = 1796554814,
 	snapshot = "2026-12-06 08:13",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1048 -- the API stops here, short of the cutoff
@@ -5218,7 +5218,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=172, name="Гаррош", realm="flamegor", rating=2203, won=156, lost=116, faction="HORDE", dr=0, dk=0 },
 		{ rank=174, name="Massacro", realm="gehennas", rating=2202, won=146, lost=68, faction="HORDE", dr=0, dk=0 },
 		{ rank=175, name="Aramorth", realm="mirage-raceway", rating=2201, won=86, lost=62, faction="HORDE", dr=0, dk=0 },
-		{ rank=175, name="Exhale", realm="hoptallus", rating=2201, won=80, lost=52, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=175, name="Exhale", realm="hoptallus", rating=2201, won=80, lost=53, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=175, name="Voljix", realm="shekzeer", rating=2201, won=85, lost=53, faction="HORDE", dr=0, dk=0 },
 		{ rank=178, name="Holylax", realm="garalon", rating=2200, won=89, lost=60, faction="HORDE", dr=0, dk=0 },
 		{ rank=179, name="Lazinka", realm="norushen", rating=2199, won=87, lost=46, faction="HORDE", dr=0, dk=0 },

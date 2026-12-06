@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9615 characters, read 2026-12-06 04:59 AM.
+-- Region tbc-eu, 9615 characters, read 2026-12-06 05:54 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -12475,7 +12475,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["garad-spineshatter"]=5,
 	["garbocat-spineshatter"]=6,
 	["garedwar-spineshatter"]=15,
-	["gariz-thunderstrike"]=17,
+	["gariz-thunderstrike"]=2,
 	["gârkeinspâß-spineshatter"]=0,
 	["garthsham-spineshatter"]=23,
 	["garwarkh-thunderstrike"]=22,
@@ -14098,7 +14098,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["legendarex-spineshatter"]=3,
 	["legendâry-spineshatter"]=3,
 	["legendåry-spineshatter"]=13,
-	["leggan-spineshatter"]=5,
+	["leggan-spineshatter"]=22,
 	["leggelf-spineshatter"]=1,
 	["légo-spineshatter"]=25,
 	["legødiegø-spineshatter"]=1,
