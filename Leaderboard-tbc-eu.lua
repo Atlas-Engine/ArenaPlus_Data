@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-06 03:59 PM.
+-- Region tbc-eu, season 3, read 2026-12-06 04:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-06 03:59 PM",
-	checkedEpoch = 1796590741,
+	checked = "2026-12-06 04:59 PM",
+	checkedEpoch = 1796594344,
 	snapshot = "2026-12-06 20:14",
 
 	[1] = {  -- 2v2, 5013 places, down to rating 1474 -- the API stops here, short of the cutoff
@@ -3353,20 +3353,20 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=3307, name="Marredl", realm="spineshatter", rating=1880, won=94, lost=84, faction="ALLIANCE", mr=1916, dr=0, dk=0 },
 		{ rank=3307, name="Moozempic", realm="spineshatter", rating=1880, won=99, lost=83, faction="HORDE", dr=0, dk=0 },
 		{ rank=3307, name="Pappapewpew", realm="spineshatter", rating=1880, won=77, lost=64, faction="HORDE", dr=0, dk=0 },
+		{ rank=3307, name="Skullords", realm="spineshatter", rating=1880, won=113, lost=79, faction="HORDE", mr=1982, dr=41, dk=-583 },
 		{ rank=3307, name="Snigerpikken", realm="spineshatter", rating=1880, won=78, lost=66, faction="HORDE", dr=0, dk=0 },
 		{ rank=3307, name="Vishez", realm="spineshatter", rating=1880, won=55, lost=45, faction="HORDE", dr=0, dk=0 },
-		{ rank=3319, name="Ajushta", realm="thunderstrike", rating=1879, won=68, lost=60, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=3319, name="Chubsp", realm="spineshatter", rating=1879, won=154, lost=142, faction="ALLIANCE", mr=2026, dr=0, dk=0 },
-		{ rank=3319, name="Curromuu", realm="spineshatter", rating=1879, won=75, lost=48, faction="HORDE", dr=0, dk=0 },
-		{ rank=3319, name="Kamenskii", realm="spineshatter", rating=1879, won=267, lost=224, faction="HORDE", mr=2012, dr=0, dk=0 },
-		{ rank=3319, name="Lørieen", realm="spineshatter", rating=1879, won=523, lost=476, faction="ALLIANCE", mr=1965, dr=0, dk=0 },
-		{ rank=3319, name="Madriigosa", realm="spineshatter", rating=1879, won=89, lost=72, faction="HORDE", mr=1990, dr=0, dk=0 },
-		{ rank=3319, name="Mertzgodx", realm="spineshatter", rating=1879, won=30, lost=9, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=3319, name="Plsoverwatch", realm="spineshatter", rating=1879, won=163, lost=147, faction="ALLIANCE", mr=1956, dr=0, dk=0 },
-		{ rank=3319, name="Skullords", realm="spineshatter", rating=1879, won=110, lost=78, faction="HORDE", mr=1982, dr=40, dk=-571 },
-		{ rank=3319, name="Stutthunt", realm="thunderstrike", rating=1879, won=68, lost=60, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=3319, name="Stuuw", realm="spineshatter", rating=1879, won=41, lost=33, faction="HORDE", dr=0, dk=0 },
-		{ rank=3319, name="Zeytenh", realm="spineshatter", rating=1879, won=40, lost=30, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=3320, name="Ajushta", realm="thunderstrike", rating=1879, won=68, lost=60, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=3320, name="Chubsp", realm="spineshatter", rating=1879, won=154, lost=142, faction="ALLIANCE", mr=2026, dr=0, dk=1 },
+		{ rank=3320, name="Curromuu", realm="spineshatter", rating=1879, won=75, lost=48, faction="HORDE", dr=0, dk=1 },
+		{ rank=3320, name="Kamenskii", realm="spineshatter", rating=1879, won=267, lost=224, faction="HORDE", mr=2012, dr=0, dk=1 },
+		{ rank=3320, name="Lørieen", realm="spineshatter", rating=1879, won=523, lost=476, faction="ALLIANCE", mr=1965, dr=0, dk=1 },
+		{ rank=3320, name="Madriigosa", realm="spineshatter", rating=1879, won=89, lost=72, faction="HORDE", mr=1990, dr=0, dk=1 },
+		{ rank=3320, name="Mertzgodx", realm="spineshatter", rating=1879, won=30, lost=9, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=3320, name="Plsoverwatch", realm="spineshatter", rating=1879, won=163, lost=147, faction="ALLIANCE", mr=1956, dr=0, dk=1 },
+		{ rank=3320, name="Stutthunt", realm="thunderstrike", rating=1879, won=68, lost=60, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=3320, name="Stuuw", realm="spineshatter", rating=1879, won=41, lost=33, faction="HORDE", dr=0, dk=1 },
+		{ rank=3320, name="Zeytenh", realm="spineshatter", rating=1879, won=40, lost=30, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=3331, name="Ayodsmallzx", realm="spineshatter", rating=1878, won=36, lost=29, faction="ALLIANCE", mr=1966, dr=0, dk=1 },
 		{ rank=3331, name="Brubru", realm="spineshatter", rating=1878, won=395, lost=345, faction="HORDE", mr=2211, dr=0, dk=1 },
 		{ rank=3331, name="Ghrrom", realm="spineshatter", rating=1878, won=50, lost=32, faction="ALLIANCE", mr=1888, dr=0, dk=1 },
