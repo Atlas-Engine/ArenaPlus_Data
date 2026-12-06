@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 440 characters, 393 glyph names, read 2026-12-06 05:20 AM.
+-- Region us, 440 characters, 393 glyph names, read 2026-12-06 06:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -447,64 +447,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[605]="Dominate Mind",
-	[1463]="Incanter's Ward",
-	[11426]="Ice Barrier",
-	[11958]="Cold Snap",
-	[12043]="Presence of Mind",
-	[12323]="Piercing Howl",
-	[16188]="Ancestral Swiftness",
-	[19386]="Wyvern Sting",
-	[29838]="Second Wind",
-	[30884]="Nature's Guardian",
-	[44457]="Living Bomb",
-	[46924]="Bladestorm",
-	[46968]="Shockwave",
-	[79008]="Elusiveness",
-	[82726]="Fervor",
-	[86949]="Cauterize",
-	[102051]="Frostjaw",
-	[102060]="Disrupting Shout",
-	[103826]="Juggernaut",
-	[107570]="Storm Bolt",
-	[107574]="Avatar",
-	[108208]="Subterfuge",
-	[108210]="Nerve Strike",
-	[108212]="Burst of Speed",
-	[108215]="Paralytic Poison",
-	[108273]="Windwalk Totem",
-	[108281]="Ancestral Guidance",
-	[108285]="Call of the Elements",
-	[108839]="Ice Floes",
-	[108843]="Blazing Speed",
-	[108920]="Void Tendrils",
-	[108921]="Psyfiend",
-	[109142]="Twist of Fate",
-	[109175]="Divine Insight",
 	[109212]="Spirit Bond",
-	[109215]="Posthaste",
 	[109248]="Binding Shot",
-	[109298]="Narrow Escape",
 	[109306]="Thrill of the Hunt",
-	[110744]="Divine Star",
-	[112833]="Spectral Guise",
-	[113724]="Ring of Frost",
-	[114029]="Safeguard",
-	[114030]="Vigilance",
-	[115610]="Temporal Shield",
-	[116011]="Rune of Power",
-	[117012]="Unleashed Fury",
-	[117014]="Elemental Blast",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
 	[120679]="Dire Beast",
-	[121536]="Angelic Feather",
-	[123040]="Mindbender",
-	[131511]="Prey on the Weak",
 	[131894]="A Murder of Crows",
-	[137619]="Marked for Death",
-	[140468]="Flameglow",
-	[147074]="Rushing Streams",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
