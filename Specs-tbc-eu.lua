@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9615 characters, read 2026-12-06 11:54 AM.
+-- Region tbc-eu, 9616 characters, read 2026-12-06 12:49 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1792,6 +1792,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["deetarded-spineshatter"]=50,
 	["deeznootss-spineshatter"]=31,
 	["defaith-spineshatter"]=31,
+	["defaulto-spineshatter"]=50,
 	["deftonebrr-spineshatter"]=20,
 	["deia-spineshatter"]=21,
 	["deiligdudu-spineshatter"]=41,
@@ -11215,7 +11216,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["darkfaid-thunderstrike"]=8,
 	["darkflamez-spineshatter"]=14,
 	["darklinxs-thunderstrike"]=9,
-	["darkmid-spineshatter"]=11,
+	["darkmid-spineshatter"]=23,
 	["darkncreamy-spineshatter"]=15,
 	["darkolak-spineshatter"]=11,
 	["darkowl-spineshatter"]=14,
@@ -11311,6 +11312,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["deetarded-spineshatter"]=3,
 	["deeznootss-spineshatter"]=10,
 	["defaith-spineshatter"]=2,
+	["defaulto-spineshatter"]=3,
 	["deftonebrr-spineshatter"]=12,
 	["deia-spineshatter"]=18,
 	["deiligdudu-spineshatter"]=1,
@@ -11528,7 +11530,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["domicept-spineshatter"]=3,
 	["døminadør-spineshatter"]=1,
 	["dominikk-spineshatter"]=8,
-	["dominus-spineshatter"]=13,
+	["dominus-spineshatter"]=14,
 	["domiwarrior-thunderstrike"]=5,
 	["dompy-thunderstrike"]=11,
 	["domzilla-spineshatter"]=15,

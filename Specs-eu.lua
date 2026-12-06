@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5375 characters, read 2026-12-06 12:00 PM.
+-- Region eu, 5375 characters, read 2026-12-06 01:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1154,6 +1154,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["dunia-everlook"]=11,
 	["dunkelheit-shekzeer"]=10,
 	["dúpond-auberdine"]=60,
+	["durianlover-shekzeer"]=41,
 	["duskmeh-shekzeer"]=220,
 	["duskyn-shekzeer"]=11,
 	["dusoleil-shekzeer"]=40,
@@ -1832,7 +1833,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["infectiøns-auberdine"]=11,
 	["infergrimm-everlook"]=30,
 	["inhale-hoptallus"]=110,
-	["injurieux-shekzeer"]=11,
+	["injurieux-shekzeer"]=10,
 	["inkvis-hoptallus"]=110,
 	["innà-auberdine"]=11,
 	["innâ-auberdine"]=11,
@@ -6311,7 +6312,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["dunia-everlook"]=22,
 	["dunkelheit-shekzeer"]=9,
 	["dúpond-auberdine"]=3,
-	["durianlover-shekzeer"]=0,
+	["durianlover-shekzeer"]=3,
 	["duskmeh-shekzeer"]=18,
 	["duskyn-shekzeer"]=20,
 	["dusoleil-shekzeer"]=24,
