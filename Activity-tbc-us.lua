@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796579916,
-	builtText = "2026-12-06 12:58 PM",
+	built = 1796583514,
+	builtText = "2026-12-06 01:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,29 +31,25 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Faeriejane|nightslayer"] = { 13, 7, -22, 686 },
-			["Willinek|nightslayer"] = { 12, 7, 37, 700 },
-			["Morepower|nightslayer"] = { 7, 2, 4, 658 },
-			["Yodead|nightslayer"] = { 7, 2, 4, 657 },
-			["Shigekazu|nightslayer"] = { 2, 0, 14, 700 },
-			["Wílleh|nightslayer"] = { 2, 0, 14, 700 },
+			["Morepower|nightslayer"] = { 4, 0, 9, 718 },
+			["Yodead|nightslayer"] = { 4, 0, 9, 717 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Faeriejane|nightslayer"] = { 13, 7, -22, 686 },
-			["Gzlol|dreamscythe"] = { 13, 7, -14, 880 },
-			["Willinek|nightslayer"] = { 12, 7, 37, 700 },
-			["Morepower|nightslayer"] = { 7, 2, 4, 658 },
-			["Yodead|nightslayer"] = { 7, 2, 4, 657 },
-			["Dillytree|dreamscythe"] = { 6, 0, 32, 945 },
-			["Ryanin|dreamscythe"] = { 6, 0, 12, 1017 },
-			["Allbirds|nightslayer"] = { 5, 0, 5, 1310 },
-			["Shigekazu|nightslayer"] = { 5, 0, 17, 700 },
-			["Wílleh|nightslayer"] = { 5, 0, 17, 700 },
-			["Kohhan|nightslayer"] = { 2, 0, 4, 880 },
-			["Triyl|nightslayer"] = { 2, 0, 4, 994 },
-			["Swkslee|nightslayer"] = { 1, 0, 0, 796 },
+			["Faeriejane|nightslayer"] = { 13, 7, -22, 746 },
+			["Gzlol|dreamscythe"] = { 13, 7, -14, 940 },
+			["Willinek|nightslayer"] = { 12, 7, 37, 760 },
+			["Morepower|nightslayer"] = { 7, 2, 4, 718 },
+			["Yodead|nightslayer"] = { 7, 2, 4, 717 },
+			["Dillytree|dreamscythe"] = { 6, 0, 32, 1005 },
+			["Ryanin|dreamscythe"] = { 6, 0, 12, 1077 },
+			["Allbirds|nightslayer"] = { 5, 0, 5, 1370 },
+			["Shigekazu|nightslayer"] = { 5, 0, 17, 760 },
+			["Wílleh|nightslayer"] = { 5, 0, 17, 760 },
+			["Kohhan|nightslayer"] = { 2, 0, 4, 940 },
+			["Triyl|nightslayer"] = { 2, 0, 4, 1054 },
+			["Swkslee|nightslayer"] = { 1, 0, 0, 856 },
 		},
 	},
 }
