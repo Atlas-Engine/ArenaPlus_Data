@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5376 characters, read 2026-12-05 06:00 PM.
+-- Region eu, 5376 characters, read 2026-12-05 07:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2319,6 +2319,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["lilnonameww-shekzeer"]=11,
 	["lilrnd-shekzeer"]=31,
 	["lilrocky-shekzeer"]=11,
+	["lilrooster-shekzeer"]=41,
 	["lilsondre-shekzeer"]=11,
 	["lilstáb-shekzeer"]=11,
 	["lilvint-shekzeer"]=11,
@@ -4573,6 +4574,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["xpm-everlook"]=11,
 	["xpu-everlook"]=41,
 	["xstabbe-shekzeer"]=11,
+	["xuen-everlook"]=11,
 	["xúén-shekzeer"]=11,
 	["xulior-everlook"]=11,
 	["xulthiær-everlook"]=11,
@@ -7540,7 +7542,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["lilnonameww-shekzeer"]=7,
 	["lilrnd-shekzeer"]=19,
 	["lilrocky-shekzeer"]=15,
-	["lilrooster-shekzeer"]=0,
+	["lilrooster-shekzeer"]=3,
 	["lilsondre-shekzeer"]=2,
 	["lilstáb-shekzeer"]=26,
 	["lilvint-shekzeer"]=14,
@@ -9920,7 +9922,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["xpm-everlook"]=6,
 	["xpu-everlook"]=9,
 	["xstabbe-shekzeer"]=26,
-	["xuen-everlook"]=0,
+	["xuen-everlook"]=6,
 	["xúén-shekzeer"]=7,
 	["xulior-everlook"]=1,
 	["xulthiær-everlook"]=9,

@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-05 05:59 PM.
+-- Region tbc-eu, 9615 characters, read 2026-12-05 06:49 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -8464,6 +8464,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["trafs-spineshatter"]=61,
 	["trailblazèr-spineshatter"]=30,
 	["trakkeh-thunderstrike"]=80,
+	["träkniv-spineshatter"]=11,
 	["traktorcho-spineshatter"]=21,
 	["tràmar-spineshatter"]=80,
 	["trampi-spineshatter"]=11,
@@ -11093,7 +11094,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["crúyff-spineshatter"]=5,
 	["crydictus-spineshatter"]=5,
 	["cryeth-spineshatter"]=23,
-	["crymez-thunderstrike"]=19,
+	["crymez-thunderstrike"]=3,
 	["crymoar-spineshatter"]=9,
 	["crynoob-spineshatter"]=1,
 	["cryomace-spineshatter"]=11,
@@ -18069,6 +18070,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["trafs-spineshatter"]=1,
 	["trailblazèr-spineshatter"]=24,
 	["trakkeh-thunderstrike"]=11,
+	["träkniv-spineshatter"]=3,
 	["traktorcho-spineshatter"]=12,
 	["tràmar-spineshatter"]=4,
 	["trampi-spineshatter"]=15,
