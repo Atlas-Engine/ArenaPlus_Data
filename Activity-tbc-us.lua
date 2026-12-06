@@ -20,47 +20,55 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796518715,
-	builtText = "2026-12-05 07:58 PM",
+	built = 1796522316,
+	builtText = "2026-12-05 08:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 1, 2, -39, 40 },
+			["Ryanin|dreamscythe"] = { 6, 0, 12, 57 },
+			["Triyl|nightslayer"] = { 2, 0, 4, 34 },
 		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 1, 2, -39, 40 },
+			["Ryanin|dreamscythe"] = { 6, 0, 12, 57 },
+			["Gzlol|dreamscythe"] = { 1, 2, -39, 100 },
+			["Triyl|nightslayer"] = { 2, 0, 4, 34 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 1, 7, -56, 40 },
-			["Allbirds|nightslayer"] = { 5, 0, 5, 290 },
+			["Gzlol|dreamscythe"] = { 1, 7, -56, 100 },
+			["Ryanin|dreamscythe"] = { 6, 0, 12, 57 },
+			["Allbirds|nightslayer"] = { 5, 0, 5, 350 },
+			["Triyl|nightslayer"] = { 2, 0, 4, 34 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 1, 7, -56, 40 },
-			["Allbirds|nightslayer"] = { 5, 0, 5, 290 },
+			["Gzlol|dreamscythe"] = { 1, 7, -56, 100 },
+			["Ryanin|dreamscythe"] = { 6, 0, 12, 57 },
+			["Allbirds|nightslayer"] = { 5, 0, 5, 350 },
+			["Triyl|nightslayer"] = { 2, 0, 4, 34 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 22, 5, 91, 1111 },
-			["Quirkydomes|dreamscythe"] = { 22, 5, 89, 1107 },
-			["Gzlol|dreamscythe"] = { 3, 11, -63, 40 },
-			["Fanthom|nightslayer"] = { 5, 5, -1, 1300 },
-			["Redubbed|nightslayer"] = { 5, 5, -1, 1300 },
-			["Allbirds|nightslayer"] = { 9, 0, 9, 290 },
-			["Pays|nightslayer"] = { 4, 0, 57, 1314 },
-			["Abreez|nightslayer"] = { 2, 1, -10, 1300 },
-			["Creationw|nightslayer"] = { 3, 0, 15, 1300 },
-			["Hotrae|nightslayer"] = { 2, 1, -10, 1300 },
-			["Ryanin|dreamscythe"] = { 2, 1, 0, 1394 },
-			["Shigekazu|nightslayer"] = { 2, 0, 3, 1190 },
-			["Wílleh|nightslayer"] = { 2, 0, 3, 1191 },
-			["Dembootys|nightslayer"] = { 0, 1, -13, 1114 },
+			["Grazmelkan|dreamscythe"] = { 22, 5, 91, 1171 },
+			["Quirkydomes|dreamscythe"] = { 22, 5, 89, 1167 },
+			["Gzlol|dreamscythe"] = { 3, 11, -63, 100 },
+			["Fanthom|nightslayer"] = { 5, 5, -1, 1360 },
+			["Redubbed|nightslayer"] = { 5, 5, -1, 1360 },
+			["Allbirds|nightslayer"] = { 9, 0, 9, 350 },
+			["Ryanin|dreamscythe"] = { 6, 0, 12, 57 },
+			["Pays|nightslayer"] = { 4, 0, 57, 1374 },
+			["Abreez|nightslayer"] = { 2, 1, -10, 1360 },
+			["Creationw|nightslayer"] = { 3, 0, 15, 1360 },
+			["Hotrae|nightslayer"] = { 2, 1, -10, 1360 },
+			["Shigekazu|nightslayer"] = { 2, 0, 3, 1250 },
+			["Triyl|nightslayer"] = { 2, 0, 4, 34 },
+			["Wílleh|nightslayer"] = { 2, 0, 3, 1251 },
+			["Dembootys|nightslayer"] = { 0, 1, -13, 1174 },
 		},
 	},
 }
