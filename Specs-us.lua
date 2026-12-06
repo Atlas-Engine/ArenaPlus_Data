@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5206 characters, read 2026-12-05 11:59 PM.
+-- Region us, 5206 characters, read 2026-12-06 12:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7586,7 +7586,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["largecoq-pagle"]=7,
 	["largecoqx-pagle"]=4,
 	["larissa-nazgrim"]=18,
-	["laritza-lei-shen"]=23,
+	["laritza-lei-shen"]=7,
 	["larvá-raden"]=0,
 	["laterdeen-pagle"]=21,
 	["latitifit-nazgrim"]=10,
@@ -8428,7 +8428,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["palapala-pagle"]=2,
 	["paledeath-immerseus"]=6,
 	["pallyboss-galakras"]=0,
-	["palodan-arugal-au"]=16,
+	["palodan-arugal-au"]=2,
 	["palpatîne-pagle"]=28,
 	["palyvash-galakras"]=16,
 	["palyy-raden"]=2,
@@ -8501,7 +8501,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["pinkdreads-pagle"]=12,
 	["pinkfinder-pagle"]=21,
 	["pinkfiregg-pagle"]=10,
-	["pinkisntwell-immerseus"]=9,
+	["pinkisntwell-immerseus"]=21,
 	["pinkoutbreak-galakras"]=17,
 	["pinkponyboy-raden"]=7,
 	["pinkspwn-raden"]=2,
@@ -9060,7 +9060,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["shephèrd-pagle"]=20,
 	["shetops-pagle"]=6,
 	["shieldsx-raden"]=9,
-	["shieldzx-lei-shen"]=21,
+	["shieldzx-lei-shen"]=9,
 	["shiftescape-galakras"]=12,
 	["shifthaps-raden"]=17,
 	["shìftkey-raden"]=5,

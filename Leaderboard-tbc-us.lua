@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-05 11:58 PM.
+-- Region tbc-us, season 3, read 2026-12-06 12:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-05 11:58 PM",
-	checkedEpoch = 1796533095,
+	checked = "2026-12-06 12:58 AM",
+	checkedEpoch = 1796536696,
 	snapshot = "2026-12-06 03:19",
 
 	[1] = {  -- 2v2, 5011 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -413,16 +413,16 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=369, name="Xyn", realm="nightslayer", rating=2185, won=67, lost=52, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=375, name="Buttercupxo", realm="nightslayer", rating=2184, won=59, lost=14, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=375, name="Cresy", realm="nightslayer", rating=2184, won=109, lost=70, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=375, name="Shigekazu", realm="nightslayer", rating=2184, won=702, lost=636, faction="HORDE", mr=2202, dr=6, dk=-17 },
+		{ rank=375, name="Wílleh", realm="nightslayer", rating=2184, won=754, lost=698, faction="HORDE", mr=2202, dr=6, dk=-17 },
 		{ rank=375, name="Zonixx", realm="nightslayer", rating=2184, won=99, lost=54, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=378, name="Cypresscrew", realm="nightslayer", rating=2183, won=48, lost=29, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=378, name="Yeahforsure", realm="nightslayer", rating=2183, won=164, lost=70, faction="ALLIANCE", mr=2198, dr=0, dk=0 },
-		{ rank=380, name="Sérgo", realm="nightslayer", rating=2182, won=178, lost=153, faction="ALLIANCE", mr=2256, dr=0, dk=0 },
-		{ rank=380, name="Zeedøgg", realm="nightslayer", rating=2182, won=63, lost=37, faction="HORDE", mr=2203, dr=0, dk=0 },
-		{ rank=382, name="Billyjimmi", realm="nightslayer", rating=2181, won=167, lost=132, faction="ALLIANCE", mr=2212, dr=0, dk=0 },
-		{ rank=382, name="Enthozzr", realm="nightslayer", rating=2181, won=146, lost=114, faction="HORDE", mr=2252, dr=0, dk=0 },
-		{ rank=382, name="Shigekazu", realm="nightslayer", rating=2181, won=699, lost=636, faction="HORDE", mr=2202, dr=3, dk=-10 },
-		{ rank=382, name="Skrep", realm="nightslayer", rating=2181, won=222, lost=164, faction="HORDE", mr=2194, dr=0, dk=0 },
-		{ rank=382, name="Wílleh", realm="nightslayer", rating=2181, won=751, lost=698, faction="HORDE", mr=2202, dr=3, dk=-10 },
+		{ rank=380, name="Cypresscrew", realm="nightslayer", rating=2183, won=48, lost=29, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=380, name="Yeahforsure", realm="nightslayer", rating=2183, won=164, lost=70, faction="ALLIANCE", mr=2198, dr=0, dk=2 },
+		{ rank=382, name="Sérgo", realm="nightslayer", rating=2182, won=178, lost=153, faction="ALLIANCE", mr=2256, dr=0, dk=2 },
+		{ rank=382, name="Zeedøgg", realm="nightslayer", rating=2182, won=63, lost=37, faction="HORDE", mr=2203, dr=0, dk=2 },
+		{ rank=384, name="Billyjimmi", realm="nightslayer", rating=2181, won=167, lost=132, faction="ALLIANCE", mr=2212, dr=0, dk=2 },
+		{ rank=384, name="Enthozzr", realm="nightslayer", rating=2181, won=146, lost=114, faction="HORDE", mr=2252, dr=0, dk=2 },
+		{ rank=384, name="Skrep", realm="nightslayer", rating=2181, won=222, lost=164, faction="HORDE", mr=2194, dr=0, dk=2 },
 		{ rank=387, name="Dustbanned", realm="nightslayer", rating=2180, won=224, lost=153, faction="ALLIANCE", mr=2311, dr=0, dk=2 },
 		{ rank=387, name="Hardx", realm="nightslayer", rating=2180, won=196, lost=148, faction="HORDE", mr=2193, dr=0, dk=2 },
 		{ rank=387, name="Mãgé", realm="nightslayer", rating=2180, won=232, lost=198, faction="ALLIANCE", dr=0, dk=2 },
