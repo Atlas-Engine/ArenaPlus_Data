@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9357 characters, read 2026-12-05 10:58 PM.
+-- Region tbc-us, 9357 characters, read 2026-12-05 11:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7863,6 +7863,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["swipealot-nightslayer"]=41,
 	["swìrly-dreamscythe"]=101,
 	["swk-nightslayer"]=11,
+	["swkslee-nightslayer"]=11,
 	["swolmack-nightslayer"]=10,
 	["swomper-nightslayer"]=20,
 	["swomperx-nightslayer"]=111,
@@ -16752,7 +16753,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["smitepowers-nightslayer"]=1,
 	["smiteth-nightslayer"]=12,
 	["smokedog-nightslayer"]=4,
-	["smokedshaman-nightslayer"]=10,
+	["smokedshaman-nightslayer"]=19,
 	["smokeybeaar-nightslayer"]=2,
 	["smokeydakush-nightslayer"]=7,
 	["smokeydatree-nightslayer"]=7,
@@ -17199,7 +17200,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["swipealot-nightslayer"]=3,
 	["swìrly-dreamscythe"]=11,
 	["swk-nightslayer"]=8,
-	["swkslee-nightslayer"]=0,
+	["swkslee-nightslayer"]=5,
 	["swolmack-nightslayer"]=2,
 	["swomper-nightslayer"]=10,
 	["swomperx-nightslayer"]=10,
