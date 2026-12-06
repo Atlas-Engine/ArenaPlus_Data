@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9357 characters, read 2026-12-05 08:58 PM.
+-- Region tbc-us, 9357 characters, read 2026-12-05 09:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1602,6 +1602,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["corvish-nightslayer"]=50,
 	["cossera-dreamscythe"]=101,
 	["couchman-dreamscythe"]=10,
+	["cøurage-nightslayer"]=41,
 	["cousineddiy-dreamscythe"]=40,
 	["covenant-nightslayer"]=11,
 	["cowasaurus-nightslayer"]=60,
@@ -6245,6 +6246,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["prettyirl-nightslayer"]=11,
 	["prettylips-dreamscythe"]=11,
 	["prettymp-nightslayer"]=71,
+	["prettyok-nightslayer"]=31,
 	["prettysnéaky-dreamscythe"]=11,
 	["previe-nightslayer"]=50,
 	["priaa-nightslayer"]=31,
@@ -10538,7 +10540,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["cavalanche-nightslayer"]=19,
 	["cazaanos-nightslayer"]=4,
 	["cazaratones-nightslayer"]=3,
-	["cazsandra-dreamscythe"]=18,
+	["cazsandra-dreamscythe"]=2,
 	["cazwyn-nightslayer"]=7,
 	["cazzi-nightslayer"]=1,
 	["cbte-nightslayer"]=8,
@@ -10859,7 +10861,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["corvish-nightslayer"]=13,
 	["cossera-dreamscythe"]=11,
 	["couchman-dreamscythe"]=5,
-	["cøurage-nightslayer"]=0,
+	["cøurage-nightslayer"]=7,
 	["cousineddiy-dreamscythe"]=7,
 	["covenant-nightslayer"]=8,
 	["cowasaurus-nightslayer"]=19,
@@ -14669,7 +14671,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["mudpt-nightslayer"]=13,
 	["muffbags-nightslayer"]=10,
 	["muffelz-nightslayer"]=11,
-	["muffinmanx-nightslayer"]=5,
+	["muffinmanx-nightslayer"]=8,
 	["muga-nightslayer"]=19,
 	["muggazugga-nightslayer"]=2,
 	["muhgert-dreamscythe"]=8,
@@ -15564,7 +15566,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["prettyirl-nightslayer"]=5,
 	["prettylips-dreamscythe"]=5,
 	["prettymp-nightslayer"]=2,
-	["prettyok-nightslayer"]=0,
+	["prettyok-nightslayer"]=14,
 	["prettysnéaky-dreamscythe"]=5,
 	["previe-nightslayer"]=1,
 	["priaa-nightslayer"]=1,

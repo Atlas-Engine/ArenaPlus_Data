@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5206 characters, read 2026-12-05 08:59 PM.
+-- Region us, 5206 characters, read 2026-12-05 09:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2298,7 +2298,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["jugganar-raden"]=10,
 	["juggrknot-lei-shen"]=20,
 	["juhquilfa-pagle"]=21,
-	["juicedaddy-pagle"]=11,
+	["juicedaddy-pagle"]=10,
 	["juicedupd-pagle"]=41,
 	["juisytouch-galakras"]=261,
 	["jujubeanz-raden"]=11,
@@ -6047,7 +6047,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["dedlyxo-pagle"]=9,
 	["deebonology-pagle"]=8,
 	["dèèdaniels-lei-shen"]=16,
-	["dêêdaniels-lei-shen"]=31,
+	["dêêdaniels-lei-shen"]=1,
 	["deedaniels-raden"]=29,
 	["deedanielss-lei-shen"]=5,
 	["deepwounds-raden"]=7,
@@ -6528,7 +6528,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["fenfoo-pagle"]=10,
 	["fenrís-grobbulus"]=0,
 	["fentamonk-pagle"]=10,
-	["feraldruidd-arugal-au"]=5,
+	["feraldruidd-arugal-au"]=12,
 	["feråltyger-pagle"]=0,
 	["fernandes-nazgrim"]=16,
 	["fernandita-galakras"]=21,
