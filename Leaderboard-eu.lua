@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-07 09:00 AM.
+-- Region eu, season 14, read 2026-12-07 10:00 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-07 09:00 AM",
-	checkedEpoch = 1796652005,
-	snapshot = "2026-12-07 11:13",
+	checked = "2026-12-07 10:00 AM",
+	checkedEpoch = 1796655607,
+	snapshot = "2026-12-07 14:13",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1048 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2944, won=191, lost=38, faction="ALLIANCE", dr=0, dk=0 },
@@ -5711,7 +5711,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=701, name="Bourinøss", realm="auberdine", rating=672, won=7, lost=16, faction="HORDE", dr=0, dk=1 },
 		{ rank=701, name="Bulba", realm="auberdine", rating=672, won=7, lost=26, faction="HORDE", dr=96, dk=-68 },
 		{ rank=701, name="Bustercall", realm="shekzeer", rating=672, won=7, lost=13, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=701, name="Ceendare", realm="auberdine", rating=672, won=7, lost=38, faction="HORDE", dr=192, dk=-144 },
+		{ rank=701, name="Ceendare", realm="auberdine", rating=672, won=7, lost=40, faction="HORDE", dr=192, dk=-144 },
 		{ rank=701, name="Ênragêd", realm="shekzeer", rating=672, won=7, lost=18, faction="HORDE", dr=0, dk=1 },
 		{ rank=701, name="Titanià", realm="shekzeer", rating=672, won=7, lost=15, faction="HORDE", dr=0, dk=1 },
 		{ rank=765, name="Doucheppc", realm="mirage-raceway", rating=671, won=7, lost=16, faction="ALLIANCE", dr=0, dk=2 },
@@ -5719,10 +5719,10 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=765, name="Manalow", realm="mirage-raceway", rating=671, won=7, lost=13, faction="HORDE", dr=0, dk=2 },
 		{ rank=765, name="Salamaseepra", realm="mirage-raceway", rating=671, won=7, lost=16, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=771, name="Believeme", realm="norushen", rating=576, won=6, lost=33, faction="HORDE", dr=0, dk=2 },
-		{ rank=771, name="Cendriier", realm="auberdine", rating=576, won=6, lost=27, faction="HORDE", dr=0, dk=2 },
+		{ rank=771, name="Cendriier", realm="auberdine", rating=576, won=6, lost=29, faction="HORDE", dr=0, dk=2 },
 		{ rank=771, name="Nephie", realm="shekzeer", rating=576, won=6, lost=15, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=771, name="Reevz", realm="shekzeer", rating=576, won=6, lost=15, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=771, name="Sangore", realm="auberdine", rating=576, won=6, lost=33, faction="HORDE", dr=96, dk=-74 },
+		{ rank=771, name="Sangore", realm="auberdine", rating=576, won=6, lost=35, faction="HORDE", dr=96, dk=-74 },
 		{ rank=771, name="Tamr", realm="auberdine", rating=576, won=6, lost=27, faction="HORDE", dr=96, dk=-74 },
 		{ rank=771, name="Xasos", realm="mirage-raceway", rating=576, won=6, lost=17, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=771, name="Варбрис", realm="flamegor", rating=576, won=6, lost=20, faction="HORDE", dr=0, dk=2 },
