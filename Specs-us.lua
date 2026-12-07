@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5208 characters, read 2026-12-07 03:59 PM.
+-- Region us, 5208 characters, read 2026-12-07 04:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2157,7 +2157,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["irascible-raden"]=20,
 	["ironheart-lei-shen"]=10,
 	["ironhorse-galakras"]=10,
-	["ironoak-raden"]=41,
+	["ironoakgamin-raden"]=10,
 	["ironpride-pagle"]=60,
 	["irulian-raden"]=11,
 	["irys-pagle"]=11,
@@ -5988,7 +5988,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["darkavengerr-pagle"]=28,
 	["darkcurador-nazgrim"]=13,
 	["darkdankdope-raden"]=10,
-	["darkdeamon-pagle"]=11,
+	["darkdeamon-pagle"]=1,
 	["darkdknight-pagle"]=6,
 	["darkestcyn-galakras"]=28,
 	["darkferocity-pagle"]=21,
@@ -7210,7 +7210,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["irascible-raden"]=7,
 	["ironheart-lei-shen"]=7,
 	["ironhorse-galakras"]=24,
-	["ironoak-raden"]=5,
+	["ironoakgamin-raden"]=32,
 	["ironpride-pagle"]=7,
 	["irulian-raden"]=1,
 	["irys-pagle"]=4,
