@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-07 02:00 PM.
+-- Region eu, season 14, read 2026-12-07 03:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-07 02:00 PM",
-	checkedEpoch = 1796670007,
+	checked = "2026-12-07 03:00 PM",
+	checkedEpoch = 1796673606,
 	snapshot = "2026-12-07 17:13",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1048 -- the API stops here, short of the cutoff
@@ -4767,7 +4767,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=4725, name="Djnotnice", realm="everlook", rating=1610, won=21, lost=17, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=4725, name="Quickerz", realm="norushen", rating=1610, won=73, lost=101, faction="HORDE", dr=0, dk=3 },
 		{ rank=4725, name="Quit", realm="shekzeer", rating=1610, won=21, lost=24, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=4725, name="Tipsons", realm="shekzeer", rating=1610, won=20, lost=19, faction="ALLIANCE", dr=0, dk=3 },
+		{ rank=4725, name="Tipsons", realm="shekzeer", rating=1610, won=20, lost=20, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=4725, name="Unpeudgàzouz", realm="auberdine", rating=1610, won=83, lost=93, faction="HORDE", dr=0, dk=3 },
 		{ rank=4725, name="Willeps", realm="shekzeer", rating=1610, won=25, lost=17, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=4732, name="Aërýs", realm="auberdine", rating=1609, won=39, lost=65, faction="HORDE", mr=1630, dr=0, dk=3 },
@@ -5549,7 +5549,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=498, name="Ðïønysus", realm="garalon", rating=1152, won=12, lost=5, faction="HORDE", dr=0, dk=4 },
 		{ rank=498, name="Dog", realm="shekzeer", rating=1152, won=12, lost=1, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=498, name="Giantzlion", realm="shekzeer", rating=1152, won=12, lost=4, faction="HORDE", dr=0, dk=4 },
-		{ rank=498, name="Kream", realm="shekzeer", rating=1152, won=12, lost=8, faction="ALLIANCE" },
+		{ rank=498, name="Kream", realm="shekzeer", rating=1152, won=12, lost=11, faction="ALLIANCE" },
 		{ rank=498, name="Kzein", realm="shekzeer", rating=1152, won=12, lost=12, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=498, name="Lxz", realm="shekzeer", rating=1152, won=12, lost=6, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=498, name="Madaurpapa", realm="shekzeer", rating=1152, won=12, lost=6, faction="ALLIANCE", dr=0, dk=4 },
