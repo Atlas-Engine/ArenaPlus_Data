@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 440 characters, 393 glyph names, read 2026-12-07 02:20 PM.
+-- Region us, 440 characters, 393 glyph names, read 2026-12-07 03:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -447,18 +447,9 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[20925]="Sacred Shield",
-	[26023]="Pursuit of Justice",
-	[53376]="Sanctified Wrath",
-	[85804]="Selfless Healer",
-	[87172]="Long Arm of the Law",
-	[105593]="Fist of Justice",
-	[105809]="Holy Avenger",
 	[109212]="Spirit Bond",
 	[109248]="Binding Shot",
 	[109306]="Thrill of the Hunt",
-	[114154]="Unbreakable Spirit",
-	[114157]="Execution Sentence",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
 	[120679]="Dire Beast",
