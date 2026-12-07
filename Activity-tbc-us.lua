@@ -20,44 +20,50 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796597919,
-	builtText = "2026-12-06 05:58 PM",
+	built = 1796601518,
+	builtText = "2026-12-06 06:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Dillytree|dreamscythe"] = { 10, 5, -12, 28 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Homewardbone|nightslayer"] = { 2, 2, -23, 82 },
-			["Gzlol|dreamscythe"] = { 0, 1, -15, 100 },
+			["Dillytree|dreamscythe"] = { 10, 5, -12, 28 },
+			["Homewardbone|nightslayer"] = { 2, 2, -23, 142 },
+			["Gzlol|dreamscythe"] = { 0, 1, -15, 160 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Homewardbone|nightslayer"] = { 2, 2, -23, 82 },
-			["Gzlol|dreamscythe"] = { 0, 1, -15, 100 },
+			["Dillytree|dreamscythe"] = { 10, 5, -12, 28 },
+			["Homewardbone|nightslayer"] = { 2, 2, -23, 142 },
+			["Gzlol|dreamscythe"] = { 0, 1, -15, 160 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Homewardbone|nightslayer"] = { 2, 2, -23, 82 },
-			["Gzlol|dreamscythe"] = { 0, 1, -15, 100 },
+			["Dillytree|dreamscythe"] = { 10, 5, -12, 28 },
+			["Homewardbone|nightslayer"] = { 2, 2, -23, 142 },
+			["Gzlol|dreamscythe"] = { 0, 1, -15, 160 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Faeriejane|nightslayer"] = { 13, 7, -22, 986 },
-			["Willinek|nightslayer"] = { 12, 7, 37, 1000 },
-			["Gzlol|dreamscythe"] = { 13, 3, -12, 100 },
-			["Morepower|nightslayer"] = { 7, 2, 4, 958 },
-			["Yodead|nightslayer"] = { 7, 2, 4, 957 },
-			["Dillytree|dreamscythe"] = { 6, 0, 32, 1245 },
-			["Ryanin|dreamscythe"] = { 6, 0, 12, 1317 },
-			["Shigekazu|nightslayer"] = { 5, 0, 17, 1000 },
-			["Wílleh|nightslayer"] = { 5, 0, 17, 1000 },
-			["Homewardbone|nightslayer"] = { 2, 2, -23, 82 },
-			["Kohhan|nightslayer"] = { 2, 0, 4, 1180 },
-			["Triyl|nightslayer"] = { 2, 0, 4, 1294 },
-			["Swkslee|nightslayer"] = { 1, 0, 0, 1096 },
+			["Dillytree|dreamscythe"] = { 16, 5, 20, 28 },
+			["Faeriejane|nightslayer"] = { 13, 7, -22, 1046 },
+			["Willinek|nightslayer"] = { 12, 7, 37, 1060 },
+			["Gzlol|dreamscythe"] = { 13, 3, -12, 160 },
+			["Morepower|nightslayer"] = { 7, 2, 4, 1018 },
+			["Yodead|nightslayer"] = { 7, 2, 4, 1017 },
+			["Ryanin|dreamscythe"] = { 6, 0, 12, 1377 },
+			["Shigekazu|nightslayer"] = { 5, 0, 17, 1060 },
+			["Wílleh|nightslayer"] = { 5, 0, 17, 1060 },
+			["Homewardbone|nightslayer"] = { 2, 2, -23, 142 },
+			["Kohhan|nightslayer"] = { 2, 0, 4, 1240 },
+			["Triyl|nightslayer"] = { 2, 0, 4, 1354 },
+			["Swkslee|nightslayer"] = { 1, 0, 0, 1156 },
 		},
 	},
 }

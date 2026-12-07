@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9616 characters, read 2026-12-06 05:54 PM.
+-- Region tbc-eu, 9617 characters, read 2026-12-06 06:54 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1625,6 +1625,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["dabèzd-spineshatter"]=50,
 	["dabuti-spineshatter"]=60,
 	["dackers-spineshatter"]=50,
+	["daddybeast-spineshatter"]=110,
 	["daddyitshim-spineshatter"]=50,
 	["daddyitshim-thunderstrike"]=11,
 	["daddyjoe-spineshatter"]=21,
@@ -11142,6 +11143,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["dabèzd-spineshatter"]=8,
 	["dabuti-spineshatter"]=6,
 	["dackers-spineshatter"]=8,
+	["daddybeast-spineshatter"]=11,
 	["daddyitshim-spineshatter"]=9,
 	["daddyitshim-thunderstrike"]=4,
 	["daddyjoe-spineshatter"]=13,
@@ -18414,7 +18416,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["vetó-thunderstrike"]=1,
 	["vexaction-spineshatter"]=9,
 	["vexontop-spineshatter"]=14,
-	["veylorth-spineshatter"]=19,
+	["veylorth-spineshatter"]=3,
 	["veyny-spineshatter"]=6,
 	["vezz-spineshatter"]=14,
 	["vgone-spineshatter"]=5,
