@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9617 characters, read 2026-12-07 07:59 AM.
+-- Region tbc-eu, 9617 characters, read 2026-12-07 08:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -14964,7 +14964,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["moya-spineshatter"]=5,
 	["mozartclass-spineshatter"]=3,
 	["mòzi-thunderstrike"]=12,
-	["mozu-spineshatter"]=4,
+	["mozu-spineshatter"]=9,
 	["mpm-spineshatter"]=5,
 	["mpythonx-spineshatter"]=5,
 	["mqg-spineshatter"]=21,
@@ -15349,7 +15349,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["njia-spineshatter"]=1,
 	["nlawfury-spineshatter"]=23,
 	["nlightx-spineshatter"]=3,
-	["nnsn-thunderstrike"]=20,
+	["nnsn-thunderstrike"]=1,
 	["noalia-spineshatter"]=19,
 	["nobeh-spineshatter"]=1,
 	["noblockgg-spineshatter"]=4,
@@ -17757,7 +17757,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["taylormadè-spineshatter"]=12,
 	["taylorswiftq-spineshatter"]=4,
 	["taylorxd-spineshatter"]=18,
-	["tayney-thunderstrike"]=3,
+	["tayney-thunderstrike"]=19,
 	["taytayx-spineshatter"]=9,
 	["tazhetwo-spineshatter"]=1,
 	["tbcagainok-spineshatter"]=9,
