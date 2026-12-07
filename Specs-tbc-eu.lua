@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9617 characters, read 2026-12-07 10:59 AM.
+-- Region tbc-eu, 9617 characters, read 2026-12-07 11:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -11942,7 +11942,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["endtal-spineshatter"]=4,
 	["endwokeness-spineshatter"]=1,
 	["endzeiit-thunderstrike"]=1,
-	["energywyrm-spineshatter"]=3,
+	["energywyrm-spineshatter"]=19,
 	["enhaenjoyr-spineshatter"]=1,
 	["enhancelol-thunderstrike"]=11,
 	["enhancementx-spineshatter"]=12,
@@ -16383,7 +16383,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["resistplz-spineshatter"]=5,
 	["resistshade-spineshatter"]=1,
 	["reso-spineshatter"]=5,
-	["resort-thunderstrike"]=15,
+	["resort-thunderstrike"]=22,
 	["resortm-thunderstrike"]=4,
 	["rest-spineshatter"]=19,
 	["restobe-thunderstrike"]=1,
@@ -16407,7 +16407,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["rewìde-spineshatter"]=7,
 	["reykar-spineshatter"]=6,
 	["reyleen-spineshatter"]=15,
-	["rezenzadruid-spineshatter"]=1,
+	["rezenzadruid-spineshatter"]=20,
 	["rezog-spineshatter"]=23,
 	["rezogo-spineshatter"]=3,
 	["rgblast-spineshatter"]=3,
