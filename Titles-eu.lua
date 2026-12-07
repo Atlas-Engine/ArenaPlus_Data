@@ -5014,6 +5014,7 @@ ns.TITLES_BY_REGION["eu"] = {
 	["slimmyboi-norushen"] = "400,403,1174,2090,2093",
 	["thylé-norushen"] = "402,1174,2090",
 	["whoppa-shekzeer"] = "1159,1174,2090,2092,2093,5266",
+	["Нилиссит-flamegor"] = "1174",
 	["ellitta-everlook"] = "399,1161,1174,2090,2092,2093",
 	["inhale-hoptallus"] = "399,404,1160,2090",
 	["ladottora-mirage-raceway"] = "1174",
