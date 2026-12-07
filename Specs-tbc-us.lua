@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9357 characters, read 2026-12-07 11:58 AM.
+-- Region tbc-us, 9357 characters, read 2026-12-07 12:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1198,6 +1198,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["bvstrdd-nightslayer"]=101,
 	["bwcdaddy-nightslayer"]=101,
 	["bwer-nightslayer"]=20,
+	["bwøød-nightslayer"]=50,
 	["bwuze-dreamscythe"]=100,
 	["bxm-dreamscythe"]=11,
 	["bxrko-nightslayer"]=31,
@@ -10445,7 +10446,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["bvstrdd-nightslayer"]=11,
 	["bwcdaddy-nightslayer"]=9,
 	["bwer-nightslayer"]=10,
-	["bwøød-nightslayer"]=0,
+	["bwøød-nightslayer"]=1,
 	["bwuze-dreamscythe"]=9,
 	["bxm-dreamscythe"]=6,
 	["bxrko-nightslayer"]=9,
@@ -10729,7 +10730,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["clapdeep-nightslayer"]=1,
 	["clapjohnson-dreamscythe"]=11,
 	["clapps-nightslayer"]=19,
-	["clarityone-nightslayer"]=22,
+	["clarityone-nightslayer"]=7,
 	["claritytwo-nightslayer"]=3,
 	["clasix-nightslayer"]=18,
 	["clåssic-nightslayer"]=1,
@@ -15076,7 +15077,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["ohjeezz-dreamscythe"]=23,
 	["ohmyhunts-nightslayer"]=15,
 	["ohmyxd-nightslayer"]=13,
-	["ohn-nightslayer"]=18,
+	["ohn-nightslayer"]=2,
 	["ohnjr-nightslayer"]=15,
 	["ohnoimoom-nightslayer"]=1,
 	["ohnoitisme-nightslayer"]=7,
