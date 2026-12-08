@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5208 characters, read 2026-12-07 08:59 PM.
+-- Region us, 5208 characters, read 2026-12-07 09:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3404,7 +3404,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["plinkoitup-galakras"]=50,
 	["pllsx-raden"]=11,
 	["plsdontban-pagle"]=80,
-	["plum-raden"]=110,
+	["plum-raden"]=111,
 	["plume-raden"]=41,
 	["plumxo-raden"]=51,
 	["plv-raden"]=11,
@@ -6773,7 +6773,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["glasstoker-pagle"]=17,
 	["glayzed-raden"]=19,
 	["gleef-pagle"]=0,
-	["glinna-raden"]=21,
+	["glinna-raden"]=9,
 	["glitcho-immerseus"]=2,
 	["glitercheeks-pagle"]=5,
 	["glizzyjizzy-nazgrim"]=2,
