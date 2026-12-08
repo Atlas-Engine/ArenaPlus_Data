@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region tbc-eu, 356 characters, 0 glyph names, read 2026-12-08 11:20 AM.
+-- Region tbc-eu, 356 characters, 0 glyph names, read 2026-12-08 01:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -55,7 +55,6 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[5570]="Insect Swarm",
 	[12296]="Anger Management",
 	[12302]="Improved Taunt",
 	[12664]="Improved Heroic Strike",
@@ -73,33 +72,11 @@ for id, name in pairs({
 	[16466]="Deflection",
 	[16494]="Impale",
 	[16542]="One-Handed Weapon Specialization",
-	[16689]="Nature's Grasp",
-	[16818]="Starlight Wrath",
-	[16820]="Nature's Reach",
-	[16822]="Improved Moonfire",
-	[16835]="Natural Shapeshifter",
-	[16839]="Brambles",
-	[16847]="Moonglow",
-	[16864]="Omen of Clarity",
-	[16880]="Nature's Grace",
-	[16901]="Moonfury",
-	[16913]="Vengeance",
-	[17055]="Improved Mark of the Wild",
-	[17058]="Furor",
-	[17108]="Intensity",
 	[20243]="Devastate",
 	[23922]="Shield Slam",
-	[24858]="Moonkin Form",
 	[29146]="Vitality",
 	[29598]="Shield Mastery",
 	[29792]="Focused Rage",
-	[33591]="Lunar Guidance",
-	[33596]="Balance of Power",
-	[33602]="Improved Faerie Fire",
-	[33607]="Wrath of Cenarius",
-	[33831]="Force of Nature",
-	[33956]="Dreamstate",
-	[35364]="Focused Starlight",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
@@ -108,7 +85,6 @@ for id, name in pairs({
 ns.TALENT_OF_SPELL = ns.TALENT_OF_SPELL or {}
 
 for spell, talent in pairs({
-	[5570]=788,
 	[12296]=137,
 	[12302]=143,
 	[12664]=124,
@@ -126,33 +102,11 @@ for spell, talent in pairs({
 	[16466]=130,
 	[16494]=662,
 	[16542]=702,
-	[16689]=761,
-	[16818]=762,
-	[16820]=764,
-	[16822]=763,
-	[16835]=826,
-	[16839]=782,
-	[16847]=783,
-	[16864]=827,
-	[16880]=789,
-	[16901]=790,
-	[16913]=792,
-	[17055]=821,
-	[17058]=822,
-	[17108]=829,
 	[20243]=1666,
 	[23922]=148,
-	[24858]=793,
 	[29146]=1653,
 	[29598]=1654,
 	[29792]=1660,
-	[33591]=1782,
-	[33596]=1783,
-	[33602]=1785,
-	[33607]=1786,
-	[33831]=1787,
-	[33956]=1784,
-	[35364]=1822,
 }) do ns.TALENT_OF_SPELL[spell] = talent end
 
 ns.TALENT_MAX_RANK = ns.TALENT_MAX_RANK or {}
@@ -175,34 +129,11 @@ for talent, rank in pairs({
 	[157]=3,
 	[662]=2,
 	[702]=5,
-	[761]=1,
-	[762]=5,
-	[763]=2,
-	[764]=2,
-	[782]=2,
-	[783]=3,
-	[788]=1,
-	[789]=1,
-	[790]=5,
-	[792]=5,
-	[793]=1,
-	[821]=5,
-	[822]=2,
-	[826]=3,
-	[827]=1,
-	[829]=3,
 	[1601]=5,
 	[1653]=5,
 	[1654]=1,
 	[1660]=3,
 	[1666]=1,
-	[1782]=3,
-	[1783]=2,
-	[1784]=3,
-	[1785]=3,
-	[1786]=5,
-	[1787]=1,
-	[1822]=2,
 }) do ns.TALENT_MAX_RANK[talent] = rank end
 
 ns.ENCHANT_TEXT = ns.ENCHANT_TEXT or {}
