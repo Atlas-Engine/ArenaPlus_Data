@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-08 02:59 PM.
+-- Region tbc-eu, 9613 characters, read 2026-12-08 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4831,7 +4831,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["lyswr-spineshatter"]=11,
 	["lyxos-spineshatter"]=11,
 	["maastaveto-spineshatter"]=60,
-	["maasterxd-spineshatter"]=100,
 	["macancheese-spineshatter"]=81,
 	["macecarries-thunderstrike"]=71,
 	["macestunx-spineshatter"]=30,
@@ -14388,7 +14387,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["lyswr-spineshatter"]=5,
 	["lyxos-spineshatter"]=3,
 	["maastaveto-spineshatter"]=1,
-	["maasterxd-spineshatter"]=10,
 	["macancheese-spineshatter"]=22,
 	["macecarries-thunderstrike"]=5,
 	["macestunx-spineshatter"]=5,
@@ -14524,7 +14522,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["mapoko-spineshatter"]=20,
 	["mapuku-spineshatter"]=24,
 	["maqbugatti-thunderstrike"]=1,
-	["maraani-thunderstrike"]=8,
+	["maraani-thunderstrike"]=2,
 	["maradóna-spineshatter"]=5,
 	["maralliea-spineshatter"]=14,
 	["maraudonfarm-spineshatter"]=9,
