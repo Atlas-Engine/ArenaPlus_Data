@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-08 10:58 AM.
+-- Region tbc-us, season 3, read 2026-12-08 11:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,9 +32,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-08 10:58 AM",
-	checkedEpoch = 1796745496,
-	snapshot = "2026-12-08 15:19",
+	checked = "2026-12-08 11:58 AM",
+	checkedEpoch = 1796749095,
+	snapshot = "2026-12-08 16:08",
 
 	[1] = {  -- 2v2, 5011 places, down to rating 1486 -- the API stops here, short of the cutoff
 		{ rank=1, name="Mosquietos", realm="nightslayer", rating=2700, won=381, lost=115, faction="HORDE", dr=0, dk=0 },
@@ -8074,8 +8074,8 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=3006, name="Kwakami", realm="dreamscythe", rating=1719, won=73, lost=71, faction="HORDE", mr=1761, dr=0, dk=0 },
 		{ rank=3006, name="Memecloth", realm="dreamscythe", rating=1719, won=18, lost=13, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=3006, name="Mulhtorg", realm="dreamscythe", rating=1719, won=19, lost=11, faction="HORDE", dr=0, dk=0 },
-		{ rank=3006, name="Myazzisitchy", realm="dreamscythe", rating=1719, won=17, lost=15, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=3006, name="Nefitatemata", realm="dreamscythe", rating=1719, won=105, lost=112, faction="HORDE", mr=1762, dr=0, dk=0 },
+		{ rank=3006, name="PlayerVZMZQN", realm="dreamscythe", rating=1719, won=17, lost=15, faction="ALLIANCE" },
 		{ rank=3006, name="Pomdeez", realm="nightslayer", rating=1719, won=30, lost=18, faction="HORDE", dr=0, dk=0 },
 		{ rank=3006, name="Puepuepope", realm="nightslayer", rating=1719, won=68, lost=55, faction="ALLIANCE", mr=1775, dr=0, dk=0 },
 		{ rank=3006, name="Skyota", realm="dreamscythe", rating=1719, won=18, lost=13, faction="ALLIANCE", dr=0, dk=0 },
