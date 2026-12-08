@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5208 characters, read 2026-12-08 03:59 AM.
+-- Region us, 5208 characters, read 2026-12-08 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -66,6 +66,7 @@ ns.SPEC_SLUGS_BY_REGION["us"] = {
 	"paladin-protection",
 	"druid-guardian",
 	"rogue-assassination",
+	"mage-initial",
 }
 
 -- Kept for anything still reading the old name; it is the same list this file
@@ -1040,6 +1041,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["deathroams-galakras"]=81,
 	["deathrubio-pagle"]=10,
 	["deathsvoice-lei-shen"]=10,
+	["deathundeath-pagle"]=50,
 	["deathzpirit-pagle"]=50,
 	["decaypox-raden"]=81,
 	["deceptivv-pagle"]=41,
@@ -1513,7 +1515,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["fibbing-raden"]=31,
 	["fibermaxxerx-pagle"]=21,
 	["fiercearms-pagle"]=10,
-	["fierydeath-immerseus"]=50,
 	["fightup-pagle"]=11,
 	["fiirberger-bloodsail-buccaneers"]=11,
 	["findout-raden"]=10,
@@ -6041,6 +6042,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["deathroams-galakras"]=1,
 	["deathrubio-pagle"]=25,
 	["deathsvoice-lei-shen"]=6,
+	["deathundeath-pagle"]=35,
 	["deathzpirit-pagle"]=21,
 	["decayin-raden"]=0,
 	["decaypox-raden"]=13,
@@ -6541,7 +6543,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["fibbing-raden"]=22,
 	["fibermaxxerx-pagle"]=22,
 	["fiercearms-pagle"]=7,
-	["fierydeath-immerseus"]=11,
 	["fightcancer-pagle"]=0,
 	["fightup-pagle"]=1,
 	["fiirberger-bloodsail-buccaneers"]=16,
@@ -8165,7 +8166,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nebubanana-raden"]=8,
 	["nebuboom-nazgrim"]=17,
 	["nebugrape-raden"]=8,
-	["nebupeach-nazgrim"]=8,
+	["nebupeach-nazgrim"]=28,
 	["nebuplum-raden"]=8,
 	["necris-galakras"]=6,
 	["necrodo-pagle"]=6,
