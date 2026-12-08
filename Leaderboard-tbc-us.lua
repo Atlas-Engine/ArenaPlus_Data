@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-07 07:58 PM.
+-- Region tbc-us, season 3, read 2026-12-07 08:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-07 07:58 PM",
-	checkedEpoch = 1796691494,
+	checked = "2026-12-07 08:58 PM",
+	checkedEpoch = 1796695095,
 	snapshot = "2026-12-08 00:19",
 
 	[1] = {  -- 2v2, 5013 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -756,12 +756,12 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=714, name="Worldléss", realm="nightslayer", rating=2075, won=91, lost=65, faction="ALLIANCE", mr=2077, dr=0, dk=0 },
 		{ rank=718, name="Frootloopz", realm="nightslayer", rating=2074, won=44, lost=31, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=718, name="Mindifimog", realm="nightslayer", rating=2074, won=290, lost=256, faction="ALLIANCE", mr=2266, dr=0, dk=0 },
-		{ rank=720, name="Iovedruid", realm="dreamscythe", rating=2073, won=66, lost=24, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=720, name="Reverencèx", realm="nightslayer", rating=2073, won=290, lost=274, faction="ALLIANCE", mr=2138, dr=0, dk=0 },
-		{ rank=722, name="Dustfriggenw", realm="nightslayer", rating=2072, won=103, lost=80, faction="HORDE", mr=2166, dr=0, dk=0 },
-		{ rank=722, name="Johnn", realm="nightslayer", rating=2072, won=83, lost=58, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=722, name="Kohhan", realm="nightslayer", rating=2072, won=169, lost=141, faction="HORDE", dr=4, dk=-13 },
-		{ rank=722, name="Triyl", realm="nightslayer", rating=2072, won=99, lost=61, faction="HORDE" },
+		{ rank=718, name="Triyl", realm="nightslayer", rating=2074, won=100, lost=61, faction="HORDE" },
+		{ rank=721, name="Iovedruid", realm="dreamscythe", rating=2073, won=66, lost=24, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=721, name="Reverencèx", realm="nightslayer", rating=2073, won=290, lost=274, faction="ALLIANCE", mr=2138, dr=0, dk=1 },
+		{ rank=723, name="Dustfriggenw", realm="nightslayer", rating=2072, won=103, lost=80, faction="HORDE", mr=2166, dr=0, dk=1 },
+		{ rank=723, name="Johnn", realm="nightslayer", rating=2072, won=83, lost=58, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=723, name="Kohhan", realm="nightslayer", rating=2072, won=169, lost=141, faction="HORDE", dr=4, dk=-12 },
 		{ rank=726, name="Chancesx", realm="nightslayer", rating=2071, won=92, lost=61, faction="HORDE", mr=2111, dr=0, dk=2 },
 		{ rank=726, name="Krxmp", realm="nightslayer", rating=2071, won=47, lost=25, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=726, name="Manlaw", realm="nightslayer", rating=2071, won=47, lost=27, faction="ALLIANCE", dr=0, dk=2 },
