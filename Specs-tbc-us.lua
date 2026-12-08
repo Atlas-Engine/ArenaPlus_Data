@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9357 characters, read 2026-12-07 06:58 PM.
+-- Region tbc-us, 9357 characters, read 2026-12-07 07:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -10962,7 +10962,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["cuadril-nightslayer"]=3,
 	["cubrogue-nightslayer"]=5,
 	["cucina-nightslayer"]=13,
-	["cuddles-nightslayer"]=8,
+	["cuddles-nightslayer"]=5,
 	["cuffed-nightslayer"]=1,
 	["cuhculainn-nightslayer"]=5,
 	["cuhllypsa-nightslayer"]=2,
@@ -15884,7 +15884,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["reksd-dreamscythe"]=2,
 	["reksx-dreamscythe"]=10,
 	["rektington-nightslayer"]=5,
-	["rekzor-nightslayer"]=18,
+	["rekzor-nightslayer"]=2,
 	["relaxbtch-nightslayer"]=4,
 	["relaxe-nightslayer"]=24,
 	["relays-nightslayer"]=5,
@@ -17013,7 +17013,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["stepshaman-nightslayer"]=10,
 	["stepsïs-dreamscythe"]=2,
 	["sterby-nightslayer"]=9,
-	["stevethewar-nightslayer"]=2,
+	["stevethewar-nightslayer"]=18,
 	["stevochains-nightslayer"]=19,
 	["stewball-nightslayer"]=10,
 	["sthador-nightslayer"]=2,

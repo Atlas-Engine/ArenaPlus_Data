@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5208 characters, read 2026-12-07 06:59 PM.
+-- Region us, 5208 characters, read 2026-12-07 07:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -814,6 +814,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["chumpw-raden"]=11,
 	["chunklèè-galakras"]=21,
 	["chùnli-pagle"]=51,
+	["churoxxiggar-pagle"]=20,
 	["chyse-pagle"]=80,
 	["ciapsyop-pagle"]=41,
 	["cìel-pagle"]=11,
@@ -1374,7 +1375,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["emanuely-pagle"]=51,
 	["emelhorquevc-pagle"]=21,
 	["emeraiie-lei-shen"]=41,
-	["emielaina-pagle"]=11,
 	["emmavictoria-pagle"]=81,
 	["emobear-raden"]=41,
 	["encantadorah-raden"]=11,
@@ -5802,6 +5802,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["chunklèè-galakras"]=10,
 	["chùnli-pagle"]=10,
 	["chuppie-pagle"]=0,
+	["churoxxiggar-pagle"]=34,
 	["chyse-pagle"]=1,
 	["ciapsyop-pagle"]=33,
 	["cìel-pagle"]=10,
@@ -6392,7 +6393,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["emanuely-pagle"]=24,
 	["emelhorquevc-pagle"]=15,
 	["emeraiie-lei-shen"]=4,
-	["emielaina-pagle"]=29,
 	["emmavictoria-pagle"]=3,
 	["emobear-raden"]=12,
 	["encantadorah-raden"]=31,
@@ -7782,7 +7782,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["maceo-raden"]=7,
 	["macombo-galakras"]=14,
 	["madam-pagle"]=16,
-	["maddlexie-pagle"]=24,
+	["maddlexie-pagle"]=28,
 	["madlisa-raden"]=7,
 	["madmadman-pagle"]=7,
 	["madrat-raden"]=0,
