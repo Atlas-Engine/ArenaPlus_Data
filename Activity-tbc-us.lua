@@ -20,43 +20,40 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796684313,
-	builtText = "2026-12-07 05:58 PM",
+	built = 1796687913,
+	builtText = "2026-12-07 06:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
-		[1] = {
-			["Ryanin|dreamscythe"] = { 2, 0, 9, 12 },
-		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 2, 0, 9, 12 },
+			["Ryanin|dreamscythe"] = { 2, 0, 9, 72 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 2, 0, 9, 12 },
+			["Ryanin|dreamscythe"] = { 2, 0, 9, 72 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Ryanin|dreamscythe"] = { 2, 0, 9, 12 },
+			["Ryanin|dreamscythe"] = { 2, 0, 9, 72 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 20, 13, -21, 1000 },
-			["Dillytree|dreamscythe"] = { 11, 7, -25, 1362 },
-			["Ryanin|dreamscythe"] = { 10, 6, -6, 12 },
-			["Spicyarmpits|dreamscythe"] = { 10, 1, 63, 1360 },
-			["Ariiana|nightslayer"] = { 7, 2, -18, 1106 },
-			["Swåcked|nightslayer"] = { 7, 2, 50, 1106 },
-			["Notwzbx|dreamscythe"] = { 3, 5, -23, 1000 },
-			["Shigekazu|nightslayer"] = { 5, 1, -2, 1081 },
-			["Wílleh|nightslayer"] = { 5, 1, -2, 1081 },
-			["Wzbx|dreamscythe"] = { 3, 2, -12, 1000 },
-			["Lilburrxo|nightslayer"] = { 1, 0, 13, 1000 },
-			["Mewandya|nightslayer"] = { 1, 0, 17, 1000 },
+			["Gzlol|dreamscythe"] = { 20, 13, -21, 1060 },
+			["Ryanin|dreamscythe"] = { 10, 6, -6, 72 },
+			["Spicyarmpits|dreamscythe"] = { 10, 1, 63, 1420 },
+			["Ariiana|nightslayer"] = { 7, 2, -18, 1166 },
+			["Swåcked|nightslayer"] = { 7, 2, 50, 1166 },
+			["Notwzbx|dreamscythe"] = { 3, 5, -23, 1060 },
+			["Shigekazu|nightslayer"] = { 5, 1, -2, 1141 },
+			["Wílleh|nightslayer"] = { 5, 1, -2, 1141 },
+			["Wzbx|dreamscythe"] = { 3, 2, -12, 1060 },
+			["Dillytree|dreamscythe"] = { 1, 2, -13, 1422 },
+			["Lilburrxo|nightslayer"] = { 1, 0, 13, 1060 },
+			["Mewandya|nightslayer"] = { 1, 0, 17, 1060 },
 		},
 	},
 }
