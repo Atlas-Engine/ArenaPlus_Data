@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-08 12:44 AM.
+-- Region tbc-eu, 9614 characters, read 2026-12-08 01:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -13421,7 +13421,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["jînlok-spineshatter"]=5,
 	["jinu-spineshatter"]=11,
 	["jinzlance-spineshatter"]=9,
-	["jinzpri-spineshatter"]=2,
+	["jinzpri-spineshatter"]=17,
 	["jiñzy-spineshatter"]=3,
 	["jiorja-spineshatter"]=2,
 	["jippis-spineshatter"]=1,
@@ -16880,7 +16880,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["shamanqt-spineshatter"]=11,
 	["shamarn-spineshatter"]=11,
 	["shamayces-thunderstrike"]=11,
-	["shamâzing-thunderstrike"]=11,
+	["shamâzing-thunderstrike"]=12,
 	["shamcheez-thunderstrike"]=23,
 	["shamdura-thunderstrike"]=23,
 	["shamecy-spineshatter"]=12,
@@ -18788,7 +18788,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["xersus-spineshatter"]=10,
 	["xexxi-spineshatter"]=5,
 	["xher-thunderstrike"]=5,
-	["xhyz-spineshatter"]=17,
+	["xhyz-spineshatter"]=2,
 	["xiaohong-spineshatter"]=2,
 	["xiaoning-spineshatter"]=3,
 	["xiir-spineshatter"]=9,
