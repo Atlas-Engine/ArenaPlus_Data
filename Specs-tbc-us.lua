@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9356 characters, read 2026-12-08 01:58 PM.
+-- Region tbc-us, 9356 characters, read 2026-12-08 02:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5224,6 +5224,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["mits-nightslayer"]=21,
 	["mixies-nightslayer"]=30,
 	["mixzyy-nightslayer"]=11,
+	["miyazizitchy-dreamscythe"]=110,
 	["mizoto-nightslayer"]=100,
 	["mizraelka-dreamscythe"]=111,
 	["mjesec-nightslayer"]=51,
@@ -14529,6 +14530,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["mits-nightslayer"]=10,
 	["mixies-nightslayer"]=21,
 	["mixzyy-nightslayer"]=13,
+	["miyazizitchy-dreamscythe"]=19,
 	["mizoto-nightslayer"]=11,
 	["mizraelka-dreamscythe"]=19,
 	["mjesec-nightslayer"]=1,
@@ -15451,7 +15453,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["plasticsurgn-nightslayer"]=9,
 	["platelets-nightslayer"]=2,
 	["platinumamex-nightslayer"]=22,
-	["playervzmzqn-dreamscythe"]=0,
 	["playgrounds-nightslayer"]=18,
 	["playhardx-nightslayer"]=2,
 	["playtimex-dreamscythe"]=5,
