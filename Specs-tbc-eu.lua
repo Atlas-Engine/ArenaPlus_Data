@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9613 characters, read 2026-12-09 02:59 AM.
+-- Region tbc-eu, 9613 characters, read 2026-12-09 03:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6521,6 +6521,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["pveslave-spineshatter"]=11,
 	["pvparena-spineshatter"]=30,
 	["pvpdroid-spineshatter"]=61,
+	["pvpjoe-spineshatter"]=30,
 	["pvprog-spineshatter"]=51,
 	["pwe-spineshatter"]=31,
 	["pwnëdløl-spineshatter"]=51,
@@ -16100,7 +16101,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["pvparena-spineshatter"]=3,
 	["pvpbob-spineshatter"]=0,
 	["pvpdroid-spineshatter"]=1,
-	["pvpjoe-spineshatter"]=0,
+	["pvpjoe-spineshatter"]=2,
 	["pvprog-spineshatter"]=3,
 	["pwe-spineshatter"]=2,
 	["pwnëdløl-spineshatter"]=3,
@@ -18999,7 +19000,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["zeepeye-spineshatter"]=11,
 	["zeeplol-spineshatter"]=3,
 	["zeeyx-spineshatter"]=5,
-	["zefrish-spineshatter"]=3,
+	["zefrish-spineshatter"]=19,
 	["zeghal-spineshatter"]=9,
 	["zehu-spineshatter"]=13,
 	["zeigspalte-spineshatter"]=2,

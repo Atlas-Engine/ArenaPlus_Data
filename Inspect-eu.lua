@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region eu, 459 characters, 390 glyph names, read 2026-12-09 02:20 AM.
+-- Region eu, 459 characters, 390 glyph names, read 2026-12-09 03:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -444,69 +444,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[99]="Disorienting Roar",
-	[605]="Dominate Mind",
-	[1463]="Incanter's Ward",
-	[5211]="Mighty Bash",
-	[11958]="Cold Snap",
-	[12043]="Presence of Mind",
-	[12292]="Bloodbath",
-	[19386]="Wyvern Sting",
-	[29838]="Second Wind",
-	[44457]="Living Bomb",
-	[46924]="Bladestorm",
-	[46968]="Shockwave",
-	[55694]="Enraged Regeneration",
 	[79008]="Elusiveness",
-	[82726]="Fervor",
-	[85499]="Speed of Light",
-	[86172]="Divine Purpose",
-	[102060]="Disrupting Shout",
-	[102280]="Displacer Beast",
-	[102351]="Cenarion Ward",
-	[102793]="Ursol's Vortex",
-	[103826]="Juggernaut",
-	[103827]="Double Time",
-	[105593]="Fist of Justice",
-	[105622]="Clemency",
-	[106737]="Force of Nature",
-	[107566]="Staggering Shout",
-	[107570]="Storm Bolt",
 	[108208]="Subterfuge",
 	[108210]="Nerve Strike",
 	[108212]="Burst of Speed",
 	[108215]="Paralytic Poison",
 	[108216]="Dirty Tricks",
-	[108288]="Heart of the Wild",
-	[108921]="Psyfiend",
-	[109142]="Twist of Fate",
-	[109186]="From Darkness, Comes Light",
-	[109212]="Spirit Bond",
-	[109215]="Posthaste",
-	[110301]="Evil is a Point of View",
-	[110744]="Divine Star",
-	[112833]="Spectral Guise",
-	[113724]="Ring of Frost",
-	[114029]="Safeguard",
-	[114107]="Soul of the Forest",
-	[114163]="Eternal Flame",
-	[114165]="Holy Prism",
-	[115098]="Chi Wave",
-	[115174]="Momentum",
-	[115399]="Chi Brew",
-	[116841]="Tiger's Lust",
-	[116844]="Ring of Peace",
-	[117050]="Glaive Toss",
-	[119381]="Leg Sweep",
-	[121536]="Angelic Feather",
-	[122280]="Healing Elixirs",
-	[123904]="Invoke Xuen, the White Tiger",
-	[130392]="Blink Strikes",
-	[131894]="A Murder of Crows",
-	[132469]="Typhoon",
 	[137619]="Marked for Death",
-	[140468]="Flameglow",
-	[145108]="Ysera's Gift",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
