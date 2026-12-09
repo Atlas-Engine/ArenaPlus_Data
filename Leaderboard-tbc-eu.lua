@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-09 11:59 AM.
+-- Region tbc-eu, season 3, read 2026-12-09 12:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,9 +32,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-09 11:59 AM",
-	checkedEpoch = 1796835540,
-	snapshot = "2026-12-09 14:14",
+	checked = "2026-12-09 12:59 PM",
+	checkedEpoch = 1796839140,
+	snapshot = "2026-12-09 17:14",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1474 -- the API stops here, short of the cutoff
 		{ rank=1, name="Beryboss", realm="spineshatter", rating=2741, won=113, lost=39, faction="HORDE", mr=2744, dr=0, dk=0 },
@@ -3345,7 +3345,7 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=3304, name="Babydoggy", realm="spineshatter", rating=1881, won=25, lost=17, faction="HORDE", dr=0, dk=3 },
 		{ rank=3304, name="Dolkmord", realm="spineshatter", rating=1881, won=282, lost=257, faction="HORDE", mr=2145, dr=0, dk=3 },
 		{ rank=3304, name="Kekvpvp", realm="spineshatter", rating=1881, won=35, lost=20, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=3304, name="Lazymann", realm="spineshatter", rating=1881, won=65, lost=80, faction="HORDE", mr=1984 },
+		{ rank=3304, name="Kugellblitz", realm="spineshatter", rating=1881, won=65, lost=80, faction="HORDE" },
 		{ rank=3304, name="Paachis", realm="spineshatter", rating=1881, won=313, lost=298, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=3311, name="Cendrait", realm="thunderstrike", rating=1880, won=63, lost=44, faction="ALLIANCE", mr=1937, dr=0, dk=4 },
 		{ rank=3311, name="Cordycepsxx", realm="thunderstrike", rating=1880, won=809, lost=727, faction="HORDE", mr=1941, dr=0, dk=4 },
