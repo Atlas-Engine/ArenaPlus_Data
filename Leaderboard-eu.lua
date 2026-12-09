@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-09 09:00 AM.
+-- Region eu, season 14, read 2026-12-09 10:00 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-09 09:00 AM",
-	checkedEpoch = 1796824811,
-	snapshot = "2026-12-09 11:13",
+	checked = "2026-12-09 10:00 AM",
+	checkedEpoch = 1796828407,
+	snapshot = "2026-12-09 14:13",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1048 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2944, won=191, lost=38, faction="ALLIANCE", dr=0, dk=0 },
@@ -1127,20 +1127,20 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=1085, name="Baddemm", realm="norushen", rating=2166, won=142, lost=146, faction="HORDE", dr=0, dk=3 },
 		{ rank=1085, name="Duhovochka", realm="garalon", rating=2166, won=155, lost=158, faction="ALLIANCE", mr=2202, dr=0, dk=3 },
 		{ rank=1085, name="Wheelygood", realm="shekzeer", rating=2166, won=239, lost=212, faction="ALLIANCE", mr=2337, dr=0, dk=3 },
+		{ rank=1089, name="Kream", realm="shekzeer", rating=2165, won=121, lost=120, faction="ALLIANCE", dr=92, dk=-371 },
 		{ rank=1089, name="Optiimus", realm="shekzeer", rating=2165, won=375, lost=398, faction="ALLIANCE", mr=2177, dr=0, dk=3 },
 		{ rank=1089, name="Sëvën", realm="shekzeer", rating=2165, won=75, lost=61, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=1089, name="Вэрш", realm="flamegor", rating=2165, won=166, lost=178, faction="HORDE", mr=2207, dr=0, dk=3 },
 		{ rank=1089, name="Гвгжрец", realm="flamegor", rating=2165, won=210, lost=228, faction="HORDE", mr=2208, dr=0, dk=3 },
-		{ rank=1093, name="Lácana", realm="everlook", rating=2164, won=94, lost=94, faction="ALLIANCE", mr=2188, dr=0, dk=3 },
-		{ rank=1093, name="Нотайси", realm="flamegor", rating=2164, won=245, lost=214, faction="ALLIANCE", mr=2273, dr=0, dk=3 },
-		{ rank=1095, name="Baejs", realm="shekzeer", rating=2163, won=93, lost=98, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=1095, name="Beskunk", realm="shekzeer", rating=2163, won=71, lost=58, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=1095, name="Monomax", realm="shekzeer", rating=2163, won=227, lost=210, faction="ALLIANCE", mr=2183, dr=0, dk=3 },
-		{ rank=1095, name="Prâitre", realm="mirage-raceway", rating=2163, won=139, lost=137, faction="ALLIANCE", mr=2206, dr=0, dk=3 },
-		{ rank=1095, name="Synciéz", realm="shekzeer", rating=2163, won=102, lost=95, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=1095, name="Xdww", realm="shekzeer", rating=2163, won=84, lost=55, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=1101, name="Kream", realm="shekzeer", rating=2162, won=120, lost=120, faction="ALLIANCE", dr=89, dk=-359 },
-		{ rank=1101, name="Renue", realm="shekzeer", rating=2162, won=111, lost=87, faction="ALLIANCE", dr=0, dk=3 },
+		{ rank=1094, name="Lácana", realm="everlook", rating=2164, won=94, lost=94, faction="ALLIANCE", mr=2188, dr=0, dk=4 },
+		{ rank=1094, name="Нотайси", realm="flamegor", rating=2164, won=245, lost=214, faction="ALLIANCE", mr=2273, dr=0, dk=4 },
+		{ rank=1096, name="Baejs", realm="shekzeer", rating=2163, won=93, lost=98, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=1096, name="Beskunk", realm="shekzeer", rating=2163, won=71, lost=58, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=1096, name="Monomax", realm="shekzeer", rating=2163, won=227, lost=210, faction="ALLIANCE", mr=2183, dr=0, dk=4 },
+		{ rank=1096, name="Prâitre", realm="mirage-raceway", rating=2163, won=139, lost=137, faction="ALLIANCE", mr=2206, dr=0, dk=4 },
+		{ rank=1096, name="Synciéz", realm="shekzeer", rating=2163, won=102, lost=95, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=1096, name="Xdww", realm="shekzeer", rating=2163, won=84, lost=55, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=1102, name="Renue", realm="shekzeer", rating=2162, won=111, lost=87, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=1103, name="Ants", realm="shekzeer", rating=2161, won=44, lost=31, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=1103, name="Patoshik", realm="mirage-raceway", rating=2161, won=102, lost=98, faction="ALLIANCE", mr=2206, dr=0, dk=4 },
 		{ rank=1105, name="Untouchable", realm="shekzeer", rating=2160, won=49, lost=35, faction="ALLIANCE", mr=2173, dr=0, dk=4 },
