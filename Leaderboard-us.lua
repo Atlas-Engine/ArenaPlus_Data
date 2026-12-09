@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-09 05:59 AM.
+-- Region us, season 14, read 2026-12-09 06:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-09 05:59 AM",
-	checkedEpoch = 1796813969,
+	checked = "2026-12-09 06:59 AM",
+	checkedEpoch = 1796817569,
 	snapshot = "2026-12-09 09:14",
 
 	[1] = {  -- 2v2, 5009 places, down to rating 1134 -- the API stops here, short of the cutoff
@@ -212,8 +212,8 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=170, name="Minutex", realm="raden", rating=2491, won=146, lost=86, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=171, name="Nyloras", realm="pagle", rating=2489, won=98, lost=70, faction="ALLIANCE", mr=2497, dr=0, dk=-2 },
 		{ rank=171, name="Trojanbubble", realm="pagle", rating=2489, won=212, lost=130, faction="ALLIANCE", mr=2509, dr=0, dk=-2 },
-		{ rank=173, name="Jimcramer", realm="raden", rating=2486, won=195, lost=148, faction="ALLIANCE", mr=2546, dr=8, dk=-8 },
-		{ rank=173, name="Serenityqt", realm="pagle", rating=2486, won=102, lost=43, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=173, name="Jimcramer", realm="raden", rating=2488, won=200, lost=148, faction="ALLIANCE", mr=2546, dr=10, dk=-8 },
+		{ rank=174, name="Serenityqt", realm="pagle", rating=2486, won=102, lost=43, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=175, name="Nurfmedk", realm="raden", rating=2485, won=173, lost=90, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=176, name="Kyokushinkai", realm="raden", rating=2484, won=225, lost=45, faction="ALLIANCE", mr=2501, dr=0, dk=-1 },
 		{ rank=177, name="Eci", realm="raden", rating=2483, won=127, lost=104, faction="ALLIANCE", dr=0, dk=-1 },
