@@ -20,48 +20,42 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796806712,
-	builtText = "2026-12-09 03:58 AM",
+	built = 1796810314,
+	builtText = "2026-12-09 04:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
-		[1] = {
-			["Duudah|nightslayer"] = { 4, 6, -38, 178 },
-		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Duudah|nightslayer"] = { 4, 6, -38, 178 },
-			["Cutelilgirl|dreamscythe"] = { 5, 0, 10, 226 },
-			["Swackedx|dreamscythe"] = { 5, 0, 0, 192 },
+			["Duudah|nightslayer"] = { 4, 6, -38, 238 },
+			["Cutelilgirl|dreamscythe"] = { 5, 0, 10, 286 },
+			["Swackedx|dreamscythe"] = { 5, 0, 0, 252 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Duudah|nightslayer"] = { 4, 6, -38, 178 },
-			["Gzlol|dreamscythe"] = { 7, 1, 19, 471 },
-			["Varedis|dreamscythe"] = { 7, 0, 25, 471 },
-			["Cutelilgirl|dreamscythe"] = { 5, 0, 10, 226 },
-			["Swackedx|dreamscythe"] = { 5, 0, 0, 192 },
-			["Morepower|nightslayer"] = { 1, 0, 8, 471 },
-			["Notwzbx|dreamscythe"] = { 0, 1, -6, 471 },
-			["Yodead|nightslayer"] = { 1, 0, 5, 471 },
+			["Duudah|nightslayer"] = { 4, 6, -38, 238 },
+			["Gzlol|dreamscythe"] = { 7, 1, 19, 531 },
+			["Varedis|dreamscythe"] = { 7, 0, 25, 531 },
+			["Cutelilgirl|dreamscythe"] = { 5, 0, 10, 286 },
+			["Swackedx|dreamscythe"] = { 5, 0, 0, 252 },
+			["Morepower|nightslayer"] = { 1, 0, 8, 531 },
+			["Notwzbx|dreamscythe"] = { 0, 1, -6, 531 },
+			["Yodead|nightslayer"] = { 1, 0, 5, 531 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 19, 7, 65, 471 },
-			["Oxwm|dreamscythe"] = { 9, 3, 12, 1420 },
-			["Tsoding|dreamscythe"] = { 9, 3, 54, 1420 },
-			["Duudah|nightslayer"] = { 4, 6, -38, 178 },
-			["Varedis|dreamscythe"] = { 7, 0, 25, 471 },
-			["Cutelilgirl|dreamscythe"] = { 5, 0, 10, 226 },
-			["Swackedx|dreamscythe"] = { 5, 0, 0, 192 },
-			["Ðade|nightslayer"] = { 0, 1, 0, 1420 },
-			["Morepower|nightslayer"] = { 1, 0, 8, 471 },
-			["Notwzbx|dreamscythe"] = { 0, 1, -6, 471 },
-			["Yodead|nightslayer"] = { 1, 0, 5, 471 },
+			["Duudah|nightslayer"] = { 4, 6, -38, 238 },
+			["Gzlol|dreamscythe"] = { 7, 1, 19, 531 },
+			["Varedis|dreamscythe"] = { 7, 0, 25, 531 },
+			["Cutelilgirl|dreamscythe"] = { 5, 0, 10, 286 },
+			["Swackedx|dreamscythe"] = { 5, 0, 0, 252 },
+			["Morepower|nightslayer"] = { 1, 0, 8, 531 },
+			["Notwzbx|dreamscythe"] = { 0, 1, -6, 531 },
+			["Yodead|nightslayer"] = { 1, 0, 5, 531 },
 		},
 	},
 }
