@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9356 characters, read 2026-12-09 07:58 AM.
+-- Region tbc-us, 9356 characters, read 2026-12-09 08:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -13562,7 +13562,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["kekdubya-nightslayer"]=2,
 	["kekliza-nightslayer"]=8,
 	["kekshookcen-nightslayer"]=7,
-	["kelanthor-nightslayer"]=21,
+	["kelanthor-nightslayer"]=15,
 	["keldora-nightslayer"]=2,
 	["kellén-nightslayer"]=5,
 	["kellenx-nightslayer"]=5,
