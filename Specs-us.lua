@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5209 characters, read 2026-12-09 03:59 PM.
+-- Region us, 5210 characters, read 2026-12-09 04:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -707,6 +707,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["canible-raden"]=10,
 	["cannabimorph-pagle"]=81,
 	["cannibirilla-pagle"]=70,
+	["cannipriest-raden"]=11,
 	["cannirog-raden"]=11,
 	["cantgetmeoff-pagle"]=50,
 	["cäpriëstsun-pagle"]=41,
@@ -5480,7 +5481,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["blameblade-pagle"]=2,
 	["blamelucky-pagle"]=6,
 	["blankis-raden"]=6,
-	["blankisa-raden"]=2,
+	["blankisa-raden"]=16,
 	["blapblapblap-lei-shen"]=3,
 	["blappo-nazgrim"]=5,
 	["blasébill-arugal-au"]=3,
@@ -5691,6 +5692,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["canible-raden"]=31,
 	["cannabimorph-pagle"]=5,
 	["cannibirilla-pagle"]=7,
+	["cannipriest-raden"]=21,
 	["cannirog-raden"]=14,
 	["cantgetmeoff-pagle"]=7,
 	["cäpriëstsun-pagle"]=9,
@@ -8321,7 +8323,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ochango-immerseus"]=9,
 	["oddenuff-immerseus"]=3,
 	["odenslight-raden"]=2,
-	["odessa-raden"]=4,
+	["odessa-raden"]=27,
 	["odnanref-pagle"]=10,
 	["odokawa-pagle"]=9,
 	["offgrid-galakras"]=14,
