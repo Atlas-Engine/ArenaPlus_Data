@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-09 04:59 PM.
+-- Region tbc-eu, season 3, read 2026-12-09 05:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-09 04:59 PM",
-	checkedEpoch = 1796853540,
+	checked = "2026-12-09 05:58 PM",
+	checkedEpoch = 1796857139,
 	snapshot = "2026-12-09 20:14",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1474 -- the API stops here, short of the cutoff
@@ -527,20 +527,20 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=488, name="Bitemark", realm="spineshatter", rating=2272, won=81, lost=55, faction="HORDE", dr=0, dk=-3 },
 		{ rank=488, name="Kzuu", realm="thunderstrike", rating=2272, won=373, lost=312, faction="ALLIANCE", dr=0, dk=-3 },
 		{ rank=488, name="Lotorx", realm="spineshatter", rating=2272, won=547, lost=508, faction="HORDE", mr=2532, dr=0, dk=-3 },
-		{ rank=491, name="Bené", realm="spineshatter", rating=2270, won=46, lost=20, faction="HORDE", dr=0, dk=-3 },
-		{ rank=491, name="Ethanpri", realm="thunderstrike", rating=2270, won=373, lost=316, faction="ALLIANCE", dr=0, dk=-3 },
-		{ rank=491, name="Iamdaniel", realm="spineshatter", rating=2270, won=270, lost=247, faction="ALLIANCE", mr=2303, dr=0, dk=-3 },
-		{ rank=491, name="Zugminröv", realm="spineshatter", rating=2270, won=137, lost=106, faction="HORDE", dr=0, dk=-3 },
-		{ rank=495, name="Gábimarü", realm="spineshatter", rating=2269, won=219, lost=181, faction="HORDE", mr=2385, dr=0, dk=-3 },
-		{ rank=495, name="Thanora", realm="spineshatter", rating=2269, won=173, lost=118, faction="HORDE", mr=2315, dr=0, dk=-3 },
-		{ rank=497, name="Jessmanager", realm="spineshatter", rating=2268, won=150, lost=116, faction="ALLIANCE", mr=2298, dr=0, dk=-3 },
-		{ rank=497, name="Jesstixk", realm="spineshatter", rating=2268, won=141, lost=115, faction="ALLIANCE", mr=2297, dr=0, dk=-3 },
-		{ rank=497, name="Lootmanager", realm="spineshatter", rating=2268, won=125, lost=107, faction="HORDE", dr=0, dk=-3 },
-		{ rank=497, name="Pînnen", realm="thunderstrike", rating=2268, won=249, lost=216, faction="HORDE", dr=0, dk=-3 },
-		{ rank=497, name="Predatorcxd", realm="spineshatter", rating=2268, won=100, lost=71, faction="HORDE", dr=0, dk=-3 },
-		{ rank=502, name="Ilovejade", realm="spineshatter", rating=2267, won=657, lost=546, faction="ALLIANCE", mr=2516, dr=0, dk=-3 },
-		{ rank=502, name="Invinciblexx", realm="spineshatter", rating=2267, won=498, lost=422, faction="ALLIANCE", mr=2516, dr=0, dk=-3 },
-		{ rank=502, name="Norrort", realm="thunderstrike", rating=2267, won=265, lost=234, faction="HORDE", dr=0, dk=-3 },
+		{ rank=491, name="Ilovejade", realm="spineshatter", rating=2271, won=658, lost=546, faction="ALLIANCE", mr=2516, dr=4, dk=-14 },
+		{ rank=492, name="Bené", realm="spineshatter", rating=2270, won=46, lost=20, faction="HORDE", dr=0, dk=-2 },
+		{ rank=492, name="Ethanpri", realm="thunderstrike", rating=2270, won=373, lost=316, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=492, name="Iamdaniel", realm="spineshatter", rating=2270, won=270, lost=247, faction="ALLIANCE", mr=2303, dr=0, dk=-2 },
+		{ rank=492, name="Zugminröv", realm="spineshatter", rating=2270, won=137, lost=106, faction="HORDE", dr=0, dk=-2 },
+		{ rank=496, name="Gábimarü", realm="spineshatter", rating=2269, won=219, lost=181, faction="HORDE", mr=2385, dr=0, dk=-2 },
+		{ rank=496, name="Thanora", realm="spineshatter", rating=2269, won=173, lost=118, faction="HORDE", mr=2315, dr=0, dk=-2 },
+		{ rank=498, name="Jessmanager", realm="spineshatter", rating=2268, won=150, lost=116, faction="ALLIANCE", mr=2298, dr=0, dk=-2 },
+		{ rank=498, name="Jesstixk", realm="spineshatter", rating=2268, won=141, lost=115, faction="ALLIANCE", mr=2297, dr=0, dk=-2 },
+		{ rank=498, name="Lootmanager", realm="spineshatter", rating=2268, won=125, lost=107, faction="HORDE", dr=0, dk=-2 },
+		{ rank=498, name="Pînnen", realm="thunderstrike", rating=2268, won=249, lost=216, faction="HORDE", dr=0, dk=-2 },
+		{ rank=498, name="Predatorcxd", realm="spineshatter", rating=2268, won=100, lost=71, faction="HORDE", dr=0, dk=-2 },
+		{ rank=503, name="Invinciblexx", realm="spineshatter", rating=2267, won=498, lost=422, faction="ALLIANCE", mr=2516, dr=0, dk=-2 },
+		{ rank=503, name="Norrort", realm="thunderstrike", rating=2267, won=265, lost=234, faction="HORDE", dr=0, dk=-2 },
 		{ rank=505, name="Madnessxo", realm="spineshatter", rating=2266, won=195, lost=168, faction="ALLIANCE", mr=2290, dr=0, dk=-3 },
 		{ rank=506, name="Dairyleadunk", realm="spineshatter", rating=2265, won=244, lost=151, faction="HORDE", mr=2388, dr=0, dk=-3 },
 		{ rank=506, name="Metahslayer", realm="spineshatter", rating=2265, won=131, lost=102, faction="HORDE", mr=2467, dr=0, dk=-3 },

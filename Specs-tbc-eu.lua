@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9612 characters, read 2026-12-09 04:59 PM.
+-- Region tbc-eu, 9612 characters, read 2026-12-09 05:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3097,7 +3097,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["gøxys-spineshatter"]=111,
 	["gøxysham-spineshatter"]=20,
 	["gøzhuñt-spineshatter"]=20,
-	["gozor-spineshatter"]=51,
 	["gozxprime-spineshatter"]=50,
 	["gøzzie-spineshatter"]=21,
 	["gqdance-thunderstrike"]=101,
@@ -9815,7 +9814,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["Ánticide-spineshatter"]=5,
 	["antisocialp-spineshatter"]=7,
 	["antisocialwl-spineshatter"]=13,
-	["antisocialxx-spineshatter"]=17,
+	["antisocialxx-spineshatter"]=2,
 	["antiswar-thunderstrike"]=5,
 	["antoniodcoco-thunderstrike"]=15,
 	["anverto-thunderstrike"]=5,
@@ -11211,7 +11210,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["darkfaid-thunderstrike"]=8,
 	["darkflamez-spineshatter"]=14,
 	["darklinxs-thunderstrike"]=9,
-	["darkmid-spineshatter"]=23,
+	["darkmid-spineshatter"]=11,
 	["darkncreamy-spineshatter"]=15,
 	["darkolak-spineshatter"]=11,
 	["darkowl-spineshatter"]=14,
@@ -12630,7 +12629,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["gøxys-spineshatter"]=11,
 	["gøxysham-spineshatter"]=12,
 	["gøzhuñt-spineshatter"]=24,
-	["gozor-spineshatter"]=3,
+	["gozor-spineshatter"]=0,
 	["gozxprime-spineshatter"]=3,
 	["gøzzie-spineshatter"]=12,
 	["gqdance-thunderstrike"]=3,
