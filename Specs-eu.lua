@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5375 characters, read 2026-12-09 03:00 PM.
+-- Region eu, 5375 characters, read 2026-12-09 04:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6216,7 +6216,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["Ðjsvrxzy-shekzeer"]=2,
 	["djwashedup-shekzeer"]=29,
 	["dksecouille-auberdine"]=31,
-	["dkv-garalon"]=31,
+	["dkv-garalon"]=8,
 	["dméndez-mirage-raceway"]=15,
 	["dnglo-mirage-raceway"]=1,
 	["dobanda-hoptallus"]=4,
@@ -7020,7 +7020,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["indié-everlook"]=7,
 	["indîe-everlook"]=1,
 	["ineedtopoo-shekzeer"]=15,
-	["ineo-shekzeer"]=15,
+	["ineo-shekzeer"]=5,
 	["ineozalto-mirage-raceway"]=1,
 	["inertemplier-shekzeer"]=15,
 	["infection-shekzeer"]=8,
@@ -7536,7 +7536,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["lightpaladin-garalon"]=15,
 	["lilbroke-shekzeer"]=4,
 	["lilcaprice-everlook"]=6,
-	["lilfeather-shekzeer"]=11,
+	["lilfeather-shekzeer"]=3,
 	["lilîthia-auberdine"]=2,
 	["liljohnson-shekzeer"]=16,
 	["lilkurani-shekzeer"]=20,
@@ -9128,7 +9128,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ßázy-shekzeer"]=4,
 	["sscarlet-shekzeer"]=22,
 	["ßeast-garalon"]=14,
-	["ßenimãru-shekzeer"]=3,
+	["ßenimãru-shekzeer"]=11,
 	["ßißløl-shekzeer"]=2,
 	["ßlickxy-shekzeer"]=3,
 	["ßlinkd-shekzeer"]=2,

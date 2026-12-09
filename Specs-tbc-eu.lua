@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9613 characters, read 2026-12-09 02:24 PM.
+-- Region tbc-eu, 9612 characters, read 2026-12-09 03:44 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4392,6 +4392,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["kubz-spineshatter"]=41,
 	["kudgel-spineshatter"]=20,
 	["kudottusilli-spineshatter"]=111,
+	["kugellblitz-spineshatter"]=50,
 	["kugen-spineshatter"]=40,
 	["kugenn-spineshatter"]=10,
 	["kugonichiwa-spineshatter"]=50,
@@ -7536,7 +7537,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=21,
 	["skufessa-spineshatter"]=31,
 	["skuggnäbben-spineshatter"]=50,
-	["skullords-spineshatter"]=50,
 	["skúm-spineshatter"]=50,
 	["skurki-spineshatter"]=70,
 	["skurkish-spineshatter"]=111,
@@ -13943,7 +13943,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["kubz-spineshatter"]=1,
 	["kudgel-spineshatter"]=12,
 	["kudottusilli-spineshatter"]=12,
-	["kugellblitz-spineshatter"]=0,
+	["kugellblitz-spineshatter"]=3,
 	["kugen-spineshatter"]=1,
 	["kugenn-spineshatter"]=19,
 	["kugonichiwa-spineshatter"]=3,
@@ -17127,7 +17127,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=5,
 	["skufessa-spineshatter"]=2,
 	["skuggnäbben-spineshatter"]=3,
-	["skullords-spineshatter"]=3,
 	["skúm-spineshatter"]=2,
 	["skurki-spineshatter"]=4,
 	["skurkish-spineshatter"]=11,
