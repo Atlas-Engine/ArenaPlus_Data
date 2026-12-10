@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-10 01:59 PM.
+-- Region us, season 14, read 2026-12-10 02:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-10 01:59 PM",
-	checkedEpoch = 1796929170,
+	checked = "2026-12-10 02:59 PM",
+	checkedEpoch = 1796932769,
 	snapshot = "2026-12-10 18:14",
 
 	[1] = {  -- 2v2, 5010 places, down to rating 1134 -- the API stops here, short of the cutoff
@@ -1280,18 +1280,18 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=1234, name="Madrat", realm="raden", rating=2049, won=90, lost=84, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=1234, name="Prototypeceo", realm="pagle", rating=2049, won=121, lost=112, faction="HORDE", mr=2059, dr=90, dk=-478 },
 		{ rank=1234, name="Ursá", realm="nazgrim", rating=2049, won=72, lost=54, faction="HORDE", mr=2081, dr=0, dk=9 },
+		{ rank=1241, name="Møønzx", realm="galakras", rating=2048, won=235, lost=201, faction="ALLIANCE", mr=2113, dr=34, dk=-167 },
 		{ rank=1241, name="Solorzz", realm="pagle", rating=2048, won=131, lost=113, faction="HORDE", dr=0, dk=10 },
-		{ rank=1242, name="Alexrrbb", realm="raden", rating=2047, won=168, lost=185, faction="ALLIANCE", mr=2053, dr=0, dk=10 },
-		{ rank=1242, name="Amshelot", realm="pagle", rating=2047, won=45, lost=31, faction="ALLIANCE", dr=0, dk=10 },
-		{ rank=1242, name="Dartmaul", realm="pagle", rating=2047, won=111, lost=113, faction="ALLIANCE", mr=2084, dr=0, dk=10 },
-		{ rank=1242, name="Thlam", realm="pagle", rating=2047, won=88, lost=87, faction="ALLIANCE", dr=0, dk=10 },
-		{ rank=1242, name="Yecum", realm="galakras", rating=2047, won=250, lost=253, faction="ALLIANCE", dr=0, dk=10 },
-		{ rank=1247, name="Autismystic", realm="raden", rating=2046, won=73, lost=67, faction="ALLIANCE", mr=2073, dr=0, dk=10 },
-		{ rank=1247, name="Iceshooter", realm="pagle", rating=2046, won=156, lost=139, faction="ALLIANCE", dr=0, dk=10 },
-		{ rank=1247, name="Katárn", realm="nazgrim", rating=2046, won=78, lost=76, faction="HORDE", mr=2058, dr=0, dk=10 },
-		{ rank=1247, name="Møønzx", realm="galakras", rating=2046, won=234, lost=201, faction="ALLIANCE", mr=2113, dr=32, dk=-161 },
-		{ rank=1247, name="Ryodin", realm="pagle", rating=2046, won=87, lost=76, faction="HORDE", dr=0, dk=10 },
-		{ rank=1247, name="Whitlock", realm="lei-shen", rating=2046, won=295, lost=247, faction="ALLIANCE", mr=2066, dr=0, dk=10 },
+		{ rank=1243, name="Alexrrbb", realm="raden", rating=2047, won=168, lost=185, faction="ALLIANCE", mr=2053, dr=0, dk=11 },
+		{ rank=1243, name="Amshelot", realm="pagle", rating=2047, won=45, lost=31, faction="ALLIANCE", dr=0, dk=11 },
+		{ rank=1243, name="Dartmaul", realm="pagle", rating=2047, won=111, lost=113, faction="ALLIANCE", mr=2084, dr=0, dk=11 },
+		{ rank=1243, name="Thlam", realm="pagle", rating=2047, won=88, lost=87, faction="ALLIANCE", dr=0, dk=11 },
+		{ rank=1243, name="Yecum", realm="galakras", rating=2047, won=250, lost=253, faction="ALLIANCE", dr=0, dk=11 },
+		{ rank=1248, name="Autismystic", realm="raden", rating=2046, won=73, lost=67, faction="ALLIANCE", mr=2073, dr=0, dk=11 },
+		{ rank=1248, name="Iceshooter", realm="pagle", rating=2046, won=156, lost=139, faction="ALLIANCE", dr=0, dk=11 },
+		{ rank=1248, name="Katárn", realm="nazgrim", rating=2046, won=78, lost=76, faction="HORDE", mr=2058, dr=0, dk=11 },
+		{ rank=1248, name="Ryodin", realm="pagle", rating=2046, won=87, lost=76, faction="HORDE", dr=0, dk=11 },
+		{ rank=1248, name="Whitlock", realm="lei-shen", rating=2046, won=295, lost=247, faction="ALLIANCE", mr=2066, dr=0, dk=11 },
 		{ rank=1253, name="Çlix", realm="pagle", rating=2045, won=398, lost=418, faction="HORDE", mr=2148, dr=11, dk=-36 },
 		{ rank=1253, name="Cobrä", realm="pagle", rating=2045, won=229, lost=234, faction="HORDE", mr=2059, dr=6, dk=-12 },
 		{ rank=1253, name="Execend", realm="pagle", rating=2045, won=187, lost=161, faction="HORDE", dr=0, dk=11 },
