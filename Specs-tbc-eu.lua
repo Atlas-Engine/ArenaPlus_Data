@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9612 characters, read 2026-12-09 05:59 PM.
+-- Region tbc-eu, 9612 characters, read 2026-12-09 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1426,7 +1426,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["Çöçöjæmßö-spineshatter"]=50,
 	["cocojambaa-spineshatter"]=81,
 	["cocojambô-spineshatter"]=50,
-	["cocoma-spineshatter"]=21,
 	["codebrown-spineshatter"]=21,
 	["coffebreak-spineshatter"]=20,
 	["coffeecup-spineshatter"]=50,
@@ -7536,6 +7535,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=21,
 	["skufessa-spineshatter"]=31,
 	["skuggnäbben-spineshatter"]=50,
+	["skullords-spineshatter"]=50,
 	["skúm-spineshatter"]=50,
 	["skurki-spineshatter"]=70,
 	["skurkish-spineshatter"]=111,
@@ -10936,7 +10936,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["Çöçöjæmßö-spineshatter"]=3,
 	["cocojambaa-spineshatter"]=2,
 	["cocojambô-spineshatter"]=9,
-	["cocoma-spineshatter"]=13,
 	["codebrown-spineshatter"]=15,
 	["coffebreak-spineshatter"]=14,
 	["coffeecup-spineshatter"]=2,
@@ -17126,6 +17125,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=5,
 	["skufessa-spineshatter"]=2,
 	["skuggnäbben-spineshatter"]=3,
+	["skullords-spineshatter"]=3,
 	["skúm-spineshatter"]=2,
 	["skurki-spineshatter"]=4,
 	["skurkish-spineshatter"]=11,
@@ -17850,7 +17850,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["tharkumr-spineshatter"]=3,
 	["tharkumx-spineshatter"]=2,
 	["thátcher-spineshatter"]=1,
-	["thatias-spineshatter"]=4,
+	["thatias-spineshatter"]=9,
 	["thawiseman-spineshatter"]=11,
 	["thawr-spineshatter"]=1,
 	["thäzzy-thunderstrike"]=8,
