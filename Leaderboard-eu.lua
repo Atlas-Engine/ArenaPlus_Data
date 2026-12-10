@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-09 07:00 PM.
+-- Region eu, season 14, read 2026-12-09 08:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-09 07:00 PM",
-	checkedEpoch = 1796860810,
+	checked = "2026-12-09 08:00 PM",
+	checkedEpoch = 1796864409,
 	snapshot = "2026-12-09 23:13",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1048 -- the API stops here, short of the cutoff
@@ -86,22 +86,22 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=45, name="Zemillion", realm="shekzeer", rating=2721, won=185, lost=56, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=46, name="Scvrecrow", realm="shekzeer", rating=2718, won=100, lost=34, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=47, name="Maxiwho", realm="shekzeer", rating=2717, won=79, lost=33, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=48, name="Adesanya", realm="shekzeer", rating=2714, won=160, lost=115, faction="HORDE", dr=0, dk=0 },
-		{ rank=49, name="Remedy", realm="shekzeer", rating=2710, won=188, lost=137, faction="HORDE", dr=0, dk=0 },
-		{ rank=50, name="Critlølxy", realm="everlook", rating=2706, won=90, lost=38, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=51, name="Jakamaestro", realm="shekzeer", rating=2702, won=188, lost=89, faction="ALLIANCE", mr=2748, dr=-18, dk=7 },
+		{ rank=48, name="Jakamaestro", realm="shekzeer", rating=2716, won=191, lost=89, faction="ALLIANCE", mr=2748, dr=-4, dk=4 },
+		{ rank=49, name="Adesanya", realm="shekzeer", rating=2714, won=160, lost=115, faction="HORDE", dr=0, dk=1 },
+		{ rank=50, name="Remedy", realm="shekzeer", rating=2710, won=188, lost=137, faction="HORDE", dr=0, dk=1 },
+		{ rank=51, name="Critlølxy", realm="everlook", rating=2706, won=90, lost=38, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=52, name="Darcknéss", realm="shekzeer", rating=2692, won=156, lost=82, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=52, name="Gavno", realm="shekzeer", rating=2692, won=176, lost=72, faction="ALLIANCE", mr=2768, dr=0, dk=1 },
 		{ rank=52, name="Giantzemi", realm="shekzeer", rating=2692, won=160, lost=53, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=55, name="Hugsnotdrugs", realm="shekzeer", rating=2681, won=88, lost=37, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=56, name="Xpu", realm="everlook", rating=2680, won=205, lost=134, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=57, name="Madapasaax", realm="shekzeer", rating=2672, won=129, lost=54, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=58, name="Zipzipzapzap", realm="shekzeer", rating=2671, won=101, lost=53, faction="ALLIANCE", mr=2701, dr=0, dk=0 },
-		{ rank=59, name="Lazerchîcken", realm="shekzeer", rating=2670, won=129, lost=66, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=60, name="Yhwatch", realm="shekzeer", rating=2667, won=314, lost=136, faction="ALLIANCE", mr=2746, dr=-22, dk=6 },
-		{ rank=61, name="Giantzlion", realm="shekzeer", rating=2666, won=94, lost=30, faction="HORDE", mr=2673, dr=0, dk=1 },
-		{ rank=62, name="Bláckwarrior", realm="shekzeer", rating=2665, won=180, lost=85, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=62, name="ßonnießlue", realm="shekzeer", rating=2665, won=491, lost=235, faction="ALLIANCE", mr=2816, dr=-56, dk=20 },
+		{ rank=55, name="ßonnießlue", realm="shekzeer", rating=2681, won=494, lost=235, faction="ALLIANCE", mr=2816, dr=-40, dk=13 },
+		{ rank=57, name="Xpu", realm="everlook", rating=2680, won=205, lost=134, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=58, name="Madapasaax", realm="shekzeer", rating=2672, won=129, lost=54, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=59, name="Zipzipzapzap", realm="shekzeer", rating=2671, won=101, lost=53, faction="ALLIANCE", mr=2701, dr=0, dk=1 },
+		{ rank=60, name="Lazerchîcken", realm="shekzeer", rating=2670, won=129, lost=66, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=61, name="Yhwatch", realm="shekzeer", rating=2667, won=314, lost=136, faction="ALLIANCE", mr=2746, dr=-22, dk=7 },
+		{ rank=62, name="Giantzlion", realm="shekzeer", rating=2666, won=94, lost=30, faction="HORDE", mr=2673, dr=0, dk=2 },
+		{ rank=63, name="Bláckwarrior", realm="shekzeer", rating=2665, won=180, lost=85, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=64, name="Jámié", realm="shekzeer", rating=2663, won=387, lost=228, faction="ALLIANCE", mr=2688, dr=0, dk=2 },
 		{ rank=65, name="Sâsha", realm="shekzeer", rating=2659, won=167, lost=66, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=66, name="Moýo", realm="shekzeer", rating=2658, won=98, lost=23, faction="ALLIANCE", dr=0, dk=2 },
