@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5210 characters, read 2026-12-10 04:59 PM.
+-- Region us, 5210 characters, read 2026-12-10 05:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -386,6 +386,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["bâz-arugal-au"]=11,
 	["bazblast-arugal-au"]=31,
 	["bazflay-arugal-au"]=11,
+	["bbatta-pagle"]=11,
 	["bbong-pagle"]=100,
 	["bbqwingz-raden"]=11,
 	["bbthot-pagle"]=101,
@@ -4146,7 +4147,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["splint-pagle"]=50,
 	["spongebobfan-raden"]=11,
 	["spongeboby-pagle"]=10,
-	["spongethroby-pagle"]=250,
+	["spongethroby-pagle"]=251,
 	["sponsor-raden"]=41,
 	["sponsorx-pagle"]=11,
 	["sponsorx-raden"]=11,
@@ -5347,7 +5348,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["bâz-arugal-au"]=1,
 	["bazblast-arugal-au"]=15,
 	["bazflay-arugal-au"]=21,
-	["bbatta-pagle"]=0,
+	["bbatta-pagle"]=7,
 	["bbong-pagle"]=16,
 	["bbque-raden"]=0,
 	["bbqwingz-raden"]=2,
