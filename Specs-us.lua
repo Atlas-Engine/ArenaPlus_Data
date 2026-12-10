@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5210 characters, read 2026-12-09 09:59 PM.
+-- Region us, 5210 characters, read 2026-12-09 10:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3467,7 +3467,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["prototypeceo-pagle"]=20,
 	["proudfather-lei-shen"]=40,
 	["proudgoyim-raden"]=10,
-	["próxan-pagle"]=21,
 	["pserverfreak-raden"]=11,
 	["psfive-pagle"]=40,
 	["psicoloca-pagle"]=11,
@@ -4924,6 +4923,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["yunghots-raden"]=40,
 	["yurb-pagle"]=10,
 	["yuriv-arugal-au"]=10,
+	["yuriyumi-raden"]=41,
 	["yuthinasia-galakras"]=100,
 	["yuvish-lei-shen"]=110,
 	["yves-pagle"]=10,
@@ -7213,7 +7213,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["irascible-raden"]=7,
 	["ironheart-lei-shen"]=7,
 	["ironhorse-galakras"]=24,
-	["ironoak-raden"]=5,
+	["ironoak-raden"]=33,
 	["ironpride-pagle"]=7,
 	["irulian-raden"]=1,
 	["irys-pagle"]=4,
@@ -8589,7 +8589,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["proudfather-lei-shen"]=5,
 	["proudgoyim-raden"]=7,
 	["prowlr-pagle"]=0,
-	["próxan-pagle"]=6,
 	["pserverfreak-raden"]=1,
 	["psfive-pagle"]=5,
 	["psicoloca-pagle"]=9,
@@ -10130,6 +10129,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["yunghots-raden"]=5,
 	["yurb-pagle"]=2,
 	["yuriv-arugal-au"]=16,
+	["yuriyumi-raden"]=5,
 	["yuthinasia-galakras"]=16,
 	["yuvish-lei-shen"]=26,
 	["yves-pagle"]=1,
