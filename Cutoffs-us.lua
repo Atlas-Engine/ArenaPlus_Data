@@ -12,14 +12,14 @@ local ns = ArenaPlusData
 -- Arena title cutoffs, written by tools\UpdateFromBlizzard.ps1 from Blizzard's
 -- own API. Do not edit by hand: rerun the script to refresh.
 --
--- Region us, season 14, cutoffs last changed 2026-12-10 10:14 AM, last checked 2026-12-10 10:59 AM.
+-- Region us, season 14, cutoffs last changed 2026-12-10 10:14 AM, last checked 2026-12-10 11:59 AM.
 ns.CUTOFFS_BY_REGION = ns.CUTOFFS_BY_REGION or {}
 
 ns.CUTOFFS_BY_REGION["us"] = {
 	region  = "us",
 	updated = "2026-12-10 10:14 AM",
-	checked = "2026-12-10 10:59 AM",
-	checkedEpoch = 1796918369,
+	checked = "2026-12-10 11:59 AM",
+	checkedEpoch = 1796921969,
 
 	[1] = { r1=2718, gladiator=2449, duelist=2217, rival=1904, challenger=1134 }, -- 2v2
 	[2] = { r1=2613, gladiator=2141, duelist=2056, rival=1694, challenger=864 }, -- 3v3
