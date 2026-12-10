@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5375 characters, read 2026-12-10 04:00 PM.
+-- Region eu, 5375 characters, read 2026-12-10 05:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -156,7 +156,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["akar-shekzeer"]=50,
 	["akatuseiwa-shekzeer"]=111,
 	["akerbz-shekzeer"]=11,
-	["akerm-shekzeer"]=11,
 	["akermy-shekzeer"]=11,
 	["akula-mirage-raceway"]=41,
 	["akùto-everlook"]=60,
@@ -5271,7 +5270,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["akar-shekzeer"]=10,
 	["akatuseiwa-shekzeer"]=13,
 	["akerbz-shekzeer"]=6,
-	["akerm-shekzeer"]=17,
+	["akerm-shekzeer"]=0,
 	["akerman-shekzeer"]=0,
 	["akermy-shekzeer"]=17,
 	["akula-mirage-raceway"]=10,
@@ -6021,7 +6020,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["crystalfrost-norushen"]=8,
 	["crystall-ook-ook"]=24,
 	["crystalsteal-shekzeer"]=1,
-	["cubbï-shekzeer"]=15,
+	["cubbï-shekzeer"]=5,
 	["cuccó-garalon"]=4,
 	["cuckmycoocon-shekzeer"]=6,
 	["cuckquatre-shekzeer"]=17,
@@ -9127,7 +9126,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ßázy-shekzeer"]=4,
 	["sscarlet-shekzeer"]=22,
 	["ßeast-garalon"]=14,
-	["ßenimãru-shekzeer"]=11,
+	["ßenimãru-shekzeer"]=3,
 	["ßißløl-shekzeer"]=2,
 	["ßlickxy-shekzeer"]=3,
 	["ßlinkd-shekzeer"]=2,
