@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5375 characters, read 2026-12-10 07:00 PM.
+-- Region eu, 5375 characters, read 2026-12-10 08:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4779,6 +4779,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["Азьезмь-flamegor"]=41,
 	["Аймиар-flamegor"]=21,
 	["Айсстори-flamegor"]=11,
+	["Аквамелиз-flamegor"]=11,
 	["Акраменс-flamegor"]=50,
 	["Аллроуд-flamegor"]=11,
 	["Алыйсокол-flamegor"]=10,
@@ -10129,7 +10130,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["Азьезмь-flamegor"]=3,
 	["Аймиар-flamegor"]=25,
 	["Айсстори-flamegor"]=2,
-	["Аквамелиз-flamegor"]=0,
+	["Аквамелиз-flamegor"]=2,
 	["Акраменс-flamegor"]=2,
 	["Аллроуд-flamegor"]=8,
 	["Алыйсокол-flamegor"]=4,
