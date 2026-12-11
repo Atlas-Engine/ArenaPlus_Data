@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796972312,
-	builtText = "2026-12-11 01:58 AM",
+	built = 1796975911,
+	builtText = "2026-12-11 02:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -29,37 +29,31 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 11, 1, 7, 274 },
-			["Yodead|nightslayer"] = { 11, 1, 16, 283 },
-			["Gzlol|dreamscythe"] = { 1, 8, -42, 351 },
+			["Morepower|nightslayer"] = { 1, 0, 1, 333 },
+			["Yodead|nightslayer"] = { 1, 0, 1, 343 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 11, 1, 7, 274 },
-			["Yodead|nightslayer"] = { 11, 1, 16, 283 },
-			["Gzlol|dreamscythe"] = { 1, 9, -45, 351 },
-			["Ryanin|dreamscythe"] = { 0, 7, -72, 399 },
-			["Doobmax|nightslayer"] = { 1, 0, 2, 531 },
-			["Triylz|nightslayer"] = { 1, 0, 2, 531 },
+			["Morepower|nightslayer"] = { 11, 1, 7, 333 },
+			["Yodead|nightslayer"] = { 11, 1, 16, 343 },
+			["Gzlol|dreamscythe"] = { 1, 9, -45, 411 },
+			["Ryanin|dreamscythe"] = { 0, 7, -72, 459 },
+			["Doobmax|nightslayer"] = { 1, 0, 2, 591 },
+			["Triylz|nightslayer"] = { 1, 0, 2, 591 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 7, 20, -119, 351 },
-			["Notwzbx|dreamscythe"] = { 8, 9, -8, 1431 },
-			["Morepower|nightslayer"] = { 11, 1, 7, 274 },
-			["Yodead|nightslayer"] = { 11, 1, 16, 283 },
-			["Ryanin|dreamscythe"] = { 0, 7, -72, 399 },
-			["Homewardbone|nightslayer"] = { 0, 4, -50, 1251 },
-			["Shutrmcgnome|nightslayer"] = { 3, 1, 8, 1398 },
-			["Deanski|nightslayer"] = { 2, 0, 5, 1400 },
-			["Execuite|nightslayer"] = { 2, 0, 12, 1251 },
-			["Hardx|nightslayer"] = { 2, 0, 2, 1402 },
-			["Ogclonez|nightslayer"] = { 2, 0, 18, 1251 },
-			["Schmoops|nightslayer"] = { 1, 1, 2, 1409 },
-			["Doobmax|nightslayer"] = { 1, 0, 2, 531 },
-			["Triylz|nightslayer"] = { 1, 0, 2, 531 },
+			["Morepower|nightslayer"] = { 11, 1, 7, 333 },
+			["Yodead|nightslayer"] = { 11, 1, 16, 343 },
+			["Gzlol|dreamscythe"] = { 1, 9, -45, 411 },
+			["Ryanin|dreamscythe"] = { 0, 7, -72, 459 },
+			["Homewardbone|nightslayer"] = { 0, 4, -50, 1311 },
+			["Execuite|nightslayer"] = { 2, 0, 12, 1311 },
+			["Ogclonez|nightslayer"] = { 2, 0, 18, 1311 },
+			["Doobmax|nightslayer"] = { 1, 0, 2, 591 },
+			["Triylz|nightslayer"] = { 1, 0, 2, 591 },
 		},
 	},
 }
