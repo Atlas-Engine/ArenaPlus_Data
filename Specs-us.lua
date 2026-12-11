@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5200 characters, read 2026-12-11 03:59 AM.
+-- Region us, 5201 characters, read 2026-12-11 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4004,7 +4004,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["skulie-pagle"]=221,
 	["skulldrinker-raden"]=10,
 	["skulljaw-pagle"]=20,
-	["skvaller-pagle"]=41,
 	["skwonchi-raden"]=41,
 	["skynn-pagle"]=10,
 	["skyshock-lei-shen"]=10,
@@ -4436,6 +4435,8 @@ ns.LOOKS_BY_REGION["us"] = {
 	["tjax-raden"]=41,
 	["tkilffa-arugal-au"]=41,
 	["tluoc-raden"]=10,
+	["tneh-pagle"]=41,
+	["tnehtk-pagle"]=41,
 	["toastmhm-immerseus"]=50,
 	["tochinoshin-galakras"]=60,
 	["tocolita-pagle"]=61,
@@ -7355,6 +7356,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["juisytouch-galakras"]=4,
 	["jujubeanz-raden"]=20,
 	["juleran-pagle"]=8,
+	["juliuscaesar-pagle"]=0,
 	["jumpercablez-raden"]=19,
 	["jumpinropes-pagle"]=16,
 	["jung-immerseus"]=7,
@@ -9151,7 +9153,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["skulie-pagle"]=6,
 	["skulldrinker-raden"]=26,
 	["skulljaw-pagle"]=7,
-	["skvaller-pagle"]=4,
+	["skvaller-pagle"]=0,
 	["skvallers-pagle"]=0,
 	["skwonchi-raden"]=9,
 	["skynn-pagle"]=16,
@@ -9610,8 +9612,8 @@ ns.SPECS_BY_REGION["us"] = {
 	["tjax-raden"]=9,
 	["tkilffa-arugal-au"]=9,
 	["tluoc-raden"]=13,
-	["tneh-pagle"]=0,
-	["tnehtk-pagle"]=0,
+	["tneh-pagle"]=4,
+	["tnehtk-pagle"]=4,
 	["toastmhm-immerseus"]=29,
 	["tochinoshin-galakras"]=22,
 	["tocolita-pagle"]=16,
