@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1796990314,
-	builtText = "2026-12-11 06:58 AM",
+	built = 1796993911,
+	builtText = "2026-12-11 07:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,20 +31,19 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 11, 1, 7, 574 },
-			["Yodead|nightslayer"] = { 11, 1, 16, 583 },
-			["Gzlol|dreamscythe"] = { 1, 8, -42, 651 },
-			["Ryanin|dreamscythe"] = { 0, 7, -72, 699 },
+			["Morepower|nightslayer"] = { 11, 1, 7, 633 },
+			["Yodead|nightslayer"] = { 11, 1, 16, 643 },
+			["Gzlol|dreamscythe"] = { 1, 8, -42, 711 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 11, 1, 7, 574 },
-			["Yodead|nightslayer"] = { 11, 1, 16, 583 },
-			["Gzlol|dreamscythe"] = { 1, 9, -45, 651 },
-			["Ryanin|dreamscythe"] = { 0, 7, -72, 699 },
-			["Doobmax|nightslayer"] = { 1, 0, 2, 831 },
-			["Triylz|nightslayer"] = { 1, 0, 2, 831 },
+			["Morepower|nightslayer"] = { 11, 1, 7, 633 },
+			["Yodead|nightslayer"] = { 11, 1, 16, 643 },
+			["Gzlol|dreamscythe"] = { 1, 9, -45, 711 },
+			["Ryanin|dreamscythe"] = { 0, 7, -72, 759 },
+			["Doobmax|nightslayer"] = { 1, 0, 2, 891 },
+			["Triylz|nightslayer"] = { 1, 0, 2, 891 },
 		},
 	},
 }
