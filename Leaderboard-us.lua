@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-11 09:59 AM.
+-- Region us, season 14, read 2026-12-11 10:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,11 +35,11 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-11 09:59 AM",
-	checkedEpoch = 1797001170,
-	snapshot = "2026-12-11 12:14",
+	checked = "2026-12-11 10:59 AM",
+	checkedEpoch = 1797004770,
+	snapshot = "2026-12-11 15:14",
 
-	[1] = {  -- 2v2, 5001 places, down to rating 1134 -- the API stops here, short of the cutoff
+	[1] = {  -- 2v2, 5001 places, down to rating 1133 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=2, name="Nurfme", realm="raden", rating=2803, won=158, lost=30, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=3, name="Miposhká", realm="raden", rating=2802, won=384, lost=65, faction="ALLIANCE", dr=0, dk=0 },

@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region tbc-us, 322 characters, 0 glyph names, read 2026-12-11 06:20 AM.
+-- Region tbc-us, 322 characters, 0 glyph names, read 2026-12-11 10:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
