@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-10 08:58 PM.
+-- Region tbc-us, season 3, read 2026-12-10 09:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-10 08:58 PM",
-	checkedEpoch = 1796954295,
+	checked = "2026-12-10 09:58 PM",
+	checkedEpoch = 1796957895,
 	snapshot = "2026-12-11 01:08",
 
 	[1] = {  -- 2v2, 5010 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -819,11 +819,11 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=779, name="Orack", realm="nightslayer", rating=2058, won=101, lost=71, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=779, name="Pz", realm="nightslayer", rating=2058, won=58, lost=28, faction="ALLIANCE", mr=2071, dr=0, dk=1 },
 		{ rank=779, name="Sxdo", realm="nightslayer", rating=2058, won=283, lost=248, faction="HORDE", mr=2109, dr=0, dk=1 },
+		{ rank=783, name="Morepower", realm="nightslayer", rating=2057, won=333, lost=262, faction="ALLIANCE", mr=2156, dr=75, dk=-438 },
 		{ rank=783, name="Willstancil", realm="nightslayer", rating=2057, won=421, lost=404, faction="ALLIANCE", mr=2066, dr=0, dk=1 },
 		{ rank=783, name="Xmdz", realm="nightslayer", rating=2057, won=74, lost=59, faction="ALLIANCE", mr=2084, dr=0, dk=1 },
-		{ rank=785, name="Ébay", realm="nightslayer", rating=2056, won=457, lost=425, faction="ALLIANCE", mr=2113, dr=0, dk=1 },
-		{ rank=785, name="Kradekard", realm="nightslayer", rating=2056, won=48, lost=35, faction="HORDE", mr=2063, dr=0, dk=1 },
-		{ rank=785, name="Morepower", realm="nightslayer", rating=2056, won=332, lost=262, faction="ALLIANCE", mr=2156, dr=74, dk=-436 },
+		{ rank=786, name="Ébay", realm="nightslayer", rating=2056, won=457, lost=425, faction="ALLIANCE", mr=2113, dr=0, dk=2 },
+		{ rank=786, name="Kradekard", realm="nightslayer", rating=2056, won=48, lost=35, faction="HORDE", mr=2063, dr=0, dk=2 },
 		{ rank=788, name="Camorra", realm="nightslayer", rating=2055, won=42, lost=14, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=788, name="Jaylol", realm="nightslayer", rating=2055, won=114, lost=93, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=788, name="Mikasáx", realm="nightslayer", rating=2055, won=123, lost=89, faction="HORDE", mr=2180, dr=0, dk=2 },
@@ -855,10 +855,10 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=813, name="Socktap", realm="nightslayer", rating=2049, won=85, lost=71, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=813, name="Spooksters", realm="nightslayer", rating=2049, won=269, lost=262, faction="HORDE", dr=0, dk=2 },
 		{ rank=813, name="Warex", realm="nightslayer", rating=2049, won=261, lost=236, faction="HORDE", mr=2096, dr=0, dk=2 },
-		{ rank=819, name="Cøurage", realm="nightslayer", rating=2048, won=183, lost=135, faction="ALLIANCE", mr=2116, dr=0, dk=3 },
-		{ rank=819, name="Kardlonoc", realm="nightslayer", rating=2048, won=89, lost=58, faction="HORDE", mr=2050, dr=0, dk=3 },
-		{ rank=819, name="Kothack", realm="nightslayer", rating=2048, won=43, lost=22, faction="HORDE", dr=0, dk=3 },
-		{ rank=819, name="Yodead", realm="nightslayer", rating=2048, won=411, lost=344, faction="ALLIANCE", mr=2137, dr=64, dk=-391 },
+		{ rank=813, name="Yodead", realm="nightslayer", rating=2049, won=412, lost=344, faction="ALLIANCE", mr=2137, dr=65, dk=-397 },
+		{ rank=820, name="Cøurage", realm="nightslayer", rating=2048, won=183, lost=135, faction="ALLIANCE", mr=2116, dr=0, dk=4 },
+		{ rank=820, name="Kardlonoc", realm="nightslayer", rating=2048, won=89, lost=58, faction="HORDE", mr=2050, dr=0, dk=4 },
+		{ rank=820, name="Kothack", realm="nightslayer", rating=2048, won=43, lost=22, faction="HORDE", dr=0, dk=4 },
 		{ rank=823, name="Gerse", realm="nightslayer", rating=2047, won=57, lost=31, faction="HORDE", mr=2057, dr=0, dk=4 },
 		{ rank=823, name="Ran", realm="nightslayer", rating=2047, won=170, lost=127, faction="ALLIANCE", mr=2063, dr=0, dk=4 },
 		{ rank=825, name="Animz", realm="nightslayer", rating=2046, won=58, lost=34, faction="ALLIANCE", dr=0, dk=4 },
