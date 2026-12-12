@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797098314,
-	builtText = "2026-12-12 12:58 PM",
+	built = 1797101913,
+	builtText = "2026-12-12 01:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,29 +31,25 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 5, 2, -14, 708 },
-			["Yodead|nightslayer"] = { 5, 2, -14, 707 },
-			["Shigekazu|nightslayer"] = { 2, 0, 13, 699 },
-			["Wílleh|nightslayer"] = { 2, 0, 13, 699 },
-			["Couchman|dreamscythe"] = { 1, 0, 11, 600 },
-			["Ryanin|dreamscythe"] = { 1, 0, 10, 601 },
-			["Smeld|dreamscythe"] = { 0, 1, -15, 471 },
+			["Couchman|dreamscythe"] = { 1, 0, 11, 660 },
+			["Ryanin|dreamscythe"] = { 1, 0, 10, 661 },
+			["Smeld|dreamscythe"] = { 0, 1, -15, 531 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 5, 2, -14, 708 },
-			["Yodead|nightslayer"] = { 5, 2, -14, 707 },
-			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 831 },
-			["Neytïrï|dreamscythe"] = { 2, 4, -28, 726 },
-			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 840 },
-			["Shigekazu|nightslayer"] = { 6, 0, 13, 699 },
-			["Wílleh|nightslayer"] = { 6, 0, 13, 699 },
-			["Gzlol|dreamscythe"] = { 2, 0, 4, 831 },
-			["Zvn|dreamscythe"] = { 2, 0, 2, 831 },
-			["Couchman|dreamscythe"] = { 1, 0, 11, 600 },
-			["Ryanin|dreamscythe"] = { 1, 0, 10, 601 },
-			["Smeld|dreamscythe"] = { 0, 1, -15, 471 },
+			["Morepower|nightslayer"] = { 5, 2, -14, 768 },
+			["Yodead|nightslayer"] = { 5, 2, -14, 767 },
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 891 },
+			["Neytïrï|dreamscythe"] = { 2, 4, -28, 786 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 900 },
+			["Shigekazu|nightslayer"] = { 6, 0, 13, 759 },
+			["Wílleh|nightslayer"] = { 6, 0, 13, 759 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 891 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 891 },
+			["Couchman|dreamscythe"] = { 1, 0, 11, 660 },
+			["Ryanin|dreamscythe"] = { 1, 0, 10, 661 },
+			["Smeld|dreamscythe"] = { 0, 1, -15, 531 },
 		},
 	},
 }
