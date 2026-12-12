@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9613 characters, read 2026-12-12 02:49 AM.
+-- Region tbc-eu, 9613 characters, read 2026-12-12 03:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4511,6 +4511,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["lazaar-spineshatter"]=110,
 	["lazux-spineshatter"]=21,
 	["lazwar-spineshatter"]=21,
+	["lbogstrok-spineshatter"]=61,
 	["lch-spineshatter"]=51,
 	["leafav-spineshatter"]=40,
 	["leafmuncher-thunderstrike"]=21,
@@ -14065,7 +14066,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["lazaar-spineshatter"]=12,
 	["lazux-spineshatter"]=13,
 	["lazwar-spineshatter"]=5,
-	["lbogstrok-spineshatter"]=0,
+	["lbogstrok-spineshatter"]=1,
 	["lch-spineshatter"]=18,
 	["leafav-spineshatter"]=1,
 	["leafmuncher-thunderstrike"]=5,
@@ -15567,7 +15568,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["opana-spineshatter"]=18,
 	["opaxx-spineshatter"]=23,
 	["openbar-spineshatter"]=9,
-	["opendoom-spineshatter"]=18,
+	["opendoom-spineshatter"]=14,
 	["opid-spineshatter"]=3,
 	["oppyrogche-thunderstrike"]=19,
 	["optionselect-spineshatter"]=21,
