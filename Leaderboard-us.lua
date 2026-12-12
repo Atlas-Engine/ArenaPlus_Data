@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-12 06:59 AM.
+-- Region us, season 14, read 2026-12-12 07:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,9 +35,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-12 06:59 AM",
-	checkedEpoch = 1797076768,
-	snapshot = "2026-12-12 09:14",
+	checked = "2026-12-12 07:59 AM",
+	checkedEpoch = 1797080369,
+	snapshot = "2026-12-12 12:14",
 
 	[1] = {  -- 2v2, 5010 places, down to rating 1133 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
@@ -77,7 +77,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=34, name="Xntrixxz", realm="arugal-au", rating=2710, won=597, lost=220, faction="ALLIANCE", mr=2814, dr=-30, dk=10 },
 		{ rank=36, name="Vettaex", realm="arugal-au", rating=2709, won=309, lost=105, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=37, name="Reckington", realm="raden", rating=2708, won=606, lost=194, faction="ALLIANCE", mr=2811, dr=-30, dk=11 },
-		{ rank=38, name="Branco", realm="raden", rating=2697, won=259, lost=166, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=38, name="Branco", realm="raden", rating=2704, won=261, lost=166, faction="ALLIANCE", dr=7, dk=0 },
 		{ rank=39, name="Griff", realm="raden", rating=2695, won=238, lost=45, faction="ALLIANCE", mr=2711, dr=0, dk=0 },
 		{ rank=40, name="Koval", realm="raden", rating=2687, won=190, lost=34, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=41, name="Gørdàwg", realm="pagle", rating=2684, won=95, lost=5, faction="ALLIANCE", dr=0, dk=0 },
@@ -220,15 +220,15 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=178, name="Juicedaddy", realm="pagle", rating=2482, won=238, lost=182, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=179, name="Rétpáladin", realm="raden", rating=2481, won=200, lost=183, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=179, name="Treehuggêr", realm="raden", rating=2481, won=137, lost=98, faction="ALLIANCE", mr=2494, dr=0, dk=0 },
-		{ rank=181, name="Durck", realm="pagle", rating=2477, won=132, lost=55, faction="ALLIANCE", mr=2519, dr=0, dk=0 },
-		{ rank=181, name="ßlåçkårrøw", realm="raden", rating=2477, won=93, lost=12, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=183, name="Gamingfiend", realm="raden", rating=2474, won=82, lost=58, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=184, name="Lolohwow", realm="raden", rating=2473, won=85, lost=65, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=184, name="Lsx", realm="raden", rating=2473, won=85, lost=65, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=184, name="Musician", realm="raden", rating=2473, won=476, lost=408, faction="ALLIANCE", mr=2577, dr=26, dk=-25 },
-		{ rank=184, name="Stealurgirl", realm="raden", rating=2473, won=476, lost=408, faction="ALLIANCE", mr=2577, dr=26, dk=-25 },
-		{ rank=188, name="Dakini", realm="raden", rating=2472, won=330, lost=255, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=189, name="Ynweaver", realm="nazgrim", rating=2469, won=96, lost=50, faction="ALLIANCE", mr=2471, dr=-2, dk=2 },
+		{ rank=181, name="Ynweaver", realm="nazgrim", rating=2480, won=97, lost=50, faction="ALLIANCE", dr=9, dk=-6 },
+		{ rank=182, name="Durck", realm="pagle", rating=2477, won=132, lost=55, faction="ALLIANCE", mr=2519, dr=0, dk=1 },
+		{ rank=182, name="ßlåçkårrøw", realm="raden", rating=2477, won=93, lost=12, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=184, name="Gamingfiend", realm="raden", rating=2474, won=82, lost=58, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=185, name="Lolohwow", realm="raden", rating=2473, won=85, lost=65, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=185, name="Lsx", realm="raden", rating=2473, won=85, lost=65, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=185, name="Musician", realm="raden", rating=2473, won=476, lost=408, faction="ALLIANCE", mr=2577, dr=26, dk=-24 },
+		{ rank=185, name="Stealurgirl", realm="raden", rating=2473, won=476, lost=408, faction="ALLIANCE", mr=2577, dr=26, dk=-24 },
+		{ rank=189, name="Dakini", realm="raden", rating=2472, won=330, lost=255, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=190, name="Lvl", realm="raden", rating=2468, won=358, lost=316, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=190, name="Nebuplum", realm="raden", rating=2468, won=266, lost=210, faction="HORDE", mr=2498, dr=0, dk=2 },
 		{ rank=190, name="Spicyhotmoon", realm="raden", rating=2468, won=266, lost=210, faction="HORDE", mr=2498, dr=0, dk=2 },
@@ -3847,7 +3847,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=3804, name="Bestmonkus", realm="raden", rating=1685, won=23, lost=17, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=3804, name="Bigcowa", realm="galakras", rating=1685, won=29, lost=23, faction="HORDE", dr=0, dk=0 },
 		{ rank=3804, name="Jhøna", realm="pagle", rating=1685, won=26, lost=36, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=3804, name="Juliuscaesar", realm="pagle", rating=1685, won=23, lost=16, faction="ALLIANCE", dr=113, dk=-1162 },
+		{ rank=3804, name="Juliuscaesar", realm="pagle", rating=1685, won=23, lost=18, faction="ALLIANCE", dr=113, dk=-1162 },
 		{ rank=3804, name="Krelerunasth", realm="nazgrim", rating=1685, won=49, lost=110, faction="HORDE", dr=0, dk=0 },
 		{ rank=3804, name="Pörch", realm="pagle", rating=1685, won=27, lost=31, faction="HORDE", dr=0, dk=0 },
 		{ rank=3804, name="Swangydangy", realm="raden", rating=1685, won=27, lost=34, faction="ALLIANCE", dr=0, dk=0 },
