@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-11 11:58 PM.
+-- Region tbc-us, season 3, read 2026-12-12 12:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-11 11:58 PM",
-	checkedEpoch = 1797051496,
+	checked = "2026-12-12 12:58 AM",
+	checkedEpoch = 1797055095,
 	snapshot = "2026-12-12 04:08",
 
 	[1] = {  -- 2v2, 5010 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -555,8 +555,8 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=515, name="Quadrakal", realm="nightslayer", rating=2133, won=59, lost=44, faction="ALLIANCE", mr=2181, dr=0, dk=0 },
 		{ rank=517, name="Notphenom", realm="nightslayer", rating=2132, won=318, lost=286, faction="HORDE", mr=2168, dr=0, dk=0 },
 		{ rank=517, name="Scora", realm="nightslayer", rating=2132, won=76, lost=58, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=517, name="Shigekazu", realm="nightslayer", rating=2132, won=710, lost=642, faction="HORDE", mr=2202, dr=0, dk=0 },
-		{ rank=517, name="Wílleh", realm="nightslayer", rating=2132, won=762, lost=704, faction="HORDE", mr=2202, dr=0, dk=0 },
+		{ rank=517, name="Shigekazu", realm="nightslayer", rating=2132, won=714, lost=642, faction="HORDE", mr=2202, dr=0, dk=0 },
+		{ rank=517, name="Wílleh", realm="nightslayer", rating=2132, won=766, lost=704, faction="HORDE", mr=2202, dr=0, dk=0 },
 		{ rank=521, name="Babespewn", realm="nightslayer", rating=2131, won=66, lost=35, faction="HORDE", mr=2134, dr=0, dk=0 },
 		{ rank=522, name="Babytickle", realm="nightslayer", rating=2129, won=254, lost=244, faction="ALLIANCE", mr=2150, dr=0, dk=0 },
 		{ rank=522, name="Gegee", realm="nightslayer", rating=2129, won=46, lost=29, faction="ALLIANCE", dr=0, dk=0 },

@@ -20,46 +20,53 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797051515,
-	builtText = "2026-12-11 11:58 PM",
+	built = 1797055115,
+	builtText = "2026-12-12 12:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
-			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
-			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+			["Shigekazu|nightslayer"] = { 4, 0, 0, 40 },
+			["Wílleh|nightslayer"] = { 4, 0, 0, 41 },
 		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
-			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 60 },
-			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
-			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 111 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 120 },
+			["Shigekazu|nightslayer"] = { 4, 0, 0, 40 },
+			["Wílleh|nightslayer"] = { 4, 0, 0, 41 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 111 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 111 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
-			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 60 },
-			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
-			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 111 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 120 },
+			["Shigekazu|nightslayer"] = { 4, 0, 0, 40 },
+			["Wílleh|nightslayer"] = { 4, 0, 0, 41 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 111 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 111 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
-			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 60 },
-			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
-			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 111 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 120 },
+			["Shigekazu|nightslayer"] = { 4, 0, 0, 40 },
+			["Wílleh|nightslayer"] = { 4, 0, 0, 41 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 111 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 111 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
-			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 60 },
-			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
-			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 111 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 120 },
+			["Shigekazu|nightslayer"] = { 4, 0, 0, 40 },
+			["Wílleh|nightslayer"] = { 4, 0, 0, 41 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 111 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 111 },
 		},
 	},
 }
