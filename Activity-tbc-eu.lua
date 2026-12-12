@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1797080361,
-	builtText = "2026-12-12 07:59 AM",
+	built = 1797083960,
+	builtText = "2026-12-12 08:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,33 +30,28 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Пиноккио|anniversary"] = { 9, 5, -1, 705 },
-			["Сократ|anniversary"] = { 9, 5, -1, 678 },
-			["Skullords|spineshatter"] = { 2, 3, -17, 717 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Clivv|spineshatter"] = { 24, 20, 111, 729 },
-			["Daisyqt|spineshatter"] = { 24, 20, 111, 723 },
-			["Orcabrina|spineshatter"] = { 12, 20, -11, 741 },
-			["Sustanøn|spineshatter"] = { 12, 20, -11, 742 },
-			["Skullords|spineshatter"] = { 6, 11, -97, 717 },
-			["Tomatohead|spineshatter"] = { 14, 2, 31, 764 },
-			["Пиноккио|anniversary"] = { 11, 5, 18, 705 },
-			["Сократ|anniversary"] = { 11, 5, 18, 678 },
-			["Izabelyrg|spineshatter"] = { 9, 6, -11, 881 },
-			["Gamerpvp|spineshatter"] = { 9, 4, 8, 948 },
-			["Meramoon|spineshatter"] = { 12, 1, 58, 755 },
-			["Lafaro|thunderstrike"] = { 7, 0, 75, 1140 },
-			["Séntti|spineshatter"] = { 4, 2, 2, 1005 },
-			["Darkmid|spineshatter"] = { 2, 1, 1, 864 },
-			["Oldp|spineshatter"] = { 0, 3, -31, 825 },
-			["Izcall|spineshatter"] = { 0, 2, -34, 825 },
-			["Krankalda|spineshatter"] = { 2, 0, 5, 825 },
-			["Lejonidas|spineshatter"] = { 2, 0, 5, 825 },
-			["Ouietnon|spineshatter"] = { 0, 2, -23, 825 },
+			["Clivv|spineshatter"] = { 24, 20, 111, 789 },
+			["Daisyqt|spineshatter"] = { 24, 20, 111, 783 },
+			["Orcabrina|spineshatter"] = { 12, 20, -11, 801 },
+			["Sustanøn|spineshatter"] = { 12, 20, -11, 802 },
+			["Skullords|spineshatter"] = { 6, 11, -97, 777 },
+			["Tomatohead|spineshatter"] = { 14, 2, 31, 824 },
+			["Пиноккио|anniversary"] = { 11, 5, 18, 765 },
+			["Сократ|anniversary"] = { 11, 5, 18, 738 },
+			["Izabelyrg|spineshatter"] = { 9, 6, -11, 941 },
+			["Gamerpvp|spineshatter"] = { 9, 4, 8, 1008 },
+			["Meramoon|spineshatter"] = { 12, 1, 58, 815 },
+			["Lafaro|thunderstrike"] = { 7, 0, 75, 1200 },
+			["Séntti|spineshatter"] = { 4, 2, 2, 1065 },
+			["Darkmid|spineshatter"] = { 2, 1, 1, 924 },
+			["Oldp|spineshatter"] = { 0, 3, -31, 885 },
+			["Izcall|spineshatter"] = { 0, 2, -34, 885 },
+			["Krankalda|spineshatter"] = { 2, 0, 5, 885 },
+			["Lejonidas|spineshatter"] = { 2, 0, 5, 885 },
+			["Ouietnon|spineshatter"] = { 0, 2, -23, 885 },
 		},
 	},
 }
