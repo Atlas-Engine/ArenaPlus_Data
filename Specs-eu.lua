@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5376 characters, read 2026-12-12 06:00 AM.
+-- Region eu, 5378 characters, read 2026-12-12 07:00 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3544,6 +3544,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["scärlet-norushen"]=11,
 	["scärlett-norushen"]=11,
 	["scattertrap-shekzeer"]=10,
+	["schaefchen-shekzeer"]=11,
 	["schildfried-everlook"]=10,
 	["schlag-garalon"]=20,
 	["schockgnar-everlook"]=30,
@@ -3795,6 +3796,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["soulburnerx-auberdine"]=70,
 	["soulcry-norushen"]=11,
 	["souljaboy-shekzeer"]=11,
+	["soup-garalon"]=41,
 	["sourmelk-shekzeer"]=41,
 	["soveryx-shekzeer"]=11,
 	["sovushka-shekzeer"]=41,
@@ -8841,6 +8843,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["scärlet-norushen"]=7,
 	["scärlett-norushen"]=15,
 	["scattertrap-shekzeer"]=4,
+	["schaefchen-shekzeer"]=24,
 	["schildfried-everlook"]=1,
 	["schlag-garalon"]=16,
 	["schockgnar-everlook"]=12,
@@ -9101,6 +9104,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["soulburnerx-auberdine"]=17,
 	["soulcry-norushen"]=1,
 	["souljaboy-shekzeer"]=26,
+	["soup-garalon"]=22,
 	["sourmelk-shekzeer"]=11,
 	["soveryx-shekzeer"]=5,
 	["sovushka-shekzeer"]=3,

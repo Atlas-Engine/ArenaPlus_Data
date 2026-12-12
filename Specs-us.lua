@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5210 characters, read 2026-12-12 05:59 AM.
+-- Region us, 5210 characters, read 2026-12-12 06:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5985,7 +5985,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["dankendwarf-pagle"]=22,
 	["dankenelf-pagle"]=5,
 	["dankenshroom-lei-shen"]=5,
-	["dankenstein-lei-shen"]=22,
+	["dankenstein-lei-shen"]=19,
 	["dankorbs-pagle"]=4,
 	["dankshots-lei-shen"]=3,
 	["danuhai-pagle"]=0,
@@ -6780,7 +6780,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["glasstoker-pagle"]=17,
 	["glayzed-raden"]=19,
 	["gleef-pagle"]=0,
-	["glinna-raden"]=21,
+	["glinna-raden"]=9,
 	["glitcho-immerseus"]=2,
 	["glitercheeks-pagle"]=5,
 	["glizzyjizzy-nazgrim"]=2,
@@ -7016,7 +7016,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["hojosatoru-raden"]=16,
 	["hojreplol-raden"]=16,
 	["hojville-pagle"]=16,
-	["holidayhamii-pagle"]=32,
+	["holidayhamii-pagle"]=2,
 	["holmz-pagle"]=3,
 	["holtxd-raden"]=7,
 	["holyangelz-pagle"]=2,
@@ -7311,7 +7311,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["jhøna-pagle"]=3,
 	["jhonparry-raden"]=10,
 	["jhussethy-raden"]=10,
-	["jimcramer-raden"]=17,
+	["jimcramer-raden"]=5,
 	["jimin-raden"]=19,
 	["jimmyjunya-raden"]=3,
 	["jimmyklo-nazgrim"]=11,
@@ -8075,7 +8075,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["mp-raden"]=9,
 	["mslusty-pagle"]=10,
 	["msnurfme-raden"]=17,
-	["msthickmeat-raden"]=22,
+	["msthickmeat-raden"]=15,
 	["mtj-atiesh"]=5,
 	["mtnbrews-raden"]=10,
 	["mufasaz-pagle"]=10,
@@ -8210,7 +8210,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nevye-raden"]=1,
 	["nf-raden"]=17,
 	["ngmi-pagle"]=1,
-	["nguyen-raden"]=17,
+	["nguyen-raden"]=5,
 	["nhaerk-raden"]=9,
 	["nhyft-raden"]=4,
 	["nhyftwo-raden"]=5,
