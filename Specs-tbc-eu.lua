@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-12 04:59 PM.
+-- Region tbc-eu, 9614 characters, read 2026-12-12 05:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -11214,7 +11214,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["darkfaid-thunderstrike"]=8,
 	["darkflamez-spineshatter"]=14,
 	["darklinxs-thunderstrike"]=9,
-	["darkmid-spineshatter"]=11,
+	["darkmid-spineshatter"]=23,
 	["darkncreamy-spineshatter"]=15,
 	["darkolak-spineshatter"]=11,
 	["darkowl-spineshatter"]=14,
@@ -14753,7 +14753,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["milchev-spineshatter"]=9,
 	["milchpumpe-thunderstrike"]=5,
 	["milchtütejr-spineshatter"]=12,
-	["mileijavier-spineshatter"]=23,
+	["mileijavier-spineshatter"]=12,
 	["milevabog-spineshatter"]=2,
 	["milevan-spineshatter"]=1,
 	["mileysaprus-spineshatter"]=3,
@@ -17599,7 +17599,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["suniira-spineshatter"]=15,
 	["sünna-spineshatter"]=2,
 	["sunnovax-spineshatter"]=15,
-	["sunodaix-spineshatter"]=15,
+	["sunodaix-spineshatter"]=5,
 	["sunombre-spineshatter"]=11,
 	["supdawgwtf-spineshatter"]=13,
 	["superbrutal-spineshatter"]=5,
