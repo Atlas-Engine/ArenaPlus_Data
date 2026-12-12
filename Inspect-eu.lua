@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region eu, 458 characters, 390 glyph names, read 2026-12-11 05:20 PM.
+-- Region eu, 458 characters, 390 glyph names, read 2026-12-12 12:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -444,44 +444,12 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[19386]="Wyvern Sting",
-	[30283]="Shadowfury",
-	[46924]="Bladestorm",
-	[55694]="Enraged Regeneration",
 	[79008]="Elusiveness",
-	[82726]="Fervor",
-	[102060]="Disrupting Shout",
-	[103826]="Juggernaut",
-	[103827]="Double Time",
-	[107566]="Staggering Shout",
-	[107570]="Storm Bolt",
 	[108208]="Subterfuge",
 	[108210]="Nerve Strike",
 	[108212]="Burst of Speed",
 	[108215]="Paralytic Poison",
 	[108216]="Dirty Tricks",
-	[108359]="Dark Regeneration",
-	[108415]="Soul Link",
-	[108503]="Grimoire of Sacrifice",
-	[108505]="Archimonde's Darkness",
-	[109212]="Spirit Bond",
-	[109215]="Posthaste",
-	[111397]="Blood Horror",
-	[114029]="Safeguard",
-	[114030]="Vigilance",
-	[115098]="Chi Wave",
-	[115173]="Celerity",
-	[115396]="Ascension",
-	[115399]="Chi Brew",
-	[116841]="Tiger's Lust",
-	[116847]="Rushing Jade Wind",
-	[117050]="Glaive Toss",
-	[119381]="Leg Sweep",
-	[122280]="Healing Elixirs",
-	[123904]="Invoke Xuen, the White Tiger",
-	[123986]="Chi Burst",
-	[130392]="Blink Strikes",
-	[131894]="A Murder of Crows",
 	[137619]="Marked for Death",
 }) do ns.TALENT_NAMES[id] = name end
 
