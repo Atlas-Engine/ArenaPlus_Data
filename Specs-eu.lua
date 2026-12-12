@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5375 characters, read 2026-12-11 06:00 PM.
+-- Region eu, 5376 characters, read 2026-12-11 07:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4306,6 +4306,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["venire-mirage-raceway"]=41,
 	["venóm-shekzeer"]=11,
 	["veràn-auberdine"]=51,
+	["vêrcêttî-shekzeer"]=11,
 	["vercettix-shekzeer"]=11,
 	["vêrcêttîx-shekzeer"]=50,
 	["vercettixx-shekzeer"]=11,
@@ -9642,6 +9643,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["venire-mirage-raceway"]=3,
 	["venóm-shekzeer"]=14,
 	["veràn-auberdine"]=10,
+	["vêrcêttî-shekzeer"]=28,
 	["vercettix-shekzeer"]=17,
 	["vêrcêttîx-shekzeer"]=6,
 	["vercettixx-shekzeer"]=6,
