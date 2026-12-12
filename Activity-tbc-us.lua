@@ -20,18 +20,47 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797047914,
-	builtText = "2026-12-11 10:58 PM",
+	built = 1797051515,
+	builtText = "2026-12-11 11:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 60 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
+		[1] = {
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 60 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+		},
 	},
 	[12] = {  -- the last 12 hour(s)
+		[1] = {
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 60 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+		},
 	},
 	[24] = {  -- the last 24 hour(s)
+		[1] = {
+			["Grazmelkan|dreamscythe"] = { 6, 0, 26, 51 },
+			["Quirkydomes|dreamscythe"] = { 6, 0, 26, 60 },
+			["Gzlol|dreamscythe"] = { 2, 0, 4, 51 },
+			["Zvn|dreamscythe"] = { 2, 0, 2, 51 },
+		},
 	},
 }
 
