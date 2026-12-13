@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-13 12:00 AM.
+-- Region eu, season 14, read 2026-12-13 01:00 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-13 12:00 AM",
-	checkedEpoch = 1797138020,
-	snapshot = "2026-12-13 02:13",
+	checked = "2026-12-13 01:00 AM",
+	checkedEpoch = 1797141613,
+	snapshot = "2026-12-13 05:13",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1048 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satåntrapbot", realm="shekzeer", rating=2945, won=336, lost=86, faction="ALLIANCE", dr=0, dk=0 },
@@ -246,11 +246,11 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=204, name="Melba", realm="shekzeer", rating=2508, won=317, lost=229, faction="ALLIANCE", mr=2632, dr=0, dk=0 },
 		{ rank=204, name="Nousey", realm="shekzeer", rating=2508, won=96, lost=19, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=207, name="Morenemsemmi", realm="shekzeer", rating=2507, won=207, lost=173, faction="ALLIANCE", mr=2565, dr=0, dk=0 },
+		{ rank=208, name="Hangaku", realm="shekzeer", rating=2506, won=82, lost=56, faction="ALLIANCE", dr=2, dk=-4 },
 		{ rank=208, name="Maedic", realm="shekzeer", rating=2506, won=122, lost=41, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=209, name="Brokeasalwys", realm="shekzeer", rating=2505, won=121, lost=53, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=209, name="Matora", realm="ook-ook", rating=2505, won=128, lost=61, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=209, name="Zemillionx", realm="shekzeer", rating=2505, won=103, lost=45, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=212, name="Hangaku", realm="shekzeer", rating=2504, won=81, lost=56, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=210, name="Brokeasalwys", realm="shekzeer", rating=2505, won=121, lost=53, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=210, name="Matora", realm="ook-ook", rating=2505, won=128, lost=61, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=210, name="Zemillionx", realm="shekzeer", rating=2505, won=103, lost=45, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=213, name="Jäckynkô", realm="hoptallus", rating=2503, won=286, lost=189, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=213, name="Nousie", realm="shekzeer", rating=2503, won=227, lost=155, faction="ALLIANCE", mr=2504, dr=0, dk=0 },
 		{ rank=213, name="Refresherr", realm="hoptallus", rating=2503, won=286, lost=189, faction="ALLIANCE", dr=0, dk=0 },
