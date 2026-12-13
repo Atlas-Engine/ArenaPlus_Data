@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5376 characters, read 2026-12-13 03:00 PM.
+-- Region eu, 5376 characters, read 2026-12-13 04:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1098,7 +1098,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["dotzalotz-hoptallus"]=11,
 	["doublebust-shekzeer"]=41,
 	["doublechamp-shekzeer"]=11,
-	["doublecheese-shekzeer"]=10,
+	["doublecheese-shekzeer"]=11,
 	["doubleshamp-shekzeer"]=31,
 	["doubletime-mirage-raceway"]=61,
 	["doucheppc-mirage-raceway"]=10,
@@ -2489,7 +2489,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["marwena-shekzeer"]=41,
 	["maryjk-everlook"]=11,
 	["mascaraxoxo-shekzeer"]=11,
-	["masdaza-everlook"]=20,
+	["masdaza-everlook"]=21,
 	["mashi-shekzeer"]=11,
 	["mashiro-shekzeer"]=71,
 	["mashleman-shekzeer"]=250,
@@ -7724,7 +7724,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["marwena-shekzeer"]=1,
 	["maryjk-everlook"]=15,
 	["mascaraxoxo-shekzeer"]=4,
-	["masdaza-everlook"]=16,
+	["masdaza-everlook"]=19,
 	["mashi-shekzeer"]=9,
 	["mashiro-shekzeer"]=1,
 	["mashleman-shekzeer"]=6,
@@ -9131,7 +9131,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ßázy-shekzeer"]=4,
 	["sscarlet-shekzeer"]=22,
 	["ßeast-garalon"]=14,
-	["ßenimãru-shekzeer"]=3,
+	["ßenimãru-shekzeer"]=11,
 	["ßißløl-shekzeer"]=2,
 	["ßlickxy-shekzeer"]=3,
 	["ßlinkd-shekzeer"]=2,

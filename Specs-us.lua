@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5200 characters, read 2026-12-13 02:54 PM.
+-- Region us, 5200 characters, read 2026-12-13 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3904,7 +3904,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["shephèrd-pagle"]=220,
 	["shetops-pagle"]=11,
 	["shieldsx-raden"]=41,
-	["shieldzx-lei-shen"]=11,
 	["shiftescape-galakras"]=60,
 	["shifthaps-raden"]=41,
 	["shìftkey-raden"]=41,
@@ -4255,7 +4254,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["supermongo-pagle"]=20,
 	["superstikkyy-pagle"]=100,
 	["supersweat-pagle"]=11,
-	["survivorzx-raden"]=10,
 	["sushibanks-pagle"]=10,
 	["sushichi-galakras"]=261,
 	["sushimaki-galakras"]=20,
@@ -5926,7 +5924,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["cwpaslock-raden"]=24,
 	["cwpasx-raden"]=7,
 	["cybella-pagle"]=7,
-	["cybrooke-lei-shen"]=20,
+	["cybrooke-lei-shen"]=18,
 	["cyclicc-pagle"]=0,
 	["cyclonebot-lei-shen"]=5,
 	["cyndi-nazgrim"]=30,
@@ -9045,7 +9043,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["shephèrd-pagle"]=20,
 	["shetops-pagle"]=6,
 	["shieldsx-raden"]=9,
-	["shieldzx-lei-shen"]=9,
+	["shieldzx-lei-shen"]=0,
 	["shiftescape-galakras"]=12,
 	["shifthaps-raden"]=17,
 	["shìftkey-raden"]=5,
@@ -9424,7 +9422,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["supermongo-pagle"]=7,
 	["superstikkyy-pagle"]=29,
 	["supersweat-pagle"]=7,
-	["survivorzx-raden"]=2,
+	["survivorzx-raden"]=0,
 	["sushibanks-pagle"]=7,
 	["sushichi-galakras"]=4,
 	["sushimaki-galakras"]=7,

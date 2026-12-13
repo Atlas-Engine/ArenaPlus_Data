@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-13 02:59 PM.
+-- Region tbc-eu, 9613 characters, read 2026-12-13 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2475,7 +2475,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["estoril-spineshatter"]=81,
 	["estorm-spineshatter"]=41,
 	["Ëtam-spineshatter"]=11,
-	["eterminator-thunderstrike"]=40,
 	["ethanpri-thunderstrike"]=31,
 	["ethere-spineshatter"]=10,
 	["etmejiban-spineshatter"]=50,
@@ -12003,7 +12002,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["estoril-spineshatter"]=12,
 	["estorm-spineshatter"]=1,
 	["Ëtam-spineshatter"]=19,
-	["eterminator-thunderstrike"]=1,
 	["ethanpri-thunderstrike"]=2,
 	["ethere-spineshatter"]=13,
 	["etmejiban-spineshatter"]=2,
@@ -19174,7 +19172,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["Пиноккио-anniversary"]=1,
 	["Сережкабулат-anniversary"]=1,
 	["Сквейл-anniversary"]=25,
-	["Сократ-anniversary"]=22,
+	["Сократ-anniversary"]=5,
 	["Тамплиер-anniversary"]=19,
 	["Фалстад-anniversary"]=25,
 	["Юсинк-anniversary"]=19,
