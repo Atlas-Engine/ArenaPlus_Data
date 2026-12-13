@@ -20,48 +20,47 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797163114,
-	builtText = "2026-12-13 06:58 AM",
+	built = 1797166715,
+	builtText = "2026-12-13 07:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Stunlockshot|nightslayer"] = { 10, 8, -15, 160 },
-			["Gzlol|dreamscythe"] = { 8, 2, 26, 111 },
+			["Gzlol|dreamscythe"] = { 8, 2, 26, 171 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Stunlockshot|nightslayer"] = { 16, 11, 22, 160 },
-			["Dillytree|dreamscythe"] = { 21, 5, 90, 227 },
-			["Gzlol|dreamscythe"] = { 21, 5, 50, 111 },
-			["Shigekazu|nightslayer"] = { 2, 1, -17, 298 },
-			["Wílleh|nightslayer"] = { 2, 1, -17, 298 },
+			["Stunlockshot|nightslayer"] = { 16, 11, 22, 220 },
+			["Dillytree|dreamscythe"] = { 21, 5, 90, 287 },
+			["Gzlol|dreamscythe"] = { 21, 5, 50, 171 },
+			["Shigekazu|nightslayer"] = { 2, 1, -17, 358 },
+			["Wílleh|nightslayer"] = { 2, 1, -17, 358 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 39, 10, 113, 111 },
-			["Stunlockshot|nightslayer"] = { 16, 11, 22, 160 },
-			["Dillytree|dreamscythe"] = { 21, 5, 90, 227 },
-			["Ryanin|dreamscythe"] = { 18, 5, 26, 549 },
-			["Kiyt|dreamscythe"] = { 5, 5, -12, 651 },
-			["Xczv|dreamscythe"] = { 5, 5, -29, 651 },
-			["Shigekazu|nightslayer"] = { 2, 1, -17, 298 },
-			["Wílleh|nightslayer"] = { 2, 1, -17, 298 },
+			["Gzlol|dreamscythe"] = { 39, 10, 113, 171 },
+			["Stunlockshot|nightslayer"] = { 16, 11, 22, 220 },
+			["Dillytree|dreamscythe"] = { 21, 5, 90, 287 },
+			["Ryanin|dreamscythe"] = { 18, 5, 26, 609 },
+			["Kiyt|dreamscythe"] = { 5, 5, -12, 711 },
+			["Xczv|dreamscythe"] = { 5, 5, -29, 711 },
+			["Shigekazu|nightslayer"] = { 2, 1, -17, 358 },
+			["Wílleh|nightslayer"] = { 2, 1, -17, 358 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 39, 10, 113, 111 },
-			["Stunlockshot|nightslayer"] = { 16, 11, 22, 160 },
-			["Dillytree|dreamscythe"] = { 21, 5, 90, 227 },
-			["Ryanin|dreamscythe"] = { 18, 5, 26, 549 },
-			["Kiyt|dreamscythe"] = { 5, 5, -12, 651 },
-			["Xczv|dreamscythe"] = { 5, 5, -29, 651 },
-			["Shigekazu|nightslayer"] = { 2, 1, -17, 298 },
-			["Wílleh|nightslayer"] = { 2, 1, -17, 298 },
+			["Gzlol|dreamscythe"] = { 39, 10, 113, 171 },
+			["Stunlockshot|nightslayer"] = { 16, 11, 22, 220 },
+			["Dillytree|dreamscythe"] = { 21, 5, 90, 287 },
+			["Ryanin|dreamscythe"] = { 18, 5, 26, 609 },
+			["Kiyt|dreamscythe"] = { 5, 5, -12, 711 },
+			["Xczv|dreamscythe"] = { 5, 5, -29, 711 },
+			["Shigekazu|nightslayer"] = { 2, 1, -17, 358 },
+			["Wílleh|nightslayer"] = { 2, 1, -17, 358 },
 		},
 	},
 }
