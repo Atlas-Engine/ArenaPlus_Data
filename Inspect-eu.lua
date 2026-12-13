@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region eu, 458 characters, 390 glyph names, read 2026-12-13 12:20 AM.
+-- Region eu, 458 characters, 390 glyph names, read 2026-12-13 04:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -444,52 +444,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[605]="Dominate Mind",
-	[5211]="Mighty Bash",
-	[19386]="Wyvern Sting",
 	[79008]="Elusiveness",
-	[82726]="Fervor",
-	[85499]="Speed of Light",
-	[86172]="Divine Purpose",
-	[102280]="Displacer Beast",
-	[102351]="Cenarion Ward",
-	[102793]="Ursol's Vortex",
-	[105593]="Fist of Justice",
-	[105622]="Clemency",
-	[106737]="Force of Nature",
 	[108208]="Subterfuge",
 	[108210]="Nerve Strike",
 	[108212]="Burst of Speed",
 	[108215]="Paralytic Poison",
 	[108216]="Dirty Tricks",
-	[108288]="Heart of the Wild",
-	[108921]="Psyfiend",
-	[109142]="Twist of Fate",
-	[109186]="From Darkness, Comes Light",
-	[109212]="Spirit Bond",
-	[109215]="Posthaste",
-	[109248]="Binding Shot",
-	[109306]="Thrill of the Hunt",
-	[110744]="Divine Star",
-	[112833]="Spectral Guise",
-	[114107]="Soul of the Forest",
-	[114163]="Eternal Flame",
-	[114165]="Holy Prism",
-	[115098]="Chi Wave",
-	[115399]="Chi Brew",
-	[116841]="Tiger's Lust",
-	[116847]="Rushing Jade Wind",
-	[117050]="Glaive Toss",
-	[119381]="Leg Sweep",
-	[120360]="Barrage",
-	[121536]="Angelic Feather",
-	[122280]="Healing Elixirs",
-	[123904]="Invoke Xuen, the White Tiger",
-	[130392]="Blink Strikes",
-	[131894]="A Murder of Crows",
-	[132469]="Typhoon",
 	[137619]="Marked for Death",
-	[145108]="Ysera's Gift",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
