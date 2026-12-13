@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5200 characters, read 2026-12-13 05:59 AM.
+-- Region us, 5200 characters, read 2026-12-13 06:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3468,8 +3468,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["psilocÿbin-pagle"]=40,
 	["pspspsps-galakras"]=61,
 	["psyced-galakras"]=50,
-	["psychotik-lei-shen"]=10,
-	["psykadélik-lei-shen"]=10,
 	["psykobunny-raden"]=40,
 	["ptownzxc-lei-shen"]=11,
 	["ptrgladiator-pagle"]=11,
@@ -8401,7 +8399,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["oxzi-pagle"]=1,
 	["oy-pagle"]=1,
 	["oyo-pagle"]=1,
-	["pablosanchez-raden"]=21,
+	["pablosanchez-raden"]=9,
 	["paegar-raden"]=16,
 	["paeszera-nazgrim"]=7,
 	["pagbstabbin-galakras"]=34,
@@ -8582,8 +8580,8 @@ ns.SPECS_BY_REGION["us"] = {
 	["psilocÿbin-pagle"]=5,
 	["pspspsps-galakras"]=5,
 	["psyced-galakras"]=24,
-	["psychotik-lei-shen"]=7,
-	["psykadélik-lei-shen"]=2,
+	["psychotik-lei-shen"]=0,
+	["psykadélik-lei-shen"]=0,
 	["psykobunny-raden"]=12,
 	["ptownzxc-lei-shen"]=14,
 	["ptrgladiator-pagle"]=9,
