@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5200 characters, read 2026-12-13 04:59 PM.
+-- Region us, 5200 characters, read 2026-12-13 05:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3981,7 +3981,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["skate-raden"]=11,
 	["skated-raden"]=41,
 	["skèézix-nazgrim"]=20,
-	["skeletonzx-galakras"]=10,
 	["skésh-raden"]=41,
 	["skg-galakras"]=60,
 	["skingreen-pagle"]=20,
@@ -5247,7 +5246,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["autotrap-raden"]=0,
 	["avelorn-pagle"]=3,
 	["aven-raden"]=0,
-	["averthery-pagle"]=28,
+	["averthery-pagle"]=24,
 	["averÿwarrïor-galakras"]=7,
 	["avilove-raden"]=9,
 	["avium-pagle"]=3,
@@ -9125,7 +9124,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["skated-raden"]=5,
 	["skatta-raden"]=0,
 	["skèézix-nazgrim"]=23,
-	["skeletonzx-galakras"]=6,
+	["skeletonzx-galakras"]=0,
 	["skeptabeatz-raden"]=0,
 	["skésh-raden"]=17,
 	["skg-galakras"]=16,
