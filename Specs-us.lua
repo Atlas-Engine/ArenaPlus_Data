@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5210 characters, read 2026-12-12 05:59 PM.
+-- Region us, 5210 characters, read 2026-12-12 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -223,7 +223,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["annoyinghunt-immerseus"]=10,
 	["anobi-pagle"]=101,
 	["ansou-raden"]=111,
-	["antartik-lei-shen"]=10,
 	["anthiel-pagle"]=220,
 	["antics-pagle"]=11,
 	["anticxltxre-pagle"]=41,
@@ -2008,7 +2007,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["hordiddy-pagle"]=61,
 	["horehey-pagle"]=30,
 	["horizøn-pagle"]=11,
-	["horniaf-pagle"]=60,
 	["horsedike-pagle"]=11,
 	["horyparadin-galakras"]=101,
 	["hotsndots-galakras"]=61,
@@ -5174,7 +5172,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["annoyinghunt-immerseus"]=20,
 	["anobi-pagle"]=13,
 	["ansou-raden"]=15,
-	["antartik-lei-shen"]=11,
+	["antartik-lei-shen"]=0,
 	["anthiel-pagle"]=33,
 	["anthrex-nazgrim"]=0,
 	["antics-pagle"]=4,
@@ -7056,7 +7054,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["hordiddy-pagle"]=12,
 	["horehey-pagle"]=18,
 	["horizøn-pagle"]=10,
-	["horniaf-pagle"]=5,
 	["horsedike-pagle"]=1,
 	["horyparadin-galakras"]=16,
 	["hotsndots-galakras"]=5,
@@ -8524,6 +8521,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["pizzacrap-pagle"]=1,
 	["plaguesqt-raden"]=28,
 	["plañetfonexi-pagle"]=13,
+	["playerczdjkt-pagle"]=0,
 	["playerdktkdl-pagle"]=7,
 	["playerwlkjlw-galakras"]=22,
 	["playziyam-raden"]=1,
@@ -8780,7 +8778,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["retmainxd-raden"]=18,
 	["rétpáladin-raden"]=16,
 	["retrostance-galakras"]=2,
-	["rettek-raden"]=28,
+	["rettek-raden"]=24,
 	["rettmonk-raden"]=4,
 	["revcole-raden"]=9,
 	["revènge-raden"]=7,
