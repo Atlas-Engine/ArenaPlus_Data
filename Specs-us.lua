@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5210 characters, read 2026-12-12 08:59 PM.
+-- Region us, 5210 characters, read 2026-12-12 09:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3083,6 +3083,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["nérd-raden"]=41,
 	["nerdrage-raden"]=10,
 	["nerdslayer-raden"]=41,
+	["nerdster-pagle"]=60,
 	["nergal-lei-shen"]=10,
 	["nerull-pagle"]=251,
 	["nerxxiz-raden"]=11,
@@ -7786,7 +7787,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["maceo-raden"]=7,
 	["macombo-galakras"]=14,
 	["madam-pagle"]=16,
-	["maddlexie-pagle"]=24,
+	["maddlexie-pagle"]=28,
 	["madlisa-raden"]=7,
 	["madmadman-pagle"]=7,
 	["madrat-raden"]=0,
@@ -8189,6 +8190,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nérd-raden"]=14,
 	["nerdrage-raden"]=7,
 	["nerdslayer-raden"]=4,
+	["nerdster-pagle"]=5,
 	["nergal-lei-shen"]=24,
 	["nerull-pagle"]=30,
 	["nerxxiz-raden"]=16,
@@ -8520,7 +8522,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["pizzacrap-pagle"]=1,
 	["plaguesqt-raden"]=28,
 	["plañetfonexi-pagle"]=13,
-	["playerczdjkt-pagle"]=0,
 	["playerdktkdl-pagle"]=7,
 	["playerwlkjlw-galakras"]=22,
 	["playziyam-raden"]=1,

@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-12 09:00 PM.
+-- Region eu, season 14, read 2026-12-12 10:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-12 09:00 PM",
-	checkedEpoch = 1797127210,
-	snapshot = "2026-12-12 23:13",
+	checked = "2026-12-12 10:00 PM",
+	checkedEpoch = 1797130809,
+	snapshot = "2026-12-13 02:13",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1048 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satåntrapbot", realm="shekzeer", rating=2945, won=336, lost=86, faction="ALLIANCE", dr=0, dk=0 },
@@ -214,14 +214,14 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=173, name="Leobmhunt", realm="shekzeer", rating=2535, won=140, lost=70, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=173, name="Shotq", realm="shekzeer", rating=2535, won=148, lost=102, faction="ALLIANCE", mr=2571, dr=0, dk=0 },
 		{ rank=175, name="Khobkhunkrap", realm="shekzeer", rating=2534, won=126, lost=95, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=176, name="Hopedieslast", realm="shekzeer", rating=2530, won=127, lost=90, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=177, name="Squêêzýxx", realm="shekzeer", rating=2529, won=91, lost=15, faction="ALLIANCE", mr=2537, dr=0, dk=-2 },
-		{ rank=178, name="Graceveil", realm="shekzeer", rating=2526, won=109, lost=66, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=178, name="Pikemi", realm="shekzeer", rating=2526, won=70, lost=47, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=180, name="Windpipe", realm="shekzeer", rating=2525, won=243, lost=147, faction="ALLIANCE", mr=2538, dr=0, dk=-2 },
-		{ rank=181, name="Chillywily", realm="shekzeer", rating=2524, won=100, lost=64, faction="ALLIANCE", mr=2561, dr=0, dk=-2 },
-		{ rank=181, name="Holyshadxx", realm="shekzeer", rating=2524, won=101, lost=48, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=181, name="Karnex", realm="shekzeer", rating=2524, won=146, lost=77, faction="ALLIANCE", mr=2608, dr=-80, dk=73 },
+		{ rank=176, name="Karnex", realm="shekzeer", rating=2531, won=147, lost=78, faction="ALLIANCE", mr=2608, dr=-73, dk=68 },
+		{ rank=177, name="Hopedieslast", realm="shekzeer", rating=2530, won=127, lost=90, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=178, name="Squêêzýxx", realm="shekzeer", rating=2529, won=91, lost=15, faction="ALLIANCE", mr=2537, dr=0, dk=-1 },
+		{ rank=179, name="Graceveil", realm="shekzeer", rating=2526, won=109, lost=66, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=179, name="Pikemi", realm="shekzeer", rating=2526, won=70, lost=47, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=181, name="Windpipe", realm="shekzeer", rating=2525, won=243, lost=147, faction="ALLIANCE", mr=2538, dr=0, dk=-1 },
+		{ rank=182, name="Chillywily", realm="shekzeer", rating=2524, won=100, lost=64, faction="ALLIANCE", mr=2561, dr=0, dk=-1 },
+		{ rank=182, name="Holyshadxx", realm="shekzeer", rating=2524, won=101, lost=48, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=184, name="Orbyy", realm="shekzeer", rating=2522, won=82, lost=58, faction="ALLIANCE", mr=2536, dr=0, dk=-1 },
 		{ rank=185, name="Lðu", realm="shekzeer", rating=2520, won=64, lost=31, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=185, name="Вишнядру", realm="flamegor", rating=2520, won=165, lost=128, faction="ALLIANCE", dr=0, dk=-1 },
