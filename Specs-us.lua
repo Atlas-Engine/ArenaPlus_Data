@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5210 characters, read 2026-12-12 06:59 PM.
+-- Region us, 5210 characters, read 2026-12-12 07:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3414,7 +3414,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["pohtato-immerseus"]=260,
 	["poinge-pagle"]=41,
 	["poixon-pagle"]=10,
-	["poizøønzx-galakras"]=11,
 	["pokehunter-galakras"]=11,
 	["pokekek-raden"]=11,
 	["pokemonk-galakras"]=11,
@@ -8536,7 +8535,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["pohtato-immerseus"]=4,
 	["poinge-pagle"]=5,
 	["poixon-pagle"]=18,
-	["poizøønzx-galakras"]=29,
+	["poizøønzx-galakras"]=0,
 	["pokehunter-galakras"]=3,
 	["pokekek-raden"]=34,
 	["pokemonk-galakras"]=10,
