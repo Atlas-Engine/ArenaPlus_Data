@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region eu, 457 characters, 390 glyph names, read 2026-12-14 11:20 AM.
+-- Region eu, 457 characters, 390 glyph names, read 2026-12-14 12:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -444,27 +444,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[1463]="Incanter's Ward",
-	[11958]="Cold Snap",
-	[12043]="Presence of Mind",
-	[44457]="Living Bomb",
-	[45529]="Blood Tap",
-	[48743]="Death Pact",
-	[49039]="Lichborne",
-	[50041]="Chilblains",
 	[79008]="Elusiveness",
-	[108170]="Roiling Blood",
-	[108194]="Asphyxiate",
-	[108201]="Desecrated Ground",
 	[108208]="Subterfuge",
 	[108210]="Nerve Strike",
 	[108212]="Burst of Speed",
 	[108215]="Paralytic Poison",
 	[108216]="Dirty Tricks",
-	[113724]="Ring of Frost",
-	[119975]="Conversion",
 	[137619]="Marked for Death",
-	[140468]="Flameglow",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
