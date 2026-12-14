@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5376 characters, read 2026-12-14 02:00 PM.
+-- Region eu, 5376 characters, read 2026-12-14 03:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1284,6 +1284,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["exzessivqt-everlook"]=11,
 	["eyeceecold-hoptallus"]=10,
 	["eÿlin-mirage-raceway"]=11,
+	["eyz-shekzeer"]=11,
 	["ezkill-shekzeer"]=10,
 	["ezkiz-shekzeer"]=11,
 	["eztra-mirage-raceway"]=41,
@@ -6450,7 +6451,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["exzessivqt-everlook"]=2,
 	["eyeceecold-hoptallus"]=8,
 	["eÿlin-mirage-raceway"]=9,
-	["eyz-shekzeer"]=0,
+	["eyz-shekzeer"]=2,
 	["ezkill-shekzeer"]=26,
 	["ezkiz-shekzeer"]=2,
 	["eztra-mirage-raceway"]=26,
@@ -9131,7 +9132,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ßázy-shekzeer"]=4,
 	["sscarlet-shekzeer"]=22,
 	["ßeast-garalon"]=14,
-	["ßenimãru-shekzeer"]=11,
+	["ßenimãru-shekzeer"]=3,
 	["ßißløl-shekzeer"]=2,
 	["ßlickxy-shekzeer"]=3,
 	["ßlinkd-shekzeer"]=2,

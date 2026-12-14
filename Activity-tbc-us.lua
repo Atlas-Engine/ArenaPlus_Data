@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797274713,
-	builtText = "2026-12-14 01:58 PM",
+	built = 1797278313,
+	builtText = "2026-12-14 02:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,29 +31,25 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Quirkydomes|dreamscythe"] = { 2, 4, 6, 638 },
-			["Ryanin|dreamscythe"] = { 4, 2, -5, 677 },
-			["Grazmelkan|dreamscythe"] = { 1, 2, -3, 711 },
-			["Xczv|dreamscythe"] = { 2, 1, 2, 711 },
-			["Triylz|nightslayer"] = { 0, 1, -22, 711 },
+			["Quirkydomes|dreamscythe"] = { 1, 2, 4, 698 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 21, 20, -18, 711 },
-			["Quirkydomes|dreamscythe"] = { 13, 20, -60, 638 },
-			["Ryanin|dreamscythe"] = { 19, 10, 20, 677 },
-			["Gzlol|dreamscythe"] = { 15, 8, 27, 891 },
-			["Dillytree|dreamscythe"] = { 8, 5, 15, 949 },
-			["Notwzbx|dreamscythe"] = { 8, 5, 8, 891 },
-			["Peacemanx|nightslayer"] = { 7, 3, -57, 897 },
-			["Rmbrain|nightslayer"] = { 7, 3, -29, 891 },
-			["Willinek|nightslayer"] = { 7, 3, 33, 1071 },
-			["Spicyarmpits|dreamscythe"] = { 6, 3, 8, 1082 },
-			["Wzbx|dreamscythe"] = { 6, 3, 40, 1071 },
-			["Doobmaxtwo|nightslayer"] = { 2, 1, -16, 885 },
-			["Triylz|nightslayer"] = { 2, 1, -18, 711 },
-			["Xczv|dreamscythe"] = { 2, 1, 2, 711 },
+			["Grazmelkan|dreamscythe"] = { 21, 20, -18, 771 },
+			["Quirkydomes|dreamscythe"] = { 13, 20, -60, 698 },
+			["Ryanin|dreamscythe"] = { 19, 10, 20, 737 },
+			["Gzlol|dreamscythe"] = { 15, 8, 27, 951 },
+			["Dillytree|dreamscythe"] = { 8, 5, 15, 1009 },
+			["Notwzbx|dreamscythe"] = { 8, 5, 8, 951 },
+			["Peacemanx|nightslayer"] = { 7, 3, -57, 957 },
+			["Rmbrain|nightslayer"] = { 7, 3, -29, 951 },
+			["Willinek|nightslayer"] = { 7, 3, 33, 1131 },
+			["Spicyarmpits|dreamscythe"] = { 6, 3, 8, 1142 },
+			["Wzbx|dreamscythe"] = { 6, 3, 40, 1131 },
+			["Doobmaxtwo|nightslayer"] = { 2, 1, -16, 945 },
+			["Triylz|nightslayer"] = { 2, 1, -18, 771 },
+			["Xczv|dreamscythe"] = { 2, 1, 2, 771 },
 		},
 	},
 }
