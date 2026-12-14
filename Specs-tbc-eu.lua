@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9613 characters, read 2026-12-13 07:54 PM.
+-- Region tbc-eu, 9613 characters, read 2026-12-13 08:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -559,6 +559,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["baboonlordx-spineshatter"]=20,
 	["babrigaa-spineshatter"]=51,
 	["babyblues-spineshatter"]=51,
+	["babydoggy-spineshatter"]=50,
 	["babyshaq-spineshatter"]=60,
 	["babzpriest-spineshatter"]=50,
 	["bàckbone-spineshatter"]=50,
@@ -10060,7 +10061,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["baboonlordx-spineshatter"]=5,
 	["babrigaa-spineshatter"]=2,
 	["babyblues-spineshatter"]=3,
-	["babydoggy-spineshatter"]=0,
+	["babydoggy-spineshatter"]=3,
 	["babyshaq-spineshatter"]=1,
 	["babzpriest-spineshatter"]=2,
 	["bàckbone-spineshatter"]=2,
@@ -14817,7 +14818,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["mithís-spineshatter"]=3,
 	["mitiati-thunderstrike"]=1,
 	["mitsa-thunderstrike"]=11,
-	["mixidermixer-spineshatter"]=19,
+	["mixidermixer-spineshatter"]=3,
 	["mixt-spineshatter"]=3,
 	["miyabix-spineshatter"]=25,
 	["miyazakibeef-spineshatter"]=1,

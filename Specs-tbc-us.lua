@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9355 characters, read 2026-12-13 07:58 PM.
+-- Region tbc-us, 9354 characters, read 2026-12-13 08:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3239,7 +3239,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["gravezy-nightslayer"]=51,
 	["graymayne-dreamscythe"]=10,
 	["graypaws-nightslayer"]=61,
-	["grazmelkan-dreamscythe"]=20,
 	["greasemastrx-nightslayer"]=111,
 	["greaseratx-nightslayer"]=11,
 	["greebz-dreamscythe"]=30,
@@ -8238,6 +8237,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["tpod-nightslayer"]=11,
 	["tqz-nightslayer"]=71,
 	["trackpad-nightslayer"]=100,
+	["tradejoe-dreamscythe"]=11,
 	["trakz-nightslayer"]=50,
 	["travs-nightslayer"]=50,
 	["travsham-nightslayer"]=20,
@@ -12520,7 +12520,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["gravezy-nightslayer"]=1,
 	["graymayne-dreamscythe"]=18,
 	["graypaws-nightslayer"]=7,
-	["grazmelkan-dreamscythe"]=10,
 	["greasemastrx-nightslayer"]=10,
 	["greaseratx-nightslayer"]=1,
 	["greebz-dreamscythe"]=2,
@@ -16141,7 +16140,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["rxx-nightslayer"]=2,
 	["rxxa-nightslayer"]=0,
 	["rxxd-nightslayer"]=18,
-	["ryanin-dreamscythe"]=7,
+	["ryanin-dreamscythe"]=22,
 	["ryderwear-nightslayer"]=12,
 	["rykara-dreamscythe"]=7,
 	["rykaru-nightslayer"]=5,
@@ -17577,7 +17576,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["tpod-nightslayer"]=5,
 	["tqz-nightslayer"]=4,
 	["trackpad-nightslayer"]=11,
-	["tradejoe-dreamscythe"]=0,
+	["tradejoe-dreamscythe"]=5,
 	["trakz-nightslayer"]=5,
 	["travs-nightslayer"]=14,
 	["travsham-nightslayer"]=24,
