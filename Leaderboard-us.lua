@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-14 08:59 AM.
+-- Region us, season 14, read 2026-12-14 09:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,9 +35,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-14 08:59 AM",
-	checkedEpoch = 1797256768,
-	snapshot = "2026-12-14 11:23",
+	checked = "2026-12-14 09:59 AM",
+	checkedEpoch = 1797260368,
+	snapshot = "2026-12-14 14:23",
 
 	[1] = {  -- 2v2, 5000 places, down to rating 1133 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
@@ -903,7 +903,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=861, name="Anariita", realm="nazgrim", rating=2157, won=1116, lost=1258, faction="HORDE", mr=2159, dr=0, dk=0 },
 		{ rank=861, name="Ar", realm="pagle", rating=2157, won=306, lost=303, faction="HORDE", dr=0, dk=0 },
 		{ rank=861, name="Daddichill", realm="raden", rating=2157, won=148, lost=143, faction="ALLIANCE", mr=2184, dr=0, dk=0 },
-		{ rank=861, name="Skeletonzx", realm="galakras", rating=2157, won=121, lost=61, faction="ALLIANCE", mr=2207, dr=-48, dk=163 },
+		{ rank=861, name="Skeletonzx", realm="galakras", rating=2157, won=122, lost=61, faction="ALLIANCE", mr=2207, dr=-48, dk=163 },
 		{ rank=865, name="Devzo", realm="pagle", rating=2156, won=138, lost=137, faction="HORDE", mr=2205, dr=0, dk=1 },
 		{ rank=865, name="Flexismx", realm="pagle", rating=2156, won=225, lost=226, faction="HORDE", mr=2171, dr=-7, dk=25 },
 		{ rank=865, name="Keekster", realm="pagle", rating=2156, won=105, lost=83, faction="ALLIANCE", dr=0, dk=1 },
