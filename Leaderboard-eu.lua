@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-14 11:00 AM.
+-- Region eu, season 14, read 2026-12-14 12:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-14 11:00 AM",
-	checkedEpoch = 1797264007,
+	checked = "2026-12-14 12:00 PM",
+	checkedEpoch = 1797267609,
 	snapshot = "2026-12-14 14:13",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -286,7 +286,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=245, name="Expanse", realm="shekzeer", rating=2479, won=124, lost=95, faction="HORDE", mr=2511, dr=0, dk=3 },
 		{ rank=245, name="Rakå", realm="shekzeer", rating=2479, won=81, lost=62, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=245, name="Shockpowerr", realm="shekzeer", rating=2479, won=82, lost=57, faction="ALLIANCE", mr=2487, dr=0, dk=3 },
-		{ rank=248, name="Brazqrx", realm="shekzeer", rating=2476, won=524, lost=521, faction="ALLIANCE", mr=2523, dr=45, dk=-49 },
+		{ rank=248, name="Brazqrx", realm="shekzeer", rating=2476, won=527, lost=522, faction="ALLIANCE", mr=2523, dr=45, dk=-49 },
 		{ rank=249, name="Ngmi", realm="shekzeer", rating=2473, won=171, lost=148, faction="HORDE", mr=2515, dr=0, dk=3 },
 		{ rank=249, name="Pðiððy", realm="shekzeer", rating=2473, won=214, lost=169, faction="ALLIANCE", mr=2487, dr=0, dk=3 },
 		{ rank=249, name="Plåýßøt", realm="shekzeer", rating=2473, won=179, lost=164, faction="HORDE", mr=2515, dr=0, dk=3 },
@@ -435,18 +435,18 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=394, name="Samvpz", realm="shekzeer", rating=2377, won=122, lost=91, faction="ALLIANCE", mr=2438, dr=0, dk=-1 },
 		{ rank=394, name="Snøwy", realm="shekzeer", rating=2377, won=158, lost=128, faction="ALLIANCE", mr=2438, dr=0, dk=-1 },
 		{ rank=396, name="Barilas", realm="norushen", rating=2373, won=196, lost=185, faction="HORDE", mr=2386, dr=0, dk=-1 },
-		{ rank=396, name="Marlk", realm="shekzeer", rating=2373, won=231, lost=184, faction="ALLIANCE", mr=2476, dr=-24, dk=36 },
-		{ rank=398, name="Sugarbear", realm="shekzeer", rating=2372, won=59, lost=24, faction="ALLIANCE", mr=2399, dr=0, dk=0 },
-		{ rank=399, name="Mmarkan", realm="shekzeer", rating=2371, won=66, lost=35, faction="ALLIANCE", mr=2381, dr=0, dk=0 },
-		{ rank=399, name="Soveryx", realm="shekzeer", rating=2371, won=57, lost=45, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=399, name="Мбис", realm="flamegor", rating=2371, won=145, lost=139, faction="HORDE", dr=0, dk=0 },
-		{ rank=402, name="Haori", realm="shekzeer", rating=2369, won=289, lost=269, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=403, name="Kwende", realm="shekzeer", rating=2368, won=114, lost=18, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=403, name="Verlisham", realm="shekzeer", rating=2368, won=126, lost=52, faction="ALLIANCE", mr=2375, dr=0, dk=0 },
-		{ rank=403, name="Zabir", realm="everlook", rating=2368, won=174, lost=151, faction="ALLIANCE", mr=2413, dr=-28, dk=42 },
-		{ rank=406, name="Yezze", realm="garalon", rating=2367, won=508, lost=392, faction="HORDE", mr=2442, dr=0, dk=1 },
-		{ rank=407, name="Keydanus", realm="ook-ook", rating=2366, won=288, lost=274, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=407, name="Кяото", realm="flamegor", rating=2366, won=88, lost=58, faction="ALLIANCE", mr=2399, dr=0, dk=1 },
+		{ rank=397, name="Sugarbear", realm="shekzeer", rating=2372, won=59, lost=24, faction="ALLIANCE", mr=2399, dr=0, dk=-1 },
+		{ rank=398, name="Mmarkan", realm="shekzeer", rating=2371, won=66, lost=35, faction="ALLIANCE", mr=2381, dr=0, dk=-1 },
+		{ rank=398, name="Soveryx", realm="shekzeer", rating=2371, won=57, lost=45, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=398, name="Мбис", realm="flamegor", rating=2371, won=145, lost=139, faction="HORDE", dr=0, dk=-1 },
+		{ rank=401, name="Haori", realm="shekzeer", rating=2369, won=289, lost=269, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=402, name="Kwende", realm="shekzeer", rating=2368, won=114, lost=18, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=402, name="Verlisham", realm="shekzeer", rating=2368, won=126, lost=52, faction="ALLIANCE", mr=2375, dr=0, dk=-1 },
+		{ rank=402, name="Zabir", realm="everlook", rating=2368, won=174, lost=151, faction="ALLIANCE", mr=2413, dr=-28, dk=41 },
+		{ rank=405, name="Yezze", realm="garalon", rating=2367, won=508, lost=392, faction="HORDE", mr=2442, dr=0, dk=0 },
+		{ rank=406, name="Keydanus", realm="ook-ook", rating=2366, won=288, lost=274, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=406, name="Marlk", realm="shekzeer", rating=2366, won=232, lost=185, faction="ALLIANCE", mr=2476, dr=-31, dk=46 },
+		{ rank=406, name="Кяото", realm="flamegor", rating=2366, won=88, lost=58, faction="ALLIANCE", mr=2399, dr=0, dk=0 },
 		{ rank=409, name="Faelivryn", realm="ook-ook", rating=2365, won=205, lost=171, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=409, name="Janegrey", realm="shekzeer", rating=2365, won=71, lost=50, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=409, name="Xpa", realm="everlook", rating=2365, won=196, lost=149, faction="ALLIANCE", mr=2513, dr=0, dk=1 },
