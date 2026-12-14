@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9354 characters, read 2026-12-13 10:58 PM.
+-- Region tbc-us, 9355 characters, read 2026-12-13 11:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3239,6 +3239,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["gravezy-nightslayer"]=51,
 	["graymayne-dreamscythe"]=10,
 	["graypaws-nightslayer"]=61,
+	["grazmelkan-dreamscythe"]=20,
 	["greasemastrx-nightslayer"]=111,
 	["greaseratx-nightslayer"]=11,
 	["greebz-dreamscythe"]=30,
@@ -3529,7 +3530,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["hiskillftw-nightslayer"]=101,
 	["hissho-nightslayer"]=70,
 	["hitandrun-nightslayer"]=20,
-	["hitchy-nightslayer"]=20,
 	["hitchz-nightslayer"]=50,
 	["hitmasterx-nightslayer"]=41,
 	["hitmønchan-dreamscythe"]=11,
@@ -11390,7 +11390,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["doobai-nightslayer"]=7,
 	["doobmax-nightslayer"]=5,
 	["doobmaxduro-nightslayer"]=2,
-	["doobmaxtwo-nightslayer"]=8,
+	["doobmaxtwo-nightslayer"]=5,
 	["doodiez-nightslayer"]=14,
 	["doodlysquat-nightslayer"]=22,
 	["doodwar-dreamscythe"]=2,
@@ -12520,6 +12520,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["gravezy-nightslayer"]=1,
 	["graymayne-dreamscythe"]=18,
 	["graypaws-nightslayer"]=7,
+	["grazmelkan-dreamscythe"]=10,
 	["greasemastrx-nightslayer"]=10,
 	["greaseratx-nightslayer"]=1,
 	["greebz-dreamscythe"]=2,
@@ -12814,7 +12815,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["hiskillftw-nightslayer"]=1,
 	["hissho-nightslayer"]=4,
 	["hitandrun-nightslayer"]=15,
-	["hitchy-nightslayer"]=5,
+	["hitchy-nightslayer"]=0,
 	["hitchz-nightslayer"]=8,
 	["hitmasterx-nightslayer"]=7,
 	["hitmønchan-dreamscythe"]=2,
