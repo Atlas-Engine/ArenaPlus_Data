@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region tbc-eu, 355 characters, 0 glyph names, read 2026-12-14 05:20 AM.
+-- Region tbc-eu, 355 characters, 0 glyph names, read 2026-12-14 06:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -57,7 +57,6 @@ ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 for id, name in pairs({
 	[12296]="Anger Management",
 	[12302]="Improved Taunt",
-	[12312]="Improved Shield Wall",
 	[12664]="Improved Heroic Strike",
 	[12666]="Improved Thunder Clap",
 	[12727]="Shield Specialization",
@@ -88,7 +87,6 @@ ns.TALENT_OF_SPELL = ns.TALENT_OF_SPELL or {}
 for spell, talent in pairs({
 	[12296]=137,
 	[12302]=143,
-	[12312]=150,
 	[12664]=124,
 	[12666]=128,
 	[12727]=1601,
@@ -126,7 +124,6 @@ for talent, rank in pairs({
 	[145]=1,
 	[146]=3,
 	[148]=1,
-	[150]=1,
 	[152]=1,
 	[153]=1,
 	[157]=3,
