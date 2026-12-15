@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9356 characters, read 2026-12-14 11:58 PM.
+-- Region tbc-us, 9356 characters, read 2026-12-15 12:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -12723,7 +12723,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["healobot-nightslayer"]=7,
 	["healqaida-nightslayer"]=1,
 	["healteamsix-nightslayer"]=1,
-	["healtheory-dreamscythe"]=14,
+	["healtheory-dreamscythe"]=1,
 	["healthls-nightslayer"]=11,
 	["healthz-nightslayer"]=1,
 	["heartwork-nightslayer"]=4,
@@ -14185,7 +14185,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["magekingx-nightslayer"]=6,
 	["mageperson-nightslayer"]=0,
 	["magicalbean-dreamscythe"]=10,
-	["magicb-dreamscythe"]=6,
+	["magicb-dreamscythe"]=4,
 	["magicborc-nightslayer"]=19,
 	["magicthoap-nightslayer"]=6,
 	["magnilol-nightslayer"]=1,
@@ -18158,7 +18158,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["willu-nightslayer"]=18,
 	["windfurrys-nightslayer"]=19,
 	["windfuryo-nightslayer"]=19,
-	["windprocs-dreamscythe"]=24,
+	["windprocs-dreamscythe"]=19,
 	["windsofsht-nightslayer"]=10,
 	["wingp-nightslayer"]=1,
 	["winnebango-nightslayer"]=10,

@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5200 characters, read 2026-12-14 11:59 PM.
+-- Region us, 5201 characters, read 2026-12-15 12:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -210,6 +210,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["ancient-raden"]=41,
 	["andreiaa-pagle"]=11,
 	["anêl-pagle"]=50,
+	["angrycubanx-raden"]=11,
 	["anielynnai-pagle"]=11,
 	["anihalator-pagle"]=10,
 	["anikdote-raden"]=11,
@@ -2917,7 +2918,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["mommygirl-pagle"]=51,
 	["momrelax-raden"]=10,
 	["monclerr-nazgrim"]=11,
-	["mondozen-raden"]=11,
+	["mondozen-raden"]=41,
 	["moneymay-pagle"]=50,
 	["moniboo-pagle"]=41,
 	["monjeqt-raden"]=11,
@@ -5143,6 +5144,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ancient-raden"]=9,
 	["andreiaa-pagle"]=6,
 	["anêl-pagle"]=21,
+	["angrycubanx-raden"]=2,
 	["anielynnai-pagle"]=2,
 	["anihalator-pagle"]=6,
 	["anikdote-raden"]=16,
@@ -8397,7 +8399,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["oxzi-pagle"]=1,
 	["oy-pagle"]=1,
 	["oyo-pagle"]=1,
-	["pablosanchez-raden"]=21,
+	["pablosanchez-raden"]=9,
 	["paegar-raden"]=16,
 	["paeszera-nazgrim"]=7,
 	["pagbstabbin-galakras"]=34,
