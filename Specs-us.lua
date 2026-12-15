@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-15 10:59 AM.
+-- Region us, 5201 characters, read 2026-12-15 11:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -793,6 +793,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["chiokeme-arugal-au"]=41,
 	["chitheline-raden"]=11,
 	["choé-pagle"]=11,
+	["chonkars-raden"]=10,
 	["choosen-pagle"]=10,
 	["chorizero-immerseus"]=10,
 	["chørizerø-immerseus"]=10,
@@ -5763,7 +5764,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["chiokeme-arugal-au"]=4,
 	["chitheline-raden"]=2,
 	["choé-pagle"]=1,
-	["chonkars-raden"]=0,
+	["chonkars-raden"]=7,
 	["choosen-pagle"]=10,
 	["chorizero-immerseus"]=16,
 	["chørizerø-immerseus"]=10,
