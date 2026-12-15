@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9355 characters, read 2026-12-14 10:58 PM.
+-- Region tbc-us, 9356 characters, read 2026-12-14 11:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1388,7 +1388,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["chikeeta-nightslayer"]=71,
 	["chilibean-nightslayer"]=61,
 	["chilibolt-dreamscythe"]=81,
-	["chillfam-nightslayer"]=71,
 	["chillmom-nightslayer"]=71,
 	["chimechanga-nightslayer"]=30,
 	["chimmilust-nightslayer"]=20,
@@ -5847,6 +5846,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["opizza-nightslayer"]=111,
 	["opnis-nightslayer"]=11,
 	["opoqoxopoqo-nightslayer"]=60,
+	["oppose-nightslayer"]=10,
 	["oppspotta-nightslayer"]=71,
 	["oraciondr-nightslayer"]=40,
 	["orack-nightslayer"]=10,
@@ -9220,6 +9220,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["zns-nightslayer"]=70,
 	["znug-nightslayer"]=111,
 	["zocho-nightslayer"]=20,
+	["zofì-nightslayer"]=41,
 	["zoghunter-nightslayer"]=11,
 	["zoinksx-nightslayer"]=31,
 	["zoltun-nightslayer"]=50,
@@ -10641,7 +10642,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["chikeeta-nightslayer"]=18,
 	["chilibean-nightslayer"]=7,
 	["chilibolt-dreamscythe"]=4,
-	["chillfam-nightslayer"]=6,
 	["chillmom-nightslayer"]=4,
 	["chimechanga-nightslayer"]=14,
 	["chimmilust-nightslayer"]=19,
@@ -10805,7 +10805,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["coldster-nightslayer"]=4,
 	["coleoptero-nightslayer"]=17,
 	["colienqt-nightslayer"]=20,
-	["colinnx-nightslayer"]=20,
+	["colinnx-nightslayer"]=2,
 	["colombiangg-nightslayer"]=23,
 	["colombianrat-nightslayer"]=8,
 	["colony-nightslayer"]=12,
@@ -12723,7 +12723,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["healobot-nightslayer"]=7,
 	["healqaida-nightslayer"]=1,
 	["healteamsix-nightslayer"]=1,
-	["healtheory-dreamscythe"]=1,
+	["healtheory-dreamscythe"]=14,
 	["healthls-nightslayer"]=11,
 	["healthz-nightslayer"]=1,
 	["heartwork-nightslayer"]=4,
@@ -15162,6 +15162,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["opizza-nightslayer"]=15,
 	["opnis-nightslayer"]=5,
 	["opoqoxopoqo-nightslayer"]=7,
+	["oppose-nightslayer"]=2,
 	["oppspotta-nightslayer"]=2,
 	["oraciondr-nightslayer"]=3,
 	["orack-nightslayer"]=5,
@@ -18157,7 +18158,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["willu-nightslayer"]=18,
 	["windfurrys-nightslayer"]=19,
 	["windfuryo-nightslayer"]=19,
-	["windprocs-dreamscythe"]=19,
+	["windprocs-dreamscythe"]=24,
 	["windsofsht-nightslayer"]=10,
 	["wingp-nightslayer"]=1,
 	["winnebango-nightslayer"]=10,
@@ -18580,6 +18581,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["zns-nightslayer"]=18,
 	["znug-nightslayer"]=19,
 	["zocho-nightslayer"]=18,
+	["zofì-nightslayer"]=3,
 	["zoghunter-nightslayer"]=4,
 	["zoinksx-nightslayer"]=9,
 	["zoltun-nightslayer"]=1,

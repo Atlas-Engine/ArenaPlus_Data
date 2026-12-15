@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5200 characters, read 2026-12-14 10:59 PM.
+-- Region us, 5200 characters, read 2026-12-14 11:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2861,6 +2861,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["mikejan-raden"]=10,
 	["mikemonks-pagle"]=100,
 	["mikesangry-pagle"]=10,
+	["miku-galakras"]=101,
 	["milkwrecker-pagle"]=40,
 	["mindfckd-raden"]=41,
 	["míndless-raden"]=41,
@@ -7771,7 +7772,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["madvillainx-pagle"]=22,
 	["mærshall-raden"]=7,
 	["mag-raden"]=7,
-	["magdalenia-pagle"]=16,
+	["magdalenia-pagle"]=2,
 	["mageblackrat-pagle"]=1,
 	["magegaje-pagle"]=1,
 	["magemagehair-pagle"]=1,
@@ -7936,7 +7937,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["mikejan-raden"]=16,
 	["mikemonks-pagle"]=4,
 	["mikesangry-pagle"]=7,
-	["miku-galakras"]=0,
+	["miku-galakras"]=16,
 	["milkwrecker-pagle"]=34,
 	["mimö-raden"]=0,
 	["mindcontrols-galakras"]=0,
@@ -8396,7 +8397,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["oxzi-pagle"]=1,
 	["oy-pagle"]=1,
 	["oyo-pagle"]=1,
-	["pablosanchez-raden"]=9,
+	["pablosanchez-raden"]=21,
 	["paegar-raden"]=16,
 	["paeszera-nazgrim"]=7,
 	["pagbstabbin-galakras"]=34,
