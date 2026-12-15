@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-15 12:59 AM.
+-- Region us, 5201 characters, read 2026-12-15 01:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2554,7 +2554,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["leticiaa-pagle"]=111,
 	["letmechoff-pagle"]=11,
 	["levai-pagle"]=11,
-	["lëviatan-raden"]=10,
 	["levixo-pagle"]=111,
 	["lëvvi-raden"]=10,
 	["lewmonge-raden"]=10,
@@ -3691,7 +3690,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["ròach-galakras"]=21,
 	["roach-raden"]=41,
 	["roaçh-raden"]=30,
-	["røach-raden"]=10,
+	["røach-raden"]=11,
 	["roaches-raden"]=250,
 	["roasted-raden"]=11,
 	["robast-raden"]=10,
@@ -7617,7 +7616,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["letmetrap-pagle"]=0,
 	["letmetrapx-raden"]=0,
 	["levai-pagle"]=3,
-	["lëviatan-raden"]=7,
+	["lëviatan-raden"]=0,
 	["levixo-pagle"]=25,
 	["lëvvi-raden"]=3,
 	["lewmonge-raden"]=10,
@@ -8184,7 +8183,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nevergiveupx-raden"]=22,
 	["nevreth-pagle"]=3,
 	["nevye-raden"]=1,
-	["nf-raden"]=17,
+	["nf-raden"]=12,
 	["ngmi-pagle"]=1,
 	["nguyen-raden"]=5,
 	["nhaerk-raden"]=9,
