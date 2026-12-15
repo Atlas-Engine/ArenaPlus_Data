@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-15 04:59 PM.
+-- Region us, season 14, read 2026-12-15 05:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-15 04:59 PM",
-	checkedEpoch = 1797371968,
+	checked = "2026-12-15 05:59 PM",
+	checkedEpoch = 1797375573,
 	snapshot = "2026-12-15 21:14",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1133 -- the API stops here, short of the cutoff
@@ -1430,13 +1430,13 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=1388, name="Charruesal", realm="raden", rating=2020, won=53, lost=75, faction="ALLIANCE", mr=2023, dr=0, dk=8 },
 		{ rank=1388, name="Datittycuz", realm="galakras", rating=2020, won=104, lost=92, faction="HORDE", mr=2038, dr=0, dk=8 },
 		{ rank=1388, name="Kozzonaxx", realm="raden", rating=2020, won=99, lost=102, faction="ALLIANCE", dr=0, dk=8 },
-		{ rank=1388, name="Leddyx", realm="pagle", rating=2020, won=110, lost=104, faction="HORDE", mr=2138, dr=26, dk=-167 },
 		{ rank=1388, name="Mistwalk", realm="pagle", rating=2020, won=46, lost=40, faction="ALLIANCE", dr=0, dk=8 },
 		{ rank=1388, name="Nolotion", realm="raden", rating=2020, won=59, lost=51, faction="ALLIANCE", dr=0, dk=8 },
 		{ rank=1388, name="Steezy", realm="raden", rating=2020, won=119, lost=131, faction="ALLIANCE", mr=2044, dr=0, dk=8 },
-		{ rank=1395, name="Brainlag", realm="raden", rating=2019, won=89, lost=77, faction="ALLIANCE", dr=0, dk=9 },
-		{ rank=1395, name="Henriettexo", realm="raden", rating=2019, won=47, lost=50, faction="ALLIANCE", dr=0, dk=9 },
-		{ rank=1395, name="Slawbunnies", realm="galakras", rating=2019, won=148, lost=141, faction="HORDE", dr=0, dk=9 },
+		{ rank=1394, name="Brainlag", realm="raden", rating=2019, won=89, lost=77, faction="ALLIANCE", dr=0, dk=8 },
+		{ rank=1394, name="Henriettexo", realm="raden", rating=2019, won=47, lost=50, faction="ALLIANCE", dr=0, dk=8 },
+		{ rank=1394, name="Leddyx", realm="pagle", rating=2019, won=110, lost=105, faction="HORDE", mr=2138, dr=25, dk=-161 },
+		{ rank=1394, name="Slawbunnies", realm="galakras", rating=2019, won=148, lost=141, faction="HORDE", dr=0, dk=8 },
 		{ rank=1398, name="Electrikal", realm="lei-shen", rating=2018, won=81, lost=70, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=1398, name="Erifnothgin", realm="raden", rating=2018, won=51, lost=48, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=1398, name="Fightcancer", realm="pagle", rating=2018, won=109, lost=90, faction="ALLIANCE", dr=0, dk=9 },
@@ -1616,11 +1616,11 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=1570, name="Iambackbby", realm="raden", rating=1993, won=64, lost=49, faction="ALLIANCE", mr=2003, dr=0, dk=8 },
 		{ rank=1570, name="Kaela", realm="pagle", rating=1993, won=100, lost=79, faction="ALLIANCE", mr=2002, dr=0, dk=8 },
 		{ rank=1576, name="Buubookittyf", realm="pagle", rating=1992, won=91, lost=81, faction="ALLIANCE", mr=2015, dr=0, dk=8 },
-		{ rank=1576, name="Ganggangg", realm="immerseus", rating=1992, won=312, lost=399, faction="HORDE", mr=2054, dr=28, dk=-127 },
 		{ rank=1576, name="Imphamous", realm="pagle", rating=1992, won=120, lost=112, faction="ALLIANCE", dr=0, dk=8 },
-		{ rank=1579, name="Carnilumen", realm="pagle", rating=1991, won=156, lost=170, faction="ALLIANCE", mr=2015, dr=32, dk=-144 },
-		{ rank=1579, name="Catpack", realm="raden", rating=1991, won=116, lost=152, faction="ALLIANCE", dr=0, dk=9 },
-		{ rank=1579, name="Elfahunter", realm="raden", rating=1991, won=81, lost=81, faction="ALLIANCE", dr=0, dk=9 },
+		{ rank=1578, name="Carnilumen", realm="pagle", rating=1991, won=156, lost=170, faction="ALLIANCE", mr=2015, dr=32, dk=-145 },
+		{ rank=1578, name="Catpack", realm="raden", rating=1991, won=116, lost=152, faction="ALLIANCE", dr=0, dk=8 },
+		{ rank=1578, name="Elfahunter", realm="raden", rating=1991, won=81, lost=81, faction="ALLIANCE", dr=0, dk=8 },
+		{ rank=1578, name="Ganggangg", realm="immerseus", rating=1991, won=312, lost=400, faction="HORDE", mr=2054, dr=27, dk=-125 },
 		{ rank=1582, name="Battleground", realm="pagle", rating=1990, won=61, lost=54, faction="HORDE", dr=0, dk=10 },
 		{ rank=1582, name="Iboptanks", realm="nazgrim", rating=1990, won=137, lost=106, faction="HORDE", dr=0, dk=10 },
 		{ rank=1584, name="Æcy", realm="raden", rating=1989, won=44, lost=26, faction="ALLIANCE", dr=0, dk=10 },
