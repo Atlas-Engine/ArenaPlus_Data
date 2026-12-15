@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9356 characters, read 2026-12-15 01:58 AM.
+-- Region tbc-us, 9357 characters, read 2026-12-15 02:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7931,6 +7931,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["tansham-nightslayer"]=21,
 	["tantore-nightslayer"]=61,
 	["taosenai-nightslayer"]=11,
+	["tapitgapit-dreamscythe"]=30,
 	["tardborne-nightslayer"]=50,
 	["tardtamer-nightslayer"]=11,
 	["tariest-nightslayer"]=30,
@@ -11765,7 +11766,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["ereek-nightslayer"]=14,
 	["erektrichard-nightslayer"]=19,
 	["erenx-nightslayer"]=15,
-	["erestala-dreamscythe"]=3,
+	["erestala-dreamscythe"]=7,
 	["ericat-dreamscythe"]=11,
 	["ericonehive-dreamscythe"]=25,
 	["ericslock-nightslayer"]=16,
@@ -17268,6 +17269,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["tansham-nightslayer"]=19,
 	["tantore-nightslayer"]=7,
 	["taosenai-nightslayer"]=1,
+	["tapitgapit-dreamscythe"]=12,
 	["tardborne-nightslayer"]=6,
 	["tardtamer-nightslayer"]=25,
 	["tariest-nightslayer"]=1,
