@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-15 08:59 AM.
+-- Region us, season 14, read 2026-12-15 09:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,9 +35,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-15 08:59 AM",
-	checkedEpoch = 1797343168,
-	snapshot = "2026-12-15 11:23",
+	checked = "2026-12-15 09:59 AM",
+	checkedEpoch = 1797346769,
+	snapshot = "2026-12-15 14:23",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1133 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
@@ -4671,7 +4671,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=4623, name="Nephyros", realm="pagle", rating=1604, won=41, lost=40, faction="HORDE", dr=0, dk=3 },
 		{ rank=4623, name="Nikkah", realm="lei-shen", rating=1604, won=21, lost=24, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=4623, name="Polilla", realm="pagle", rating=1604, won=48, lost=48, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=4623, name="Pzychoze", realm="lei-shen", rating=1604, won=21, lost=78, faction="ALLIANCE", mr=1712 },
+		{ rank=4623, name="Pzychoze", realm="lei-shen", rating=1604, won=21, lost=80, faction="ALLIANCE", mr=1712 },
 		{ rank=4623, name="Shivakali", realm="galakras", rating=1604, won=23, lost=37, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=4623, name="Superstikkyy", realm="pagle", rating=1604, won=58, lost=71, faction="HORDE", dr=0, dk=3 },
 		{ rank=4623, name="Travisscottx", realm="nazgrim", rating=1604, won=57, lost=60, faction="HORDE", dr=0, dk=3 },
