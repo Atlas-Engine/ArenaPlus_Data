@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797400713,
-	builtText = "2026-12-16 12:58 AM",
+	built = 1797404312,
+	builtText = "2026-12-16 01:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -33,15 +33,13 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 12, 14, -42, 1374 },
-			["Quirkydomes|dreamscythe"] = { 11, 14, -36, 1371 },
-			["Gzlol|dreamscythe"] = { 14, 10, 20, 1371 },
-			["Cresyda|dreamscythe"] = { 7, 3, 78, 1371 },
-			["Erestala|dreamscythe"] = { 6, 4, 27, 1364 },
-			["Swackedx|dreamscythe"] = { 7, 3, -15, 1386 },
-			["Arpx|nightslayer"] = { 5, 0, 5, 1369 },
-			["Couchman|dreamscythe"] = { 3, 2, 16, 1429 },
-			["Palapapa|nightslayer"] = { 5, 0, 23, 1366 },
+			["Grazmelkan|dreamscythe"] = { 12, 14, -42, 1434 },
+			["Quirkydomes|dreamscythe"] = { 11, 14, -36, 1431 },
+			["Gzlol|dreamscythe"] = { 14, 10, 20, 1431 },
+			["Erestala|dreamscythe"] = { 6, 4, 27, 1424 },
+			["Cresyda|dreamscythe"] = { 7, 0, 78, 1431 },
+			["Arpx|nightslayer"] = { 5, 0, 5, 1428 },
+			["Palapapa|nightslayer"] = { 5, 0, 23, 1426 },
 		},
 	},
 }
