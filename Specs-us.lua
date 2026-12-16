@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5200 characters, read 2026-12-16 06:59 AM.
+-- Region us, 5201 characters, read 2026-12-16 07:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -890,6 +890,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["craniüm-pagle"]=20,
 	["crapbucket-raden"]=40,
 	["crapes-immerseus"]=61,
+	["crapes-pagle"]=61,
 	["crapes-raden"]=41,
 	["crashdavis-raden"]=220,
 	["crashhoutt-pagle"]=11,
@@ -5865,6 +5866,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["craniüm-pagle"]=7,
 	["crapbucket-raden"]=17,
 	["crapes-immerseus"]=12,
+	["crapes-pagle"]=12,
 	["crapes-raden"]=12,
 	["crashdavis-raden"]=23,
 	["crashhoutt-pagle"]=6,
@@ -6444,7 +6446,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["eyemkr-raden"]=22,
 	["eyep-pagle"]=1,
 	["eyesaa-pagle"]=3,
-	["ezfist-immerseus"]=10,
+	["ezfist-immerseus"]=4,
 	["eziø-raden"]=10,
 	["ezmode-nazgrim"]=0,
 	["ezmunk-galakras"]=27,
@@ -9476,7 +9478,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["takyto-nazgrim"]=16,
 	["talksíck-pagle"]=1,
 	["tamerac-raden"]=28,
-	["tamerak-raden"]=8,
+	["tamerak-raden"]=28,
 	["tamhee-immerseus"]=4,
 	["tammyjane-pagle"]=16,
 	["tamnar-immerseus"]=20,
