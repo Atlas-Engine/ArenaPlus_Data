@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9613 characters, read 2026-12-15 05:59 PM.
+-- Region tbc-eu, 9614 characters, read 2026-12-15 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -9341,6 +9341,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["yuwuxd-spineshatter"]=50,
 	["zaath-spineshatter"]=100,
 	["zäax-spineshatter"]=50,
+	["zabito-spineshatter"]=61,
 	["zafiel-thunderstrike"]=21,
 	["zajee-spineshatter"]=60,
 	["zal-spineshatter"]=21,
@@ -14879,7 +14880,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["monkymad-spineshatter"]=3,
 	["mønø-spineshatter"]=3,
 	["monstergodx-spineshatter"]=10,
-	["monstertilin-thunderstrike"]=13,
+	["monstertilin-thunderstrike"]=18,
 	["monstrchminé-spineshatter"]=3,
 	["montriel-spineshatter"]=2,
 	["montypmk-thunderstrike"]=2,
@@ -18957,6 +18958,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["zaak-spineshatter"]=0,
 	["zaath-spineshatter"]=7,
 	["zäax-spineshatter"]=17,
+	["zabito-spineshatter"]=1,
 	["zafiel-thunderstrike"]=25,
 	["zajee-spineshatter"]=1,
 	["zal-spineshatter"]=12,
