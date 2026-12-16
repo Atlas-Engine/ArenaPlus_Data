@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-16 08:54 AM.
+-- Region us, 5201 characters, read 2026-12-16 09:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3762,6 +3762,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["sadism-pagle"]=11,
 	["sadzilla-nazgrim"]=20,
 	["sagomage-pagle"]=11,
+	["sailbone-immerseus"]=61,
 	["saintarmor-pagle"]=101,
 	["saintblack-raden"]=10,
 	["saintdrinks-pagle"]=11,
@@ -8890,7 +8891,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["sadtragedy-raden"]=0,
 	["sadzilla-nazgrim"]=7,
 	["sagomage-pagle"]=31,
-	["sailbone-immerseus"]=0,
+	["sailbone-immerseus"]=6,
 	["sailing-immerseus"]=0,
 	["saintarmor-pagle"]=2,
 	["saintblack-raden"]=10,
@@ -10144,7 +10145,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["zendarko-arugal-au"]=4,
 	["zendïesel-raden"]=4,
 	["zenewenehoo-pagle"]=20,
-	["zengirl-raden"]=27,
+	["zengirl-raden"]=10,
 	["zeniitsu-pagle"]=7,
 	["zenithrax-pagle"]=26,
 	["zenmaxxing-pagle"]=10,
