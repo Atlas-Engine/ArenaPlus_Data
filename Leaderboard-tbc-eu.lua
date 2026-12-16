@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-15 09:59 PM.
+-- Region tbc-eu, season 3, read 2026-12-15 10:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-15 09:59 PM",
-	checkedEpoch = 1797389950,
+	checked = "2026-12-15 10:58 PM",
+	checkedEpoch = 1797393539,
 	snapshot = "2026-12-16 02:14",
 
 	[1] = {  -- 2v2, 5005 places, down to rating 1474 -- the API stops here, short of the cutoff
@@ -3733,6 +3733,7 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=3693, name="Anntón", realm="spineshatter", rating=1852, won=70, lost=53, faction="ALLIANCE", dr=0, dk=5 },
 		{ rank=3693, name="Bowood", realm="spineshatter", rating=1852, won=81, lost=77, faction="ALLIANCE", mr=2005, dr=0, dk=5 },
 		{ rank=3693, name="Broadwayx", realm="spineshatter", rating=1852, won=91, lost=73, faction="HORDE", mr=1881, dr=0, dk=5 },
+		{ rank=3693, name="Brubru", realm="spineshatter", rating=1852, won=413, lost=358, faction="HORDE", mr=2211, dr=18, dk=-276 },
 		{ rank=3693, name="Dyinglove", realm="spineshatter", rating=1852, won=74, lost=57, faction="HORDE", mr=1950, dr=0, dk=5 },
 		{ rank=3693, name="Flimman", realm="spineshatter", rating=1852, won=45, lost=38, faction="HORDE", dr=0, dk=5 },
 		{ rank=3693, name="Herine", realm="spineshatter", rating=1852, won=182, lost=176, faction="ALLIANCE", mr=1916, dr=0, dk=5 },
@@ -3749,13 +3750,12 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=3693, name="Tventix", realm="spineshatter", rating=1852, won=62, lost=56, faction="HORDE", dr=0, dk=5 },
 		{ rank=3693, name="Valák", realm="spineshatter", rating=1852, won=31, lost=10, faction="ALLIANCE", dr=0, dk=5 },
 		{ rank=3693, name="Vaporeta", realm="spineshatter", rating=1852, won=42, lost=36, faction="HORDE", dr=0, dk=5 },
-		{ rank=3713, name="Brubru", realm="spineshatter", rating=1851, won=412, lost=358, faction="HORDE", mr=2211, dr=17, dk=-256 },
-		{ rank=3713, name="Infectz", realm="spineshatter", rating=1851, won=69, lost=47, faction="HORDE", mr=1874, dr=0, dk=5 },
-		{ rank=3713, name="Isela", realm="spineshatter", rating=1851, won=169, lost=157, faction="HORDE", mr=1870, dr=0, dk=5 },
-		{ rank=3713, name="Megajohnson", realm="spineshatter", rating=1851, won=25, lost=19, faction="HORDE", dr=0, dk=5 },
-		{ rank=3713, name="Níghtý", realm="spineshatter", rating=1851, won=25, lost=19, faction="HORDE", dr=0, dk=5 },
-		{ rank=3713, name="Shativa", realm="spineshatter", rating=1851, won=141, lost=131, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=3713, name="Tounylol", realm="spineshatter", rating=1851, won=63, lost=54, faction="ALLIANCE", mr=1857, dr=0, dk=5 },
+		{ rank=3714, name="Infectz", realm="spineshatter", rating=1851, won=69, lost=47, faction="HORDE", mr=1874, dr=0, dk=6 },
+		{ rank=3714, name="Isela", realm="spineshatter", rating=1851, won=169, lost=157, faction="HORDE", mr=1870, dr=0, dk=6 },
+		{ rank=3714, name="Megajohnson", realm="spineshatter", rating=1851, won=25, lost=19, faction="HORDE", dr=0, dk=6 },
+		{ rank=3714, name="Níghtý", realm="spineshatter", rating=1851, won=25, lost=19, faction="HORDE", dr=0, dk=6 },
+		{ rank=3714, name="Shativa", realm="spineshatter", rating=1851, won=141, lost=131, faction="ALLIANCE", dr=0, dk=6 },
+		{ rank=3714, name="Tounylol", realm="spineshatter", rating=1851, won=63, lost=54, faction="ALLIANCE", mr=1857, dr=0, dk=6 },
 		{ rank=3720, name="Comprende", realm="spineshatter", rating=1850, won=79, lost=56, faction="ALLIANCE", dr=0, dk=6 },
 		{ rank=3720, name="Darkrouge", realm="spineshatter", rating=1850, won=23, lost=9, faction="HORDE", dr=0, dk=6 },
 		{ rank=3720, name="Dectelion", realm="spineshatter", rating=1850, won=54, lost=41, faction="HORDE", dr=0, dk=6 },
