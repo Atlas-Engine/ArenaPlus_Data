@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-15 10:59 PM.
+-- Region us, 5201 characters, read 2026-12-15 11:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2702,7 +2702,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["madvillainx-pagle"]=60,
 	["mærshall-raden"]=11,
 	["mag-raden"]=10,
-	["magdalenia-pagle"]=11,
+	["magdalenia-pagle"]=10,
 	["mageblackrat-pagle"]=10,
 	["magegaje-pagle"]=11,
 	["magemagehair-pagle"]=51,
@@ -2984,6 +2984,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["mush-raden"]=41,
 	["musician-raden"]=11,
 	["mutwo-pagle"]=70,
+	["mw-raden"]=40,
 	["mwgødx-raden"]=51,
 	["mwk-pagle"]=11,
 	["mwm-pagle"]=100,
@@ -6346,7 +6347,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["eggfooyoung-immerseus"]=4,
 	["eidottnawi-pagle"]=18,
 	["eikou-pagle"]=2,
-	["eixilddam-pagle"]=24,
+	["eixilddam-pagle"]=28,
 	["eka-raden"]=18,
 	["eladriel-pagle"]=0,
 	["elalin-pagle"]=5,
@@ -7772,7 +7773,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["madvillainx-pagle"]=22,
 	["mærshall-raden"]=7,
 	["mag-raden"]=7,
-	["magdalenia-pagle"]=2,
+	["magdalenia-pagle"]=16,
 	["mageblackrat-pagle"]=1,
 	["magegaje-pagle"]=1,
 	["magemagehair-pagle"]=1,
@@ -8075,7 +8076,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["musician-raden"]=9,
 	["mutuu-pagle"]=0,
 	["mutwo-pagle"]=1,
-	["mw-raden"]=0,
+	["mw-raden"]=4,
 	["mwgødx-raden"]=4,
 	["mwk-pagle"]=4,
 	["mwm-pagle"]=10,
