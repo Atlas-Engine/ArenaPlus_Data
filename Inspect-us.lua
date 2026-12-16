@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 446 characters, 393 glyph names, read 2026-12-16 11:20 AM.
+-- Region us, 446 characters, 393 glyph names, read 2026-12-16 03:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -447,36 +447,12 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[45529]="Blood Tap",
-	[48743]="Death Pact",
-	[49039]="Lichborne",
-	[51052]="Anti-Magic Zone",
-	[51462]="Runic Corruption",
-	[81229]="Runic Empowerment",
-	[96268]="Death's Advance",
-	[108170]="Roiling Blood",
-	[108194]="Asphyxiate",
-	[108196]="Death Siphon",
-	[108199]="Gorefiend's Grasp",
-	[108200]="Remorseless Winter",
-	[108201]="Desecrated Ground",
 	[109212]="Spirit Bond",
 	[109248]="Binding Shot",
 	[109306]="Thrill of the Hunt",
-	[114556]="Purgatory",
-	[115098]="Chi Wave",
-	[115396]="Ascension",
-	[115399]="Chi Brew",
-	[115989]="Unholy Blight",
-	[116841]="Tiger's Lust",
-	[116847]="Rushing Jade Wind",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
-	[119381]="Leg Sweep",
 	[120679]="Dire Beast",
-	[122278]="Dampen Harm",
-	[122783]="Diffuse Magic",
-	[123904]="Invoke Xuen, the White Tiger",
 	[131894]="A Murder of Crows",
 }) do ns.TALENT_NAMES[id] = name end
 
