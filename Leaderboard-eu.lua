@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-15 09:00 PM.
+-- Region eu, season 14, read 2026-12-15 10:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-15 09:00 PM",
-	checkedEpoch = 1797386408,
-	snapshot = "2026-12-15 23:13",
+	checked = "2026-12-15 10:00 PM",
+	checkedEpoch = 1797390011,
+	snapshot = "2026-12-16 02:14",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1047 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2949, won=192, lost=38, faction="ALLIANCE", dr=5, dk=-1 },
@@ -115,8 +115,8 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=74, name="Plushy", realm="shekzeer", rating=2644, won=131, lost=55, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=75, name="Norskugle", realm="shekzeer", rating=2643, won=107, lost=63, faction="ALLIANCE", mr=2700, dr=0, dk=0 },
 		{ rank=75, name="Skinnywintrd", realm="shekzeer", rating=2643, won=208, lost=100, faction="ALLIANCE", mr=2653, dr=0, dk=0 },
-		{ rank=77, name="Madaurmada", realm="shekzeer", rating=2639, won=428, lost=240, faction="ALLIANCE", mr=2686, dr=105, dk=-98 },
 		{ rank=77, name="Swpdez", realm="shekzeer", rating=2639, won=123, lost=30, faction="HORDE", mr=2714, dr=0, dk=-1 },
+		{ rank=78, name="Madaurmada", realm="shekzeer", rating=2638, won=433, lost=241, faction="ALLIANCE", mr=2686, dr=104, dk=-97 },
 		{ rank=79, name="Szx", realm="shekzeer", rating=2636, won=211, lost=77, faction="ALLIANCE", mr=2647, dr=0, dk=-2 },
 		{ rank=80, name="Xladerzw", realm="shekzeer", rating=2633, won=76, lost=44, faction="ALLIANCE", dr=0, dk=-2 },
 		{ rank=81, name="Jakamotô", realm="shekzeer", rating=2632, won=164, lost=114, faction="ALLIANCE", dr=0, dk=-2 },
