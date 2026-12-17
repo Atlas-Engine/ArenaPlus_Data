@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797523111,
-	builtText = "2026-12-17 10:58 AM",
+	built = 1797526712,
+	builtText = "2026-12-17 11:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,28 +31,28 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 9, 4, 43, 580 },
-			["Magechamp|nightslayer"] = { 8, 5, 21, 618 },
-			["Ryanin|dreamscythe"] = { 9, 4, 17, 605 },
-			["Palapapa|nightslayer"] = { 2, 0, 8, 580 },
-			["Yodead|nightslayer"] = { 2, 0, 10, 580 },
+			["Gzlol|dreamscythe"] = { 9, 4, 43, 640 },
+			["Magechamp|nightslayer"] = { 8, 5, 21, 678 },
+			["Ryanin|dreamscythe"] = { 9, 4, 17, 665 },
+			["Palapapa|nightslayer"] = { 2, 0, 8, 640 },
+			["Yodead|nightslayer"] = { 2, 0, 10, 640 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 11, 13, 5, 580 },
-			["Yodead|nightslayer"] = { 16, 1, 90, 580 },
-			["Morepower|nightslayer"] = { 14, 1, 76, 750 },
-			["Magechamp|nightslayer"] = { 8, 5, 21, 618 },
-			["Ryanin|dreamscythe"] = { 9, 4, 17, 605 },
-			["Kohhan|nightslayer"] = { 6, 6, -31, 744 },
-			["Triyl|nightslayer"] = { 6, 6, -31, 751 },
-			["Swiftys|dreamscythe"] = { 2, 9, -59, 760 },
-			["Cornyxd|nightslayer"] = { 0, 3, -33, 760 },
-			["Ynform|nightslayer"] = { 0, 3, -33, 760 },
-			["Palapapa|nightslayer"] = { 2, 0, 8, 580 },
-			["Peppinö|dreamscythe"] = { 0, 1, -9, 760 },
-			["Rosoma|dreamscythe"] = { 0, 1, -9, 760 },
+			["Gzlol|dreamscythe"] = { 11, 13, 5, 640 },
+			["Yodead|nightslayer"] = { 16, 1, 90, 640 },
+			["Morepower|nightslayer"] = { 14, 1, 76, 810 },
+			["Magechamp|nightslayer"] = { 8, 5, 21, 678 },
+			["Ryanin|dreamscythe"] = { 9, 4, 17, 665 },
+			["Kohhan|nightslayer"] = { 6, 6, -31, 804 },
+			["Triyl|nightslayer"] = { 6, 6, -31, 811 },
+			["Swiftys|dreamscythe"] = { 2, 9, -59, 820 },
+			["Cornyxd|nightslayer"] = { 0, 3, -33, 820 },
+			["Ynform|nightslayer"] = { 0, 3, -33, 820 },
+			["Palapapa|nightslayer"] = { 2, 0, 8, 640 },
+			["Peppinö|dreamscythe"] = { 0, 1, -9, 820 },
+			["Rosoma|dreamscythe"] = { 0, 1, -9, 820 },
 		},
 	},
 }
