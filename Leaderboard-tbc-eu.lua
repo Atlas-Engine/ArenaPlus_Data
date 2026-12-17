@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-17 02:58 AM.
+-- Region tbc-eu, season 3, read 2026-12-17 03:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,9 +32,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-17 02:58 AM",
-	checkedEpoch = 1797494339,
-	snapshot = "2026-12-17 05:14",
+	checked = "2026-12-17 03:58 AM",
+	checkedEpoch = 1797497939,
+	snapshot = "2026-12-17 08:14",
 
 	[1] = {  -- 2v2, 5005 places, down to rating 1474 -- the API stops here, short of the cutoff
 		{ rank=1, name="Beryboss", realm="spineshatter", rating=2741, won=113, lost=39, faction="HORDE", mr=2744, dr=0, dk=0 },
@@ -2818,11 +2818,11 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=2777, name="Dasúr", realm="spineshatter", rating=1924, won=212, lost=205, faction="HORDE", mr=1967, dr=0, dk=0 },
 		{ rank=2777, name="Ddrop", realm="spineshatter", rating=1924, won=204, lost=169, faction="ALLIANCE", mr=1933, dr=0, dk=0 },
 		{ rank=2777, name="Flipmode", realm="spineshatter", rating=1924, won=60, lost=45, faction="HORDE", dr=0, dk=0 },
+		{ rank=2777, name="Foreversuck", realm="spineshatter", rating=1924, won=165, lost=156, faction="HORDE" },
 		{ rank=2777, name="Gushers", realm="spineshatter", rating=1924, won=339, lost=335, faction="HORDE", mr=2027, dr=0, dk=0 },
 		{ rank=2777, name="Mlns", realm="spineshatter", rating=1924, won=184, lost=175, faction="HORDE", mr=2072, dr=0, dk=0 },
 		{ rank=2777, name="Niebang", realm="spineshatter", rating=1924, won=76, lost=59, faction="HORDE", mr=2060, dr=0, dk=0 },
 		{ rank=2777, name="Pebz", realm="spineshatter", rating=1924, won=184, lost=175, faction="HORDE", mr=2072, dr=0, dk=0 },
-		{ rank=2777, name="Romtalix", realm="spineshatter", rating=1924, won=165, lost=156, faction="HORDE", mr=1985, dr=0, dk=0 },
 		{ rank=2777, name="Sheltertht", realm="spineshatter", rating=1924, won=284, lost=253, faction="HORDE", mr=2009, dr=0, dk=0 },
 		{ rank=2788, name="Badluckdref", realm="spineshatter", rating=1923, won=74, lost=64, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=2788, name="Burgerboyx", realm="spineshatter", rating=1923, won=102, lost=63, faction="HORDE", dr=0, dk=0 },
@@ -14233,6 +14233,7 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=4131, name="Calasa", realm="spineshatter", rating=1872, won=49, lost=49, faction="ALLIANCE", mr=1887, dr=0, dk=5 },
 		{ rank=4131, name="Enlightmee", realm="spineshatter", rating=1872, won=29, lost=23, faction="ALLIANCE", mr=1874, dr=0, dk=5 },
 		{ rank=4131, name="Estatic", realm="thunderstrike", rating=1872, won=84, lost=86, faction="HORDE", dr=0, dk=5 },
+		{ rank=4131, name="Foreversuck", realm="spineshatter", rating=1872, won=53, lost=43, faction="HORDE" },
 		{ rank=4131, name="Frda", realm="spineshatter", rating=1872, won=21, lost=2, faction="HORDE", dr=0, dk=5 },
 		{ rank=4131, name="Frostylol", realm="spineshatter", rating=1872, won=210, lost=209, faction="ALLIANCE", mr=2039, dr=0, dk=5 },
 		{ rank=4131, name="Hydramon", realm="spineshatter", rating=1872, won=17, lost=0, faction="HORDE", dr=0, dk=5 },
@@ -14243,7 +14244,6 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=4131, name="Nihileth", realm="spineshatter", rating=1872, won=32, lost=26, faction="HORDE", dr=0, dk=5 },
 		{ rank=4131, name="Parapoia", realm="thunderstrike", rating=1872, won=57, lost=35, faction="HORDE", dr=0, dk=5 },
 		{ rank=4131, name="Pørtoss", realm="thunderstrike", rating=1872, won=46, lost=52, faction="HORDE", mr=1964, dr=0, dk=5 },
-		{ rank=4131, name="Romtalix", realm="spineshatter", rating=1872, won=53, lost=43, faction="HORDE", dr=0, dk=5 },
 		{ rank=4131, name="Scholasticus", realm="thunderstrike", rating=1872, won=63, lost=52, faction="HORDE", mr=1879, dr=0, dk=5 },
 		{ rank=4131, name="Shaterz", realm="spineshatter", rating=1872, won=37, lost=36, faction="HORDE", dr=0, dk=5 },
 		{ rank=4131, name="Suprasic", realm="spineshatter", rating=1872, won=28, lost=17, faction="HORDE", dr=0, dk=5 },

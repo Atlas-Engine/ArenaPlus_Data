@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-17 02:59 AM.
+-- Region tbc-eu, 9614 characters, read 2026-12-17 03:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6928,7 +6928,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["rompyx-spineshatter"]=11,
 	["rompyxh-spineshatter"]=20,
 	["rompyxr-spineshatter"]=11,
-	["romtalix-spineshatter"]=60,
 	["ronaldoyo-spineshatter"]=50,
 	["ronaldpotter-spineshatter"]=10,
 	["ronchonx-spineshatter"]=50,
@@ -12327,6 +12326,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["foovei-spineshatter"]=23,
 	["foreveralone-spineshatter"]=25,
 	["forevermirin-spineshatter"]=7,
+	["foreversuck-spineshatter"]=0,
 	["forfn-spineshatter"]=0,
 	["forgemode-spineshatter"]=7,
 	["førgiv-spineshatter"]=17,
@@ -16513,7 +16513,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["rompyx-spineshatter"]=13,
 	["rompyxh-spineshatter"]=13,
 	["rompyxr-spineshatter"]=19,
-	["romtalix-spineshatter"]=1,
 	["ronaldoyo-spineshatter"]=2,
 	["ronaldpotter-spineshatter"]=10,
 	["ronchonx-spineshatter"]=2,
