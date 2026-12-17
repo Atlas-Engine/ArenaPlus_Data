@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5376 characters, read 2026-12-16 06:00 PM.
+-- Region eu, 5376 characters, read 2026-12-16 07:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -517,6 +517,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["blåckfërãlx-everlook"]=41,
 	["blackkbeard-shekzeer"]=10,
 	["blacklisted-shekzeer"]=11,
+	["bláckwarrior-shekzeer"]=10,
 	["bladesmonk-hoptallus"]=10,
 	["blahster-shekzeer"]=10,
 	["blakmoon-auberdine"]=41,
@@ -5662,7 +5663,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["blåckfërãlx-everlook"]=3,
 	["blackkbeard-shekzeer"]=24,
 	["blacklisted-shekzeer"]=2,
-	["bláckwarrior-shekzeer"]=0,
+	["bláckwarrior-shekzeer"]=1,
 	["bladesmonk-hoptallus"]=6,
 	["blahster-shekzeer"]=12,
 	["blakmoon-auberdine"]=11,
@@ -9098,7 +9099,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["sorothefat-norushen"]=8,
 	["sosoczka-shekzeer"]=25,
 	["sosoo-shekzeer"]=3,
-	["sossos-hoptallus"]=34,
+	["sossos-hoptallus"]=24,
 	["sottolano-shekzeer"]=18,
 	["sotu-shekzeer"]=2,
 	["soulburnerx-auberdine"]=17,
