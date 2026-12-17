@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 447 characters, 393 glyph names, read 2026-12-17 11:20 AM.
+-- Region us, 448 characters, 393 glyph names, read 2026-12-17 05:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -447,53 +447,19 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[605]="Dominate Mind",
-	[1463]="Incanter's Ward",
-	[11426]="Ice Barrier",
-	[11958]="Cold Snap",
-	[12043]="Presence of Mind",
-	[16188]="Ancestral Swiftness",
-	[30884]="Nature's Guardian",
-	[44457]="Living Bomb",
-	[79008]="Elusiveness",
-	[85804]="Selfless Healer",
-	[87172]="Long Arm of the Law",
-	[102051]="Frostjaw",
-	[105593]="Fist of Justice",
-	[105622]="Clemency",
-	[105809]="Holy Avenger",
-	[108208]="Subterfuge",
-	[108210]="Nerve Strike",
-	[108212]="Burst of Speed",
-	[108215]="Paralytic Poison",
-	[108273]="Windwalk Totem",
-	[108281]="Ancestral Guidance",
-	[108285]="Call of the Elements",
-	[108843]="Blazing Speed",
-	[108921]="Psyfiend",
-	[109142]="Twist of Fate",
-	[109175]="Divine Insight",
-	[109186]="From Darkness, Comes Light",
 	[109212]="Spirit Bond",
 	[109248]="Binding Shot",
 	[109306]="Thrill of the Hunt",
-	[112833]="Spectral Guise",
-	[113724]="Ring of Frost",
-	[114154]="Unbreakable Spirit",
-	[114158]="Light's Hammer",
-	[114163]="Eternal Flame",
-	[114165]="Holy Prism",
-	[117012]="Unleashed Fury",
-	[117014]="Elemental Blast",
+	[115098]="Chi Wave",
+	[115399]="Chi Brew",
+	[116841]="Tiger's Lust",
+	[116844]="Ring of Peace",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
 	[120679]="Dire Beast",
-	[121135]="Cascade",
-	[121536]="Angelic Feather",
-	[131511]="Prey on the Weak",
+	[122280]="Healing Elixirs",
+	[123904]="Invoke Xuen, the White Tiger",
 	[131894]="A Murder of Crows",
-	[137619]="Marked for Death",
-	[140468]="Flameglow",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
@@ -1995,6 +1961,7 @@ ns.INSPECT_BY_REGION["us"] = {
 	["griff-raden"]={g={head={100355,0,76885,76660},neck={100231,0},shoulder={100359,4806,76697},chest={100361,4419,76660,76697},waist={100280,0,76640,76697},legs={100357,4895,76660,76640},feet={100282,4429,76697},wrist={100267,4414},hands={100353,4433,76640},finger_1={100236,0},finger_2={100234,0},trinket_1={100491,0},trinket_2={100616,0},back={100222,4892},main_hand={100488,4442},off_hand={100223,4434},tabard={101697,0}},t={115399,116841,119381,122280,123904,115098},y={1044,1026,1029,1040,1045,1002},s={{1203,2,2},{1119,5,5}},p={"engineering","tailoring"},k={waist=4223,hands=4898,back=4897},v={11831,3699,2886,6994,171,197,16817,22962,467871,25733,715,2735,870,2821,870,0,1601},r=4,x=1,c="monk"},
 	["bigzap-raden"]={g={head={100474,0,76885,76694},neck={100232,0},shoulder={100478,4806,76668},chest={100470,4419,76694,76699},waist={100440,0,76650,76699},legs={100476,4825,76694,76650},feet={100442,4429,76699},wrist={100446,4414},hands={100450,4430,76650},finger_1={100234,0},finger_2={100236,0},trinket_1={100616,0},trinket_2={100491,0},back={100221,4892},main_hand={100299,5124},off_hand={100225,4434}},t={108273,30884,117012,147074,16188,108285},y={476,222,754,950},s={{1203,2,2},{1116,4,5},{1114,1,5}},p={"engineering","tailoring"},k={hands=4898},v={3069,10746,10353,1867,227,162,17133,23011,468557,28654,701,816,3781,1408,3813,0,5051},r=3,x=0,c="shaman"},
 	["theweave-raden"]={g={head={100355,0,76885,76660},neck={100231,0},shoulder={100359,4806,76660},chest={100361,4419,76660,76697},waist={100280,0,76640,76697},legs={100357,4825,76697,76697},feet={100282,4429,76660},wrist={100267,4414,76697},hands={100353,4430,76640,76697},finger_1={100234,0},finger_2={100236,0},trinket_1={100490,0},trinket_2={100491,0},back={100222,4892},main_hand={100299,5124},off_hand={100223,4434},tabard={101697,0}},t={115399,116841,116844,122280,123904,115098},y={1042,1026,1040,1045,1002},s={{1203,2,2},{1119,5,5}},p={"blacksmithing","tailoring"},k={},v={11004,3954,2716,7039,175,193,16901,22962,467871,25817,711,2597,930,2686,930,0,1566},r=1,x=1,c="monk"},
+	["max-raden"]={g={head={100355,0,76890,76631},neck={100231,0},shoulder={100359,4806,76631},chest={100361,4419,76631,76631},waist={100280,0,76640,76631},legs={100357,4825,76631,76631},feet={100282,4429,76631},wrist={100267,4414,76631},hands={100353,4433,76640,76631},finger_1={100236,0},finger_2={100234,0},trinket_1={100616,0},trinket_2={100491,0},back={100222,4892},main_hand={100488,4442},off_hand={100223,4434},tabard={43349,0}},t={115399,116841,116844,122280,123904,115098},y={1029,1040,1002,1045,1026},s={{1203,2,2},{1119,5,5}},p={"blacksmithing","tailoring"},k={},v={13543,3699,2886,6834,171,197,16339,22962,467871,25255,715,3021,870,3087,870,0,1601},r=4,x=1,c="monk"},
 	["champmage-raden"]={g={head={100330,0,76885,76628},neck={100232,0},shoulder={100336,4806,76668},chest={100334,4419,76628,76668},waist={100207,0,76682,76694},legs={100332,4825,76628,76682},feet={100213,4429,76668},wrist={100218,4414},hands={100328,4430,76682},finger_1={100235,0},finger_2={100234,0},trinket_1={100490,0},trinket_2={100491,0},back={100221,4892},main_hand={100488,5124},off_hand={100223,4434},tabard={101697,0}},t={12043,113724,140468,11958,1463,44457},y={445,700,698,329,923,948},s={{1203,2,2},{1109,5,5}},p={"engineering","tailoring"},k={hands=4898},v={3584,8258,7120,295,124,134,18680,22916,467227,30356,114,1459,1943,2426,1943,0,3973},r=1,x=1,c="mage"},
 	["diellza-raden"]={g={head={100524,0,76886,76661},neck={100503,0},shoulder={100528,4803,76697},shirt={44693,0},chest={100520,4419,76661,76697},waist={100395,0,76697,76697},legs={100526,4823,76697,76697},feet={100397,4429,76697},wrist={100401,4415},hands={100522,4432,76649},finger_1={100506,0},finger_2={100507,0},trinket_1={100500,0},trinket_2={100505,0},back={100501,4894},main_hand={100187,4444}},t={46968,114029,107566,103827,55694,107570},y={486,489,488,931,851,763},s={{1203,2,2},{1118,5,5}},p={"engineering","tailoring"},k={hands=4898},v={11255,2294,5652,151,17574,223,124,23070,469383,114,35398,2378,810,1877,810,0,3832},r=1,x=1,c="warrior"},
 	["rednax-raden"]={g={head={100512,0,76885,76668},neck={100232,0},shoulder={100518,4806,76699},chest={100516,4419,76668,76699},waist={100207,0,76650,76699},legs={100514,4895,76668,76650},feet={100213,4429,76699},wrist={100218,4414},hands={100510,4430,76650},finger_1={100235,0},finger_2={100234,0},trinket_1={100490,0},trinket_2={100491,0},back={100221,4892},main_hand={100488,5124},off_hand={100223,4434},tabard={23705,0}},t={108359,6789,108415,108482,108503,108505},y={477,273,276,757,481,281},s={{1203,2,2},{1117,5,5}},p={"tailoring"},k={},v={3276,10050,6917,286,147,157,16837,25248,549863,25753,137,829,2365,1381,2365,0,5858},r=1,x=1,c="warlock"},
