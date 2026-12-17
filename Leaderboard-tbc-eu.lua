@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-17 07:59 AM.
+-- Region tbc-eu, season 3, read 2026-12-17 08:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-17 07:59 AM",
-	checkedEpoch = 1797512345,
+	checked = "2026-12-17 08:58 AM",
+	checkedEpoch = 1797515938,
 	snapshot = "2026-12-17 11:14",
 
 	[1] = {  -- 2v2, 5005 places, down to rating 1474 -- the API stops here, short of the cutoff
@@ -279,28 +279,28 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=236, name="Youngma", realm="spineshatter", rating=2410, won=265, lost=200, faction="HORDE", mr=2412, dr=0, dk=-1 },
 		{ rank=241, name="Azéo", realm="spineshatter", rating=2409, won=138, lost=95, faction="HORDE", dr=0, dk=-1 },
 		{ rank=242, name="Chiliesauce", realm="spineshatter", rating=2408, won=56, lost=17, faction="HORDE", dr=0, dk=-1 },
+		{ rank=242, name="Queueterror", realm="spineshatter", rating=2408, won=132, lost=122, faction="ALLIANCE", dr=5, dk=-22 },
+		{ rank=242, name="Quzy", realm="spineshatter", rating=2408, won=1130, lost=912, faction="ALLIANCE", mr=2449, dr=5, dk=-22 },
 		{ rank=242, name="Reilee", realm="spineshatter", rating=2408, won=118, lost=93, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=244, name="Ciaociao", realm="spineshatter", rating=2407, won=575, lost=520, faction="HORDE", mr=2443, dr=0, dk=-1 },
-		{ rank=244, name="Elowryn", realm="spineshatter", rating=2407, won=142, lost=113, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=244, name="Gldkievx", realm="spineshatter", rating=2407, won=269, lost=209, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=244, name="Kelthuzedpro", realm="spineshatter", rating=2407, won=353, lost=300, faction="HORDE", mr=2443, dr=0, dk=-1 },
-		{ rank=244, name="Maïkey", realm="spineshatter", rating=2407, won=63, lost=21, faction="HORDE", dr=0, dk=-1 },
-		{ rank=244, name="Moistxo", realm="spineshatter", rating=2407, won=195, lost=144, faction="ALLIANCE", mr=2480, dr=0, dk=-1 },
-		{ rank=250, name="Billythewar", realm="spineshatter", rating=2406, won=114, lost=77, faction="ALLIANCE", mr=2448, dr=0, dk=-1 },
-		{ rank=250, name="Cantrootme", realm="spineshatter", rating=2406, won=194, lost=146, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=250, name="Mòmmy", realm="spineshatter", rating=2406, won=120, lost=30, faction="HORDE", mr=2461, dr=0, dk=-1 },
-		{ rank=250, name="Smugglin", realm="spineshatter", rating=2406, won=579, lost=479, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=254, name="Brotallus", realm="spineshatter", rating=2405, won=110, lost=86, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=254, name="Sanëk", realm="spineshatter", rating=2405, won=60, lost=28, faction="HORDE", dr=0, dk=-1 },
-		{ rank=254, name="Thoradian", realm="spineshatter", rating=2405, won=118, lost=85, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=257, name="Bojeboje", realm="spineshatter", rating=2404, won=250, lost=218, faction="HORDE", dr=0, dk=-1 },
-		{ rank=257, name="Ðl", realm="spineshatter", rating=2404, won=725, lost=698, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=257, name="Doumá", realm="spineshatter", rating=2404, won=278, lost=269, faction="HORDE", dr=0, dk=-1 },
-		{ rank=257, name="Flakéz", realm="spineshatter", rating=2404, won=224, lost=168, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=257, name="Lègacy", realm="spineshatter", rating=2404, won=328, lost=276, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=257, name="Málte", realm="spineshatter", rating=2404, won=57, lost=31, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=263, name="Queueterror", realm="spineshatter", rating=2403, won=131, lost=122, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=263, name="Quzy", realm="spineshatter", rating=2403, won=1129, lost=912, faction="ALLIANCE", mr=2449, dr=0, dk=-1 },
+		{ rank=246, name="Ciaociao", realm="spineshatter", rating=2407, won=575, lost=520, faction="HORDE", mr=2443, dr=0, dk=1 },
+		{ rank=246, name="Elowryn", realm="spineshatter", rating=2407, won=142, lost=113, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=246, name="Gldkievx", realm="spineshatter", rating=2407, won=269, lost=209, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=246, name="Kelthuzedpro", realm="spineshatter", rating=2407, won=353, lost=300, faction="HORDE", mr=2443, dr=0, dk=1 },
+		{ rank=246, name="Maïkey", realm="spineshatter", rating=2407, won=63, lost=21, faction="HORDE", dr=0, dk=1 },
+		{ rank=246, name="Moistxo", realm="spineshatter", rating=2407, won=195, lost=144, faction="ALLIANCE", mr=2480, dr=0, dk=1 },
+		{ rank=252, name="Billythewar", realm="spineshatter", rating=2406, won=114, lost=77, faction="ALLIANCE", mr=2448, dr=0, dk=1 },
+		{ rank=252, name="Cantrootme", realm="spineshatter", rating=2406, won=194, lost=146, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=252, name="Mòmmy", realm="spineshatter", rating=2406, won=120, lost=30, faction="HORDE", mr=2461, dr=0, dk=1 },
+		{ rank=252, name="Smugglin", realm="spineshatter", rating=2406, won=579, lost=479, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=256, name="Brotallus", realm="spineshatter", rating=2405, won=110, lost=86, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=256, name="Sanëk", realm="spineshatter", rating=2405, won=60, lost=28, faction="HORDE", dr=0, dk=1 },
+		{ rank=256, name="Thoradian", realm="spineshatter", rating=2405, won=118, lost=85, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=259, name="Bojeboje", realm="spineshatter", rating=2404, won=250, lost=218, faction="HORDE", dr=0, dk=1 },
+		{ rank=259, name="Ðl", realm="spineshatter", rating=2404, won=725, lost=698, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=259, name="Doumá", realm="spineshatter", rating=2404, won=278, lost=269, faction="HORDE", dr=0, dk=1 },
+		{ rank=259, name="Flakéz", realm="spineshatter", rating=2404, won=224, lost=168, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=259, name="Lègacy", realm="spineshatter", rating=2404, won=328, lost=276, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=259, name="Málte", realm="spineshatter", rating=2404, won=57, lost=31, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=265, name="Ogexz", realm="spineshatter", rating=2402, won=118, lost=88, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=266, name="Hydridroody", realm="spineshatter", rating=2401, won=144, lost=96, faction="HORDE", dr=0, dk=-1 },
 		{ rank=267, name="Redpiss", realm="spineshatter", rating=2400, won=65, lost=45, faction="HORDE", dr=0, dk=-1 },
