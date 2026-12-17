@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-16 09:59 PM.
+-- Region us, 5201 characters, read 2026-12-16 10:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3300,7 +3300,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["oxzi-pagle"]=10,
 	["oy-pagle"]=10,
 	["oyo-pagle"]=11,
-	["pablosanchez-raden"]=11,
 	["paegar-raden"]=10,
 	["paeszera-nazgrim"]=21,
 	["pagbstabbin-galakras"]=81,
@@ -6700,7 +6699,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["gatorojo-raden"]=12,
 	["gatzuna-pagle"]=14,
 	["gawdofwar-raden"]=7,
-	["gaylordzz-benediction"]=21,
+	["gaylordzz-benediction"]=9,
 	["gc-raden"]=21,
 	["gcdru-raden"]=17,
 	["gcmte-raden"]=21,
@@ -8400,7 +8399,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["oxzi-pagle"]=1,
 	["oy-pagle"]=1,
 	["oyo-pagle"]=1,
-	["pablosanchez-raden"]=9,
+	["pablosanchez-raden"]=0,
 	["paegar-raden"]=16,
 	["paeszera-nazgrim"]=7,
 	["pagbstabbin-galakras"]=34,
