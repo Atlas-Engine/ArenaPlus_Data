@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-16 06:58 PM.
+-- Region tbc-us, 9349 characters, read 2026-12-16 07:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1185,6 +1185,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["butir-nightslayer"]=20,
 	["butsh-nightslayer"]=80,
 	["buttbreath-nightslayer"]=110,
+	["buttercupxz-nightslayer"]=20,
 	["butternutt-nightslayer"]=60,
 	["buttnuts-nightslayer"]=70,
 	["buttonz-dreamscythe"]=11,
@@ -10426,7 +10427,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["butsp-nightslayer"]=0,
 	["buttbreath-nightslayer"]=1,
 	["buttercupxo-nightslayer"]=0,
-	["buttercupxz-nightslayer"]=0,
+	["buttercupxz-nightslayer"]=10,
 	["buttercupz-nightslayer"]=0,
 	["butternutt-nightslayer"]=7,
 	["buttnuts-nightslayer"]=16,
@@ -12811,7 +12812,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["hitchy-nightslayer"]=0,
 	["hitchz-nightslayer"]=8,
 	["hitmasterx-nightslayer"]=7,
-	["hitmønchan-dreamscythe"]=2,
+	["hitmønchan-dreamscythe"]=18,
 	["hitmonlee-dreamscythe"]=2,
 	["hittenalot-dreamscythe"]=2,
 	["hixxak-nightslayer"]=18,
@@ -16698,7 +16699,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["slipqtz-nightslayer"]=7,
 	["slipstep-nightslayer"]=5,
 	["sllan-nightslayer"]=13,
-	["sloanz-nightslayer"]=6,
+	["sloanz-nightslayer"]=4,
 	["slooshys-dreamscythe"]=6,
 	["slopnastyhot-dreamscythe"]=7,
 	["slothcam-nightslayer"]=6,
