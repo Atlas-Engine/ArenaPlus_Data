@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-18 12:00 AM.
+-- Region eu, season 14, read 2026-12-18 01:00 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-18 12:00 AM",
-	checkedEpoch = 1797570010,
-	snapshot = "2026-12-18 02:14",
+	checked = "2026-12-18 01:00 AM",
+	checkedEpoch = 1797573607,
+	snapshot = "2026-12-18 05:14",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1047 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2949, won=192, lost=38, faction="ALLIANCE", dr=5, dk=-1 },
@@ -2951,7 +2951,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=2906, name="Kusya", realm="shekzeer", rating=1844, won=69, lost=71, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=2906, name="Nikø", realm="everlook", rating=1844, won=78, lost=80, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=2906, name="Theicer", realm="garalon", rating=1844, won=74, lost=84, faction="HORDE", dr=0, dk=3 },
-		{ rank=2906, name="Tilirao", realm="mirage-raceway", rating=1844, won=80, lost=124, faction="ALLIANCE", mr=1942, dr=0, dk=3 },
+		{ rank=2906, name="Tilirao", realm="mirage-raceway", rating=1844, won=80, lost=125, faction="ALLIANCE", mr=1942, dr=0, dk=3 },
 		{ rank=2914, name="Atmobile", realm="shekzeer", rating=1843, won=126, lost=136, faction="ALLIANCE", mr=1884, dr=0, dk=3 },
 		{ rank=2914, name="Deepoxy", realm="shekzeer", rating=1843, won=29, lost=12, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=2914, name="Dusoleil", realm="shekzeer", rating=1843, won=47, lost=42, faction="ALLIANCE", dr=0, dk=3 },
