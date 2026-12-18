@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-18 04:59 PM.
+-- Region us, season 14, read 2026-12-18 05:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-18 04:59 PM",
-	checkedEpoch = 1797631169,
+	checked = "2026-12-18 05:59 PM",
+	checkedEpoch = 1797634769,
 	snapshot = "2026-12-18 21:14",
 
 	[1] = {  -- 2v2, 5010 places, down to rating 1131 -- the API stops here, short of the cutoff
@@ -533,16 +533,16 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=488, name="Troyandk", realm="raden", rating=2276, won=439, lost=462, faction="ALLIANCE", mr=2314, dr=0, dk=0 },
 		{ rank=492, name="Affliktt", realm="arugal-au", rating=2274, won=101, lost=76, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=492, name="Brbsheeping", realm="pagle", rating=2274, won=165, lost=173, faction="ALLIANCE", mr=2275, dr=0, dk=1 },
+		{ rank=492, name="Daburghcuz", realm="pagle", rating=2274, won=601, lost=557, faction="HORDE", mr=2463, dr=-6, dk=12 },
 		{ rank=492, name="Kushgodx", realm="raden", rating=2274, won=157, lost=147, faction="ALLIANCE", mr=2340, dr=0, dk=1 },
-		{ rank=495, name="Flexism", realm="pagle", rating=2273, won=176, lost=187, faction="HORDE", dr=0, dk=0 },
-		{ rank=495, name="Meatbolt", realm="raden", rating=2273, won=127, lost=109, faction="ALLIANCE", mr=2311, dr=0, dk=0 },
-		{ rank=495, name="Peekñheal", realm="arugal-au", rating=2273, won=269, lost=244, faction="ALLIANCE", mr=2316, dr=0, dk=0 },
-		{ rank=495, name="Sàngüinius", realm="pagle", rating=2273, won=270, lost=246, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=499, name="Goofygoofer", realm="raden", rating=2272, won=102, lost=86, faction="ALLIANCE", mr=2286, dr=0, dk=0 },
-		{ rank=499, name="Kelaía", realm="pagle", rating=2272, won=285, lost=313, faction="ALLIANCE", mr=2336, dr=0, dk=0 },
-		{ rank=499, name="Magnusz", realm="nazgrim", rating=2272, won=73, lost=6, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=502, name="Jimin", realm="raden", rating=2271, won=50, lost=30, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=503, name="Daburghcuz", realm="pagle", rating=2270, won=600, lost=557, faction="HORDE", mr=2463, dr=-10, dk=23 },
+		{ rank=496, name="Flexism", realm="pagle", rating=2273, won=176, lost=187, faction="HORDE", dr=0, dk=1 },
+		{ rank=496, name="Meatbolt", realm="raden", rating=2273, won=127, lost=109, faction="ALLIANCE", mr=2311, dr=0, dk=1 },
+		{ rank=496, name="Peekñheal", realm="arugal-au", rating=2273, won=269, lost=244, faction="ALLIANCE", mr=2316, dr=0, dk=1 },
+		{ rank=496, name="Sàngüinius", realm="pagle", rating=2273, won=270, lost=246, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=500, name="Goofygoofer", realm="raden", rating=2272, won=102, lost=86, faction="ALLIANCE", mr=2286, dr=0, dk=1 },
+		{ rank=500, name="Kelaía", realm="pagle", rating=2272, won=285, lost=313, faction="ALLIANCE", mr=2336, dr=0, dk=1 },
+		{ rank=500, name="Magnusz", realm="nazgrim", rating=2272, won=73, lost=6, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=503, name="Jimin", realm="raden", rating=2271, won=50, lost=30, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=504, name="Aisten", realm="galakras", rating=2269, won=138, lost=137, faction="HORDE", mr=2293, dr=-18, dk=40 },
 		{ rank=505, name="Xeyo", realm="raden", rating=2268, won=193, lost=169, faction="ALLIANCE", mr=2312, dr=0, dk=-3 },
 		{ rank=506, name="Ultrahx", realm="raden", rating=2267, won=60, lost=9, faction="ALLIANCE", dr=0, dk=-4 },
