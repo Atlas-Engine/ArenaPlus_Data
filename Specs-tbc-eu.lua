@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9615 characters, read 2026-12-18 02:59 PM.
+-- Region tbc-eu, 9613 characters, read 2026-12-18 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5829,7 +5829,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["norvel-spineshatter"]=20,
 	["norwoodfive-spineshatter"]=50,
 	["noskillclass-spineshatter"]=70,
-	["nosoxx-thunderstrike"]=10,
 	["nostrõ-spineshatter"]=60,
 	["nøstun-spineshatter"]=50,
 	["notagainqt-spineshatter"]=30,
@@ -7692,7 +7691,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["solomoonz-spineshatter"]=81,
 	["sølvøx-spineshatter"]=51,
 	["somme-spineshatter"]=60,
-	["sonickan-thunderstrike"]=31,
 	["sønnyx-spineshatter"]=21,
 	["sonnyxx-spineshatter"]=41,
 	["sonofkatik-spineshatter"]=71,
@@ -15403,7 +15401,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["norwoodfive-spineshatter"]=9,
 	["norwoodseven-spineshatter"]=0,
 	["noskillclass-spineshatter"]=4,
-	["nosoxx-thunderstrike"]=3,
 	["nostrõ-spineshatter"]=1,
 	["nøstun-spineshatter"]=3,
 	["notagainqt-spineshatter"]=2,
@@ -17289,7 +17286,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["solomoonz-spineshatter"]=4,
 	["sølvøx-spineshatter"]=13,
 	["somme-spineshatter"]=1,
-	["sonickan-thunderstrike"]=2,
 	["sønnyx-spineshatter"]=13,
 	["sonnyxx-spineshatter"]=1,
 	["sonofkatik-spineshatter"]=9,
