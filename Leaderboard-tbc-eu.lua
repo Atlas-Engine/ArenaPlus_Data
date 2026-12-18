@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-17 08:59 PM.
+-- Region tbc-eu, season 3, read 2026-12-17 09:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,11 +32,11 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-17 08:59 PM",
-	checkedEpoch = 1797559142,
-	snapshot = "2026-12-17 23:14",
+	checked = "2026-12-17 09:59 PM",
+	checkedEpoch = 1797562742,
+	snapshot = "2026-12-18 02:14",
 
-	[1] = {  -- 2v2, 5006 places, down to rating 1474 -- the API stops here, short of the cutoff
+	[1] = {  -- 2v2, 5005 places, down to rating 1474 -- the API stops here, short of the cutoff
 		{ rank=1, name="Beryboss", realm="spineshatter", rating=2741, won=113, lost=39, faction="HORDE", mr=2744, dr=0, dk=0 },
 		{ rank=2, name="Dikzysquad", realm="spineshatter", rating=2732, won=141, lost=62, faction="HORDE", dr=0, dk=0 },
 		{ rank=2, name="Neepzdruid", realm="spineshatter", rating=2732, won=167, lost=82, faction="HORDE", dr=0, dk=0 },
@@ -5042,7 +5042,6 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=4989, name="Trigzy", realm="thunderstrike", rating=1778, won=19, lost=11, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=4989, name="Yellowloser", realm="spineshatter", rating=1778, won=84, lost=82, faction="HORDE", mr=1816, dr=0, dk=2 },
 		{ rank=4989, name="Zeiphe", realm="thunderstrike", rating=1778, won=19, lost=11, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=5006, name="Vemma", realm="spineshatter", rating=1763, won=725, lost=767, faction="ALLIANCE", mr=1906, dr=-37, dk=373 },
 	},
 	[2] = {  -- 3v3, 5052 places, down to rating 1495 -- the API stops here, short of the cutoff
 		{ rank=1, name="Yermeezylr", realm="spineshatter", rating=2540, won=148, lost=53, faction="HORDE", dr=0, dk=0 },
