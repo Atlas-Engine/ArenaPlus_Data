@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5376 characters, read 2026-12-18 08:00 AM.
+-- Region eu, 5376 characters, read 2026-12-18 09:00 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -97,6 +97,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["abyssinskaya-shekzeer"]=41,
 	["acë-shekzeer"]=11,
 	["acemi-ook-ook"]=101,
+	["acío-shekzeer"]=11,
 	["acquã-shekzeer"]=11,
 	["acquaorb-shekzeer"]=11,
 	["acquap-shekzeer"]=41,
@@ -5221,7 +5222,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["abyssinskaya-shekzeer"]=6,
 	["acë-shekzeer"]=4,
 	["acemi-ook-ook"]=8,
-	["acío-shekzeer"]=0,
+	["acío-shekzeer"]=24,
 	["acquã-shekzeer"]=1,
 	["acquaorb-shekzeer"]=6,
 	["acquap-shekzeer"]=9,
@@ -9889,7 +9890,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["xar-shekzeer"]=17,
 	["xarelh-garalon"]=6,
 	["xarkaroth-shekzeer"]=20,
-	["xasos-mirage-raceway"]=31,
+	["xasos-mirage-raceway"]=33,
 	["xave-shekzeer"]=9,
 	["xaviéduponts-auberdine"]=1,
 	["xaxaxaxaxa-shekzeer"]=11,
