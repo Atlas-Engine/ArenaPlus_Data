@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-17 07:00 PM.
+-- Region eu, season 14, read 2026-12-17 08:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-17 07:00 PM",
-	checkedEpoch = 1797552015,
+	checked = "2026-12-17 08:00 PM",
+	checkedEpoch = 1797555609,
 	snapshot = "2026-12-17 23:14",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -69,8 +69,8 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=28, name="Királyfickó", realm="shekzeer", rating=2787, won=383, lost=204, faction="ALLIANCE", dr=40, dk=-9 },
 		{ rank=29, name="Madaurpapa", realm="shekzeer", rating=2777, won=164, lost=43, faction="ALLIANCE", dr=0, dk=5 },
 		{ rank=30, name="Jâgerr", realm="shekzeer", rating=2776, won=190, lost=129, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=31, name="Biggestegoeu", realm="shekzeer", rating=2775, won=434, lost=203, faction="ALLIANCE", mr=2792, dr=115, dk=-32 },
-		{ rank=32, name="Yhwatch", realm="shekzeer", rating=2773, won=372, lost=152, faction="ALLIANCE", dr=136, dk=-47 },
+		{ rank=31, name="Yhwatch", realm="shekzeer", rating=2773, won=372, lost=152, faction="ALLIANCE", dr=136, dk=-48 },
+		{ rank=32, name="Biggestegoeu", realm="shekzeer", rating=2767, won=436, lost=204, faction="ALLIANCE", mr=2792, dr=107, dk=-31 },
 		{ rank=33, name="Flárin", realm="shekzeer", rating=2765, won=205, lost=119, faction="ALLIANCE", mr=2783, dr=-10, dk=7 },
 		{ rank=34, name="Squêêzýx", realm="shekzeer", rating=2763, won=103, lost=7, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=35, name="Vercettix", realm="shekzeer", rating=2762, won=113, lost=29, faction="ALLIANCE", dr=0, dk=2 },
@@ -99,15 +99,15 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=57, name="Xpu", realm="everlook", rating=2680, won=205, lost=134, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=59, name="Zipzipzapzap", realm="shekzeer", rating=2671, won=101, lost=53, faction="ALLIANCE", mr=2701, dr=0, dk=1 },
 		{ rank=60, name="Lazerchîcken", realm="shekzeer", rating=2670, won=129, lost=66, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=61, name="Giantzlion", realm="shekzeer", rating=2666, won=94, lost=30, faction="HORDE", mr=2673, dr=0, dk=0 },
-		{ rank=62, name="Jámié", realm="shekzeer", rating=2663, won=387, lost=228, faction="ALLIANCE", mr=2688, dr=0, dk=0 },
-		{ rank=63, name="Sâsha", realm="shekzeer", rating=2659, won=167, lost=66, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=64, name="Moýo", realm="shekzeer", rating=2658, won=98, lost=23, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=65, name="Celestias", realm="shekzeer", rating=2656, won=147, lost=64, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=65, name="Tokonatsu", realm="shekzeer", rating=2656, won=238, lost=151, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=65, name="Tpriestlx", realm="shekzeer", rating=2656, won=132, lost=68, faction="ALLIANCE", dr=13, dk=-10 },
-		{ rank=65, name="Wwtutweh", realm="shekzeer", rating=2656, won=210, lost=137, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=69, name="Zïpzïpzåpzåp", realm="shekzeer", rating=2655, won=119, lost=67, faction="ALLIANCE", mr=2720, dr=0, dk=0 },
+		{ rank=61, name="Zïpzïpzåpzåp", realm="shekzeer", rating=2668, won=120, lost=67, faction="ALLIANCE", mr=2720, dr=13, dk=-8 },
+		{ rank=62, name="Giantzlion", realm="shekzeer", rating=2666, won=94, lost=30, faction="HORDE", mr=2673, dr=0, dk=1 },
+		{ rank=63, name="Jámié", realm="shekzeer", rating=2663, won=387, lost=228, faction="ALLIANCE", mr=2688, dr=0, dk=1 },
+		{ rank=64, name="Sâsha", realm="shekzeer", rating=2659, won=167, lost=66, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=65, name="Moýo", realm="shekzeer", rating=2658, won=98, lost=23, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=66, name="Celestias", realm="shekzeer", rating=2656, won=147, lost=64, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=66, name="Tokonatsu", realm="shekzeer", rating=2656, won=238, lost=151, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=66, name="Tpriestlx", realm="shekzeer", rating=2656, won=132, lost=68, faction="ALLIANCE", dr=13, dk=-9 },
+		{ rank=66, name="Wwtutweh", realm="shekzeer", rating=2656, won=210, lost=137, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=70, name="Maestrø", realm="shekzeer", rating=2653, won=159, lost=75, faction="ALLIANCE", mr=2656, dr=0, dk=0 },
 		{ rank=70, name="Unknowx", realm="shekzeer", rating=2653, won=81, lost=33, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=72, name="Væh", realm="shekzeer", rating=2648, won=235, lost=171, faction="ALLIANCE", dr=0, dk=0 },
@@ -544,7 +544,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=503, name="Skyráw", realm="shekzeer", rating=2316, won=501, lost=474, faction="ALLIANCE", mr=2549, dr=12, dk=-34 },
 		{ rank=504, name="Zauberlehrer", realm="shekzeer", rating=2315, won=254, lost=216, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=505, name="Freakírl", realm="shekzeer", rating=2314, won=106, lost=63, faction="ALLIANCE", mr=2323, dr=0, dk=4 },
-		{ rank=505, name="Smashbangz", realm="shekzeer", rating=2314, won=64, lost=50, faction="ALLIANCE", dr=63, dk=-193 },
+		{ rank=505, name="Smashbangz", realm="shekzeer", rating=2314, won=64, lost=53, faction="ALLIANCE", dr=63, dk=-193 },
 		{ rank=505, name="Tbax", realm="shekzeer", rating=2314, won=57, lost=56, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=508, name="Antitektonik", realm="auberdine", rating=2313, won=128, lost=84, faction="ALLIANCE", mr=2323, dr=0, dk=5 },
 		{ rank=508, name="Googleorb", realm="shekzeer", rating=2313, won=91, lost=62, faction="ALLIANCE", mr=2331, dr=0, dk=5 },
