@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region tbc-us, 321 characters, 0 glyph names, read 2026-12-18 02:20 AM.
+-- Region tbc-us, 321 characters, 0 glyph names, read 2026-12-18 03:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -55,7 +55,6 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[10060]="Power Infusion",
 	[11100]="Flame Throwing",
 	[11129]="Combustion",
 	[11368]="Critical Mass",
@@ -68,37 +67,16 @@ for id, name in pairs({
 	[12848]="Ignite",
 	[12873]="Improved Scorch",
 	[12953]="Piercing Ice",
-	[14531]="Martyrdom",
-	[14751]="Inner Focus",
-	[14752]="Divine Spirit",
-	[14769]="Improved Power Word: Shield",
-	[14771]="Improved Inner Fire",
-	[14772]="Improved Mana Burn",
-	[14777]="Meditation",
-	[14783]="Mental Agility",
-	[14787]="Silent Resolve",
-	[14791]="Unbreakable Will",
-	[15012]="Healing Focus",
 	[15053]="Ice Shards",
-	[15237]="Holy Nova",
 	[16757]="Arctic Reach",
 	[16766]="Improved Frostbolt",
-	[17191]="Improved Renew",
 	[18460]="Incineration",
-	[18555]="Mental Strength",
-	[27811]="Blessed Recovery",
-	[27904]="Spell Warding",
 	[29075]="Master of Elements",
 	[29440]="Elemental Precision",
 	[31639]="Playing with Fire",
 	[31660]="Empowered Fireball",
 	[31680]="Molten Fury",
-	[33172]="Absolution",
-	[33190]="Focused Power",
-	[33205]="Reflective Shield",
-	[33206]="Pain Suppression",
 	[34295]="Pyromaniac",
-	[45244]="Focused Will",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
@@ -107,7 +85,6 @@ for id, name in pairs({
 ns.TALENT_OF_SPELL = ns.TALENT_OF_SPELL or {}
 
 for spell, talent in pairs({
-	[10060]=322,
 	[11100]=28,
 	[11129]=36,
 	[11368]=33,
@@ -120,37 +97,16 @@ for spell, talent in pairs({
 	[12848]=34,
 	[12873]=25,
 	[12953]=61,
-	[14531]=321,
-	[14751]=348,
-	[14752]=351,
-	[14769]=343,
-	[14771]=346,
-	[14772]=350,
-	[14777]=347,
-	[14783]=341,
-	[14787]=352,
-	[14791]=342,
-	[15012]=410,
 	[15053]=73,
-	[15237]=442,
 	[16757]=741,
 	[16766]=37,
-	[17191]=406,
 	[18460]=1141,
-	[18555]=1201,
-	[27811]=1636,
-	[27904]=411,
 	[29075]=1639,
 	[29440]=1649,
 	[31639]=1730,
 	[31660]=1734,
 	[31680]=1732,
-	[33172]=1769,
-	[33190]=1771,
-	[33205]=1773,
-	[33206]=1774,
 	[34295]=1733,
-	[45244]=1858,
 }) do ns.TALENT_OF_SPELL[spell] = talent end
 
 ns.TALENT_MAX_RANK = ns.TALENT_MAX_RANK or {}
@@ -170,36 +126,14 @@ for talent, rank in pairs({
 	[69]=1,
 	[72]=1,
 	[73]=5,
-	[321]=1,
-	[322]=1,
-	[341]=5,
-	[342]=5,
-	[343]=3,
-	[346]=3,
-	[347]=3,
-	[348]=1,
-	[350]=2,
-	[351]=1,
-	[352]=5,
-	[406]=3,
-	[410]=2,
-	[411]=5,
-	[442]=1,
 	[741]=1,
 	[1141]=2,
-	[1201]=5,
-	[1636]=1,
 	[1639]=2,
 	[1649]=3,
 	[1730]=2,
 	[1732]=2,
 	[1733]=2,
 	[1734]=5,
-	[1769]=3,
-	[1771]=2,
-	[1773]=5,
-	[1774]=1,
-	[1858]=3,
 }) do ns.TALENT_MAX_RANK[talent] = rank end
 
 ns.ENCHANT_TEXT = ns.ENCHANT_TEXT or {}
