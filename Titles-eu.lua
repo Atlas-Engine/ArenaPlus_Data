@@ -4896,6 +4896,7 @@ ns.TITLES_BY_REGION["eu"] = {
 	["nikiforovna-mirage-raceway"] = "399,1174,2090",
 	["offrank-garalon"] = "1159,1160,1174,2090,2092,2093,6942,8243",
 	["pashabiceps-everlook"] = "1159,1160,1174,2090,2092,2093",
+	["struviouse-hoptallus"] = "401,1174,2090",
 	["vagizzle-shekzeer"] = "401,403,1174,2090,2093",
 	["Азьезмь-flamegor"] = "400,1174,2090",
 	["aliice-garalon"] = "399,1174",
