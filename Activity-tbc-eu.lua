@@ -20,34 +20,46 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1797685157,
-	builtText = "2026-12-19 07:59 AM",
+	built = 1797688760,
+	builtText = "2026-12-19 08:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Aûruss|spineshatter"] = { 1, 0, 8, 104 },
+			["Jaanks|spineshatter"] = { 1, 0, 10, 104 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
+		[1] = {
+			["Aûruss|spineshatter"] = { 1, 0, 8, 104 },
+			["Jaanks|spineshatter"] = { 1, 0, 10, 104 },
+		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Brubru|spineshatter"] = { 9, 1, 32, 625 },
+			["Brubru|spineshatter"] = { 9, 1, 32, 685 },
+			["Aûruss|spineshatter"] = { 1, 0, 8, 104 },
+			["Jaanks|spineshatter"] = { 1, 0, 10, 104 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 26, 11, 10, 825 },
-			["Nosoxx|thunderstrike"] = { 19, 10, 70, 869 },
-			["Sonickan|thunderstrike"] = { 19, 8, 90, 825 },
-			["Thadoraa|spineshatter"] = { 21, 6, 102, 825 },
-			["Anhedønia|spineshatter"] = { 5, 9, -171, 908 },
-			["Skullords|spineshatter"] = { 7, 6, -49, 1081 },
-			["Brubru|spineshatter"] = { 9, 1, 32, 625 },
-			["Milevabog|spineshatter"] = { 5, 5, -49, 825 },
-			["Clivv|spineshatter"] = { 3, 0, 23, 884 },
-			["Daisyqt|spineshatter"] = { 3, 0, 23, 855 },
-			["Пиноккио|anniversary"] = { 1, 0, 6, 892 },
-			["Сократ|anniversary"] = { 1, 0, 6, 878 },
+			["Mblol|spineshatter"] = { 26, 11, 10, 885 },
+			["Nosoxx|thunderstrike"] = { 19, 10, 70, 929 },
+			["Sonickan|thunderstrike"] = { 19, 8, 90, 885 },
+			["Thadoraa|spineshatter"] = { 21, 6, 102, 885 },
+			["Anhedønia|spineshatter"] = { 5, 9, -171, 968 },
+			["Skullords|spineshatter"] = { 7, 6, -49, 1141 },
+			["Brubru|spineshatter"] = { 9, 1, 32, 685 },
+			["Milevabog|spineshatter"] = { 5, 5, -49, 885 },
+			["Clivv|spineshatter"] = { 3, 0, 23, 944 },
+			["Daisyqt|spineshatter"] = { 3, 0, 23, 915 },
+			["Aûruss|spineshatter"] = { 1, 0, 8, 104 },
+			["Jaanks|spineshatter"] = { 1, 0, 10, 104 },
+			["Пиноккио|anniversary"] = { 1, 0, 6, 952 },
+			["Сократ|anniversary"] = { 1, 0, 6, 938 },
 		},
 	},
 }
