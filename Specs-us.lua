@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-19 04:59 PM.
+-- Region us, 5201 characters, read 2026-12-19 05:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -760,6 +760,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["chaôss-pagle"]=41,
 	["chäöss-pagle"]=11,
 	["chaossy-pagle"]=11,
+	["chaotichunts-galakras"]=21,
 	["chaoticrush-lei-shen"]=10,
 	["charleez-nazgrim"]=51,
 	["charruesal-raden"]=10,
@@ -5734,7 +5735,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["chaôss-pagle"]=5,
 	["chäöss-pagle"]=14,
 	["chaossy-pagle"]=24,
-	["chaotichunts-galakras"]=0,
+	["chaotichunts-galakras"]=18,
 	["chaoticrush-lei-shen"]=24,
 	["charleez-nazgrim"]=9,
 	["charruesal-raden"]=3,
@@ -8338,7 +8339,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["oleyellur-pagle"]=9,
 	["olimpux-pagle"]=20,
 	["olitha-galakras"]=29,
-	["oliverqueenn-galakras"]=20,
+	["oliverqueenn-galakras"]=18,
 	["Õmegaa-raden"]=18,
 	["omgilovewow-pagle"]=19,
 	["omnd-nazgrim"]=17,
