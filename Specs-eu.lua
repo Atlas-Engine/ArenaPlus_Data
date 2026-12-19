@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5377 characters, read 2026-12-19 02:00 PM.
+-- Region eu, 5377 characters, read 2026-12-19 03:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2431,7 +2431,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["maedicww-shekzeer"]=11,
 	["mædøx-shekzeer"]=11,
 	["maervo-shekzeer"]=10,
-	["maestrø-shekzeer"]=10,
+	["maestrø-shekzeer"]=11,
 	["maevex-shekzeer"]=10,
 	["mafiuzi-garalon"]=31,
 	["magedemesfes-shekzeer"]=11,
@@ -2511,6 +2511,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["mavne-shekzeer"]=40,
 	["maw-hoptallus"]=11,
 	["maxeem-shekzeer"]=11,
+	["maxiwho-shekzeer"]=41,
 	["maybemonk-mirage-raceway"]=41,
 	["mayboo-auberdine"]=20,
 	["mayopatra-shekzeer"]=11,
@@ -7668,7 +7669,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["maedicww-shekzeer"]=7,
 	["mædøx-shekzeer"]=6,
 	["maervo-shekzeer"]=26,
-	["maestrø-shekzeer"]=10,
+	["maestrø-shekzeer"]=2,
 	["maevex-shekzeer"]=9,
 	["mafiuzi-garalon"]=13,
 	["magedemesfes-shekzeer"]=10,
@@ -7751,7 +7752,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["maw-hoptallus"]=15,
 	["maxeem-shekzeer"]=17,
 	["maximillion-shekzeer"]=0,
-	["maxiwho-shekzeer"]=0,
+	["maxiwho-shekzeer"]=6,
 	["maybemonk-mirage-raceway"]=29,
 	["mayboo-auberdine"]=34,
 	["mayopatra-shekzeer"]=9,
