@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-18 07:58 PM.
+-- Region tbc-us, season 3, read 2026-12-18 08:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-18 07:58 PM",
-	checkedEpoch = 1797641895,
+	checked = "2026-12-18 08:58 PM",
+	checkedEpoch = 1797645495,
 	snapshot = "2026-12-19 00:19",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -480,14 +480,14 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=439, name="Donavanmcnab", realm="nightslayer", rating=2158, won=307, lost=239, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=439, name="Xoxoxoxo", realm="nightslayer", rating=2158, won=94, lost=62, faction="ALLIANCE", mr=2265, dr=0, dk=-1 },
 		{ rank=443, name="Breckieisbae", realm="nightslayer", rating=2157, won=36, lost=10, faction="HORDE", dr=0, dk=-1 },
+		{ rank=443, name="Fannypacker", realm="nightslayer", rating=2157, won=212, lost=136, faction="HORDE", dr=52, dk=-166 },
 		{ rank=443, name="Jetxo", realm="nightslayer", rating=2157, won=172, lost=116, faction="ALLIANCE", mr=2182, dr=0, dk=-1 },
 		{ rank=443, name="Quixxada", realm="nightslayer", rating=2157, won=226, lost=165, faction="ALLIANCE", mr=2220, dr=0, dk=-1 },
 		{ rank=443, name="Satisfyx", realm="nightslayer", rating=2157, won=172, lost=116, faction="ALLIANCE", mr=2182, dr=0, dk=-1 },
 		{ rank=443, name="Tycat", realm="nightslayer", rating=2157, won=212, lost=135, faction="HORDE", dr=52, dk=-166 },
-		{ rank=448, name="Asmindrina", realm="nightslayer", rating=2156, won=38, lost=24, faction="HORDE", dr=0, dk=0 },
-		{ rank=448, name="Devstvenizza", realm="nightslayer", rating=2156, won=32, lost=17, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=448, name="Fannypacker", realm="nightslayer", rating=2156, won=211, lost=136, faction="HORDE", dr=51, dk=-161 },
-		{ rank=448, name="Shinbet", realm="nightslayer", rating=2156, won=52, lost=17, faction="ALLIANCE", mr=2161, dr=0, dk=0 },
+		{ rank=449, name="Asmindrina", realm="nightslayer", rating=2156, won=38, lost=24, faction="HORDE", dr=0, dk=1 },
+		{ rank=449, name="Devstvenizza", realm="nightslayer", rating=2156, won=32, lost=17, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=449, name="Shinbet", realm="nightslayer", rating=2156, won=52, lost=17, faction="ALLIANCE", mr=2161, dr=0, dk=1 },
 		{ rank=452, name="Barbotine", realm="nightslayer", rating=2155, won=79, lost=57, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=452, name="Kengriffey", realm="nightslayer", rating=2155, won=46, lost=40, faction="HORDE", mr=2186, dr=0, dk=1 },
 		{ rank=452, name="Lilshades", realm="nightslayer", rating=2155, won=86, lost=88, faction="ALLIANCE", dr=0, dk=1 },

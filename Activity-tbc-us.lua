@@ -20,38 +20,37 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797641914,
-	builtText = "2026-12-18 07:58 PM",
+	built = 1797645513,
+	builtText = "2026-12-18 08:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 		[1] = {
-			["Tycat|nightslayer"] = { 3, 0, 3, 10 },
-			["Fannypacker|nightslayer"] = { 2, 0, 2, 40 },
+			["Fannypacker|nightslayer"] = { 1, 0, 1, 57 },
 		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Tycat|nightslayer"] = { 3, 0, 3, 10 },
-			["Fannypacker|nightslayer"] = { 2, 0, 2, 40 },
+			["Fannypacker|nightslayer"] = { 3, 0, 3, 57 },
+			["Tycat|nightslayer"] = { 3, 0, 3, 70 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Tycat|nightslayer"] = { 3, 0, 3, 10 },
-			["Fannypacker|nightslayer"] = { 2, 0, 2, 40 },
+			["Fannypacker|nightslayer"] = { 3, 0, 3, 57 },
+			["Tycat|nightslayer"] = { 3, 0, 3, 70 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Tycat|nightslayer"] = { 3, 0, 3, 10 },
-			["Fannypacker|nightslayer"] = { 2, 0, 2, 40 },
+			["Fannypacker|nightslayer"] = { 3, 0, 3, 57 },
+			["Tycat|nightslayer"] = { 3, 0, 3, 70 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Couchman|dreamscythe"] = { 5, 5, -45, 1036 },
-			["Tycat|nightslayer"] = { 3, 0, 3, 10 },
-			["Fannypacker|nightslayer"] = { 2, 0, 2, 40 },
+			["Couchman|dreamscythe"] = { 5, 5, -45, 1096 },
+			["Fannypacker|nightslayer"] = { 3, 0, 3, 57 },
+			["Tycat|nightslayer"] = { 3, 0, 3, 70 },
 		},
 	},
 }
