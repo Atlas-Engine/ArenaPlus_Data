@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region tbc-eu, 355 characters, 0 glyph names, read 2026-12-18 08:20 PM.
+-- Region tbc-eu, 355 characters, 0 glyph names, read 2026-12-19 12:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -57,7 +57,6 @@ ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 for id, name in pairs({
 	[12296]="Anger Management",
 	[12302]="Improved Taunt",
-	[12312]="Improved Shield Wall",
 	[12664]="Improved Heroic Strike",
 	[12666]="Improved Thunder Clap",
 	[12727]="Shield Specialization",
@@ -77,8 +76,6 @@ for id, name in pairs({
 	[23922]="Shield Slam",
 	[29146]="Vitality",
 	[29598]="Shield Mastery",
-	[29600]="Shield Mastery",
-	[29787]="Focused Rage",
 	[29792]="Focused Rage",
 }) do ns.TALENT_NAMES[id] = name end
 
@@ -90,7 +87,6 @@ ns.TALENT_OF_SPELL = ns.TALENT_OF_SPELL or {}
 for spell, talent in pairs({
 	[12296]=137,
 	[12302]=143,
-	[12312]=150,
 	[12664]=124,
 	[12666]=128,
 	[12727]=1601,
@@ -110,8 +106,6 @@ for spell, talent in pairs({
 	[23922]=148,
 	[29146]=1653,
 	[29598]=1654,
-	[29600]=1654,
-	[29787]=1660,
 	[29792]=1660,
 }) do ns.TALENT_OF_SPELL[spell] = talent end
 
@@ -130,7 +124,6 @@ for talent, rank in pairs({
 	[145]=1,
 	[146]=3,
 	[148]=1,
-	[150]=1,
 	[152]=1,
 	[153]=1,
 	[157]=3,
@@ -138,7 +131,7 @@ for talent, rank in pairs({
 	[702]=5,
 	[1601]=5,
 	[1653]=5,
-	[1654]=3,
+	[1654]=1,
 	[1660]=3,
 	[1666]=1,
 }) do ns.TALENT_MAX_RANK[talent] = rank end
