@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1797677964,
-	builtText = "2026-12-19 05:59 AM",
+	built = 1797681557,
+	builtText = "2026-12-19 06:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,27 +31,23 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Sonickan|thunderstrike"] = { 19, 8, 90, 705 },
-			["Mblol|spineshatter"] = { 11, 9, -63, 705 },
-			["Brubru|spineshatter"] = { 9, 1, 32, 505 },
-			["Milevabog|spineshatter"] = { 5, 5, -49, 705 },
-			["Thadoraa|spineshatter"] = { 6, 4, 3, 705 },
+			["Brubru|spineshatter"] = { 9, 1, 32, 565 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 26, 11, 10, 705 },
-			["Nosoxx|thunderstrike"] = { 19, 10, 70, 749 },
-			["Sonickan|thunderstrike"] = { 19, 8, 90, 705 },
-			["Thadoraa|spineshatter"] = { 21, 6, 102, 705 },
-			["Anhedønia|spineshatter"] = { 5, 9, -171, 788 },
-			["Skullords|spineshatter"] = { 7, 6, -49, 961 },
-			["Brubru|spineshatter"] = { 9, 1, 32, 505 },
-			["Milevabog|spineshatter"] = { 5, 5, -49, 705 },
-			["Clivv|spineshatter"] = { 3, 0, 23, 764 },
-			["Daisyqt|spineshatter"] = { 3, 0, 23, 735 },
-			["Пиноккио|anniversary"] = { 1, 0, 6, 772 },
-			["Сократ|anniversary"] = { 1, 0, 6, 758 },
+			["Mblol|spineshatter"] = { 26, 11, 10, 765 },
+			["Nosoxx|thunderstrike"] = { 19, 10, 70, 809 },
+			["Sonickan|thunderstrike"] = { 19, 8, 90, 765 },
+			["Thadoraa|spineshatter"] = { 21, 6, 102, 765 },
+			["Anhedønia|spineshatter"] = { 5, 9, -171, 848 },
+			["Skullords|spineshatter"] = { 7, 6, -49, 1021 },
+			["Brubru|spineshatter"] = { 9, 1, 32, 565 },
+			["Milevabog|spineshatter"] = { 5, 5, -49, 765 },
+			["Clivv|spineshatter"] = { 3, 0, 23, 824 },
+			["Daisyqt|spineshatter"] = { 3, 0, 23, 795 },
+			["Пиноккио|anniversary"] = { 1, 0, 6, 832 },
+			["Сократ|anniversary"] = { 1, 0, 6, 818 },
 		},
 	},
 }
