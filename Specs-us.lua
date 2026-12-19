@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5210 characters, read 2026-12-19 01:59 AM.
+-- Region us, 5210 characters, read 2026-12-19 02:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1534,6 +1534,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["firecano-raden"]=10,
 	["fireflamelol-pagle"]=41,
 	["firegangsrt-raden"]=11,
+	["firegegg-pagle"]=50,
 	["fisherpete-arugal-au"]=10,
 	["fistenjoyer-raden"]=11,
 	["fistfurryz-pagle"]=10,
@@ -6560,7 +6561,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["firecano-raden"]=11,
 	["fireflamelol-pagle"]=17,
 	["firegangsrt-raden"]=1,
-	["firegegg-pagle"]=0,
+	["firegegg-pagle"]=11,
 	["fisherpete-arugal-au"]=25,
 	["fistenjoyer-raden"]=4,
 	["fistfurryz-pagle"]=10,
@@ -6604,7 +6605,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["fongula-pagle"]=7,
 	["fontainesdc-arugal-au"]=4,
 	["fooksumbody-pagle"]=13,
-	["forbes-pagle"]=10,
+	["forbes-pagle"]=4,
 	["förbin-raden"]=16,
 	["forever-pagle"]=21,
 	["forgotoshift-pagle"]=5,
