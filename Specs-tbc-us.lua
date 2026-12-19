@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9350 characters, read 2026-12-19 03:58 PM.
+-- Region tbc-us, 9350 characters, read 2026-12-19 04:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4703,6 +4703,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["lmerch-dreamscythe"]=31,
 	["lmnc-nightslayer"]=50,
 	["lmnllam-nightslayer"]=20,
+	["ln-nightslayer"]=31,
 	["lnln-nightslayer"]=31,
 	["loafprime-nightslayer"]=31,
 	["lochadin-dreamscythe"]=10,
@@ -13999,7 +14000,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["lmerch-dreamscythe"]=1,
 	["lmnc-nightslayer"]=1,
 	["lmnllam-nightslayer"]=15,
-	["ln-nightslayer"]=0,
+	["ln-nightslayer"]=1,
 	["lnln-nightslayer"]=14,
 	["loafprime-nightslayer"]=9,
 	["lochadin-dreamscythe"]=25,
@@ -17239,7 +17240,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["tailwynd-nightslayer"]=7,
 	["tainygnz-nightslayer"]=23,
 	["takarus-nightslayer"]=2,
-	["takeitngo-dreamscythe"]=18,
+	["takeitngo-dreamscythe"]=2,
 	["takura-nightslayer"]=3,
 	["talkxx-nightslayer"]=3,
 	["talladaga-nightslayer"]=1,
