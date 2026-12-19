@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5210 characters, read 2026-12-19 12:59 AM.
+-- Region us, 5210 characters, read 2026-12-19 01:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -618,6 +618,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["brbcloning-pagle"]=41,
 	["brbsheeping-pagle"]=11,
 	["breewdable-pagle"]=11,
+	["brètt-raden"]=10,
 	["brewish-raden"]=41,
 	["brewsleè-raden"]=11,
 	["brewtãlity-pagle"]=100,
@@ -4921,7 +4922,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["yunghots-raden"]=40,
 	["yurb-pagle"]=10,
 	["yuriv-arugal-au"]=10,
-	["yuriyumi-raden"]=41,
 	["yuthinasia-galakras"]=100,
 	["yuvish-lei-shen"]=110,
 	["yves-pagle"]=10,
@@ -5596,6 +5596,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["brbcloning-pagle"]=17,
 	["brbsheeping-pagle"]=1,
 	["breewdable-pagle"]=10,
+	["brètt-raden"]=4,
 	["brewish-raden"]=4,
 	["brewsleè-raden"]=27,
 	["brewtãlity-pagle"]=27,
@@ -9941,7 +9942,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["westjet-raden"]=7,
 	["wesyl-raden"]=24,
 	["whammy-raden"]=4,
-	["whatafear-pagle"]=21,
+	["whatafear-pagle"]=9,
 	["wheresmolly-pagle"]=22,
 	["whhïte-raden"]=28,
 	["whiichway-pagle"]=3,
@@ -10127,7 +10128,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["yunghots-raden"]=5,
 	["yurb-pagle"]=2,
 	["yuriv-arugal-au"]=16,
-	["yuriyumi-raden"]=5,
 	["yuthinasia-galakras"]=16,
 	["yuvish-lei-shen"]=26,
 	["yves-pagle"]=1,
