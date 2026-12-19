@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5377 characters, read 2026-12-19 01:00 PM.
+-- Region eu, 5377 characters, read 2026-12-19 02:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1159,6 +1159,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["dusoleil-shekzeer"]=40,
 	["dvarlin-mirage-raceway"]=30,
 	["dwarfs-shekzeer"]=40,
+	["dwarfspirit-shekzeer"]=11,
 	["dwg-shekzeer"]=41,
 	["dwgz-shekzeer"]=41,
 	["dxab-shekzeer"]=41,
@@ -4160,7 +4161,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["trinkel-everlook"]=31,
 	["triplecheese-shekzeer"]=41,
 	["triplefeárjk-shekzeer"]=11,
-	["triplepizza-shekzeer"]=10,
+	["triplepizza-shekzeer"]=11,
 	["triplewater-norushen"]=50,
 	["trippiewhite-hoptallus"]=30,
 	["trixane-shekzeer"]=11,
@@ -6328,7 +6329,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["dusoleil-shekzeer"]=24,
 	["dvarlin-mirage-raceway"]=15,
 	["dwarfs-shekzeer"]=21,
-	["dwarfspirit-shekzeer"]=0,
+	["dwarfspirit-shekzeer"]=2,
 	["dwg-shekzeer"]=3,
 	["dwgz-shekzeer"]=9,
 	["dxab-shekzeer"]=22,
@@ -9413,7 +9414,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["tipsons-shekzeer"]=5,
 	["tiroxmage-garalon"]=2,
 	["titangel-shekzeer"]=1,
-	["titanià-shekzeer"]=25,
+	["titanià-shekzeer"]=1,
 	["titanii-shekzeer"]=1,
 	["titaniis-shekzeer"]=1,
 	["titaniiz-shekzeer"]=3,
