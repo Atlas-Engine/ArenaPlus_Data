@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-20 08:59 AM.
+-- Region tbc-eu, 9615 characters, read 2026-12-20 09:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3027,6 +3027,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["gisi-spineshatter"]=41,
 	["givemeup-spineshatter"]=31,
 	["givepvpservr-thunderstrike"]=101,
+	["givilsleg-thunderstrike"]=70,
 	["gixxeer-spineshatter"]=71,
 	["gixxer-spineshatter"]=10,
 	["gizmorc-spineshatter"]=21,
@@ -8357,7 +8358,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["tinycow-spineshatter"]=60,
 	["tinywang-thunderstrike"]=10,
 	["tiox-thunderstrike"]=100,
-	["tïretoï-spineshatter"]=101,
 	["tirz-spineshatter"]=11,
 	["tishé-spineshatter"]=50,
 	["tîtâñ-spineshatter"]=60,
@@ -12562,6 +12562,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["gisi-spineshatter"]=1,
 	["givemeup-spineshatter"]=8,
 	["givepvpservr-thunderstrike"]=19,
+	["givilsleg-thunderstrike"]=9,
 	["gixxeer-spineshatter"]=5,
 	["gixxer-spineshatter"]=15,
 	["gizmorc-spineshatter"]=11,
@@ -17962,7 +17963,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["tinycow-spineshatter"]=6,
 	["tinywang-thunderstrike"]=13,
 	["tiox-thunderstrike"]=7,
-	["tïretoï-spineshatter"]=3,
+	["tïretoï-spineshatter"]=0,
 	["tirz-spineshatter"]=19,
 	["tishé-spineshatter"]=2,
 	["tîtâñ-spineshatter"]=5,
