@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2026-12-19 08:59 PM.
+-- Region tbc-eu, season 3, read 2026-12-19 09:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,9 +32,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2026-12-19 08:59 PM",
-	checkedEpoch = 1797731942,
-	snapshot = "2026-12-19 23:14",
+	checked = "2026-12-19 09:58 PM",
+	checkedEpoch = 1797735537,
+	snapshot = "2026-12-20 02:14",
 
 	[1] = {  -- 2v2, 5005 places, down to rating 1474 -- the API stops here, short of the cutoff
 		{ rank=1, name="Beryboss", realm="spineshatter", rating=2741, won=113, lost=39, faction="HORDE", mr=2744, dr=0, dk=0 },
@@ -10097,7 +10097,7 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=4976, name="Zpowerx", realm="spineshatter", rating=1704, won=116, lost=122, faction="HORDE", dr=0, dk=0 },
 		{ rank=4976, name="Zuuko", realm="spineshatter", rating=1704, won=26, lost=20, faction="ALLIANCE", dr=0, dk=0 },
 	},
-	[3] = {  -- 5v5, 5029 places, down to rating 1478 -- the API stops here, short of the cutoff
+	[3] = {  -- 5v5, 5029 places, down to rating 1479 -- the API stops here, short of the cutoff
 		{ rank=1, name="Brallas", realm="spineshatter", rating=2492, won=88, lost=12, faction="HORDE", dr=0, dk=0 },
 		{ rank=2, name="Kaizenxz", realm="spineshatter", rating=2481, won=108, lost=44, faction="HORDE", dr=0, dk=0 },
 		{ rank=3, name="Boombabee", realm="spineshatter", rating=2479, won=101, lost=15, faction="HORDE", mr=2484, dr=0, dk=0 },
