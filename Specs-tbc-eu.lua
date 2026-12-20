@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9615 characters, read 2026-12-20 11:59 AM.
+-- Region tbc-eu, 9615 characters, read 2026-12-20 12:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -11325,7 +11325,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["delenie-spineshatter"]=1,
 	["delivers-spineshatter"]=3,
 	["deltablades-spineshatter"]=3,
-	["dembelé-spineshatter"]=13,
+	["dembelé-spineshatter"]=14,
 	["demensramt-spineshatter"]=7,
 	["demetsky-spineshatter"]=7,
 	["demonalgy-spineshatter"]=18,
@@ -14885,7 +14885,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["monkymad-spineshatter"]=3,
 	["mønø-spineshatter"]=3,
 	["monstergodx-spineshatter"]=10,
-	["monstertilin-thunderstrike"]=18,
+	["monstertilin-thunderstrike"]=13,
 	["monstr-thunderstrike"]=5,
 	["monstrchminé-spineshatter"]=3,
 	["montriel-spineshatter"]=2,
@@ -15020,7 +15020,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["muthëz-spineshatter"]=13,
 	["mutiagain-spineshatter"]=17,
 	["mutiaínen-spineshatter"]=7,
-	["muttii-spineshatter"]=7,
+	["muttii-spineshatter"]=10,
 	["muumedic-spineshatter"]=1,
 	["mvpblazeyep-spineshatter"]=13,
 	["mvpgodx-spineshatter"]=11,
