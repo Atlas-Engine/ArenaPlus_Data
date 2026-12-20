@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region eu, 457 characters, 390 glyph names, read 2026-12-19 09:20 PM.
+-- Region eu, 457 characters, 390 glyph names, read 2026-12-20 12:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -444,51 +444,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[605]="Dominate Mind",
-	[1463]="Incanter's Ward",
-	[11958]="Cold Snap",
-	[12043]="Presence of Mind",
-	[19386]="Wyvern Sting",
-	[44457]="Living Bomb",
-	[46968]="Shockwave",
-	[55694]="Enraged Regeneration",
 	[79008]="Elusiveness",
-	[82726]="Fervor",
-	[102051]="Frostjaw",
-	[103827]="Double Time",
-	[107566]="Staggering Shout",
-	[107570]="Storm Bolt",
 	[108208]="Subterfuge",
 	[108210]="Nerve Strike",
 	[108212]="Burst of Speed",
 	[108215]="Paralytic Poison",
 	[108216]="Dirty Tricks",
-	[108921]="Psyfiend",
-	[109142]="Twist of Fate",
-	[109186]="From Darkness, Comes Light",
-	[109212]="Spirit Bond",
-	[109215]="Posthaste",
-	[109248]="Binding Shot",
-	[109306]="Thrill of the Hunt",
-	[110744]="Divine Star",
-	[112833]="Spectral Guise",
-	[113724]="Ring of Frost",
-	[114029]="Safeguard",
-	[115098]="Chi Wave",
-	[115399]="Chi Brew",
-	[116841]="Tiger's Lust",
-	[116844]="Ring of Peace",
-	[117050]="Glaive Toss",
-	[119381]="Leg Sweep",
-	[120360]="Barrage",
-	[121536]="Angelic Feather",
-	[122280]="Healing Elixirs",
-	[122783]="Diffuse Magic",
-	[123904]="Invoke Xuen, the White Tiger",
-	[130392]="Blink Strikes",
-	[131894]="A Murder of Crows",
 	[137619]="Marked for Death",
-	[140468]="Flameglow",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
