@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-20 12:59 PM.
+-- Region us, 5202 characters, read 2026-12-20 01:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -155,6 +155,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["alecasawomen-raden"]=11,
 	["alejinha-raden"]=11,
 	["alejinho-raden"]=10,
+	["alette-pagle"]=11,
 	["aleves-pagle"]=220,
 	["aléxandros-nazgrim"]=20,
 	["alexmateo-pagle"]=10,
@@ -5091,7 +5092,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["alecasawomen-raden"]=4,
 	["alejinha-raden"]=34,
 	["alejinho-raden"]=13,
-	["alette-pagle"]=0,
+	["alette-pagle"]=2,
 	["aleves-pagle"]=5,
 	["aléxandros-nazgrim"]=7,
 	["alexmateo-pagle"]=7,
@@ -9196,7 +9197,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["sludirs-immerseus"]=18,
 	["slumpbucks-raden"]=22,
 	["slumpfoo-raden"]=4,
-	["slumplord-raden"]=29,
+	["slumplord-raden"]=14,
 	["slumplordx-raden"]=14,
 	["smallrass-pagle"]=7,
 	["smalltrain-pagle"]=15,
