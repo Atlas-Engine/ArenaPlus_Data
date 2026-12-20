@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5377 characters, read 2026-12-20 04:00 PM.
+-- Region eu, 5377 characters, read 2026-12-20 05:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5533,7 +5533,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["babylizzy-everlook"]=9,
 	["babyoil-norushen"]=4,
 	["bacax-everlook"]=11,
-	["bachna-shekzeer"]=1,
+	["bachna-shekzeer"]=18,
 	["backinbsns-shekzeer"]=1,
 	["backsidess-shekzeer"]=21,
 	["backtobsns-norushen"]=6,
@@ -6985,7 +6985,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ibiza-mirage-raceway"]=1,
 	["icanfly-everlook"]=1,
 	["icantplay-shekzeer"]=1,
-	["icantrap-shekzeer"]=4,
+	["icantrap-shekzeer"]=20,
 	["ice-hoptallus"]=5,
 	["iceagentx-shekzeer"]=26,
 	["iceclown-shekzeer"]=8,
@@ -7987,7 +7987,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["mysticks-shekzeer"]=0,
 	["mythix-garalon"]=24,
 	["mythrugu-shekzeer"]=14,
-	["mythrugun-garalon"]=14,
+	["mythrugun-garalon"]=4,
 	["mythrugun-shekzeer"]=14,
 	["mywayz-mirage-raceway"]=2,
 	["mztx-shekzeer"]=20,
@@ -9196,7 +9196,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["strip-mirage-raceway"]=6,
 	["striva-mirage-raceway"]=1,
 	["strongbanana-shekzeer"]=15,
-	["struviouse-hoptallus"]=33,
+	["struviouse-hoptallus"]=31,
 	["strykzz-ook-ook"]=0,
 	["strykzzx-ook-ook"]=0,
 	["stubstub-garalon"]=24,
