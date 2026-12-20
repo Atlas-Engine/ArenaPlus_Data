@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5378 characters, read 2026-12-20 03:00 PM.
+-- Region eu, 5377 characters, read 2026-12-20 04:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1713,7 +1713,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["hkm-shekzeer"]=11,
 	["hls-shekzeer"]=31,
 	["hobex-shekzeer"]=41,
-	["hoglx-shekzeer"]=11,
+	["hoglx-shekzeer"]=10,
 	["hojmemaybe-shekzeer"]=11,
 	["hokokaku-garalon"]=21,
 	["holdmyliquor-garalon"]=41,
@@ -3603,7 +3603,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["shaddo-ook-ook"]=10,
 	["shaddor-ook-ook"]=10,
 	["shadowbøømzt-auberdine"]=81,
-	["shadoweed-shekzeer"]=11,
 	["shadowgap-shekzeer"]=11,
 	["shadowlife-shekzeer"]=11,
 	["shadowretri-mirage-raceway"]=10,
@@ -7124,7 +7123,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["jakesp-garalon"]=12,
 	["jakónda-garalon"]=6,
 	["jalinu-everlook"]=3,
-	["jallakebab-shekzeer"]=16,
+	["jallakebab-shekzeer"]=13,
 	["jámié-shekzeer"]=6,
 	["jámíé-shekzeer"]=6,
 	["jampperi-shekzeer"]=9,
@@ -8907,7 +8906,6 @@ ns.SPECS_BY_REGION["eu"] = {
 	["shaddo-ook-ook"]=26,
 	["shaddor-ook-ook"]=1,
 	["shadowbøømzt-auberdine"]=12,
-	["shadoweed-shekzeer"]=12,
 	["shadowgap-shekzeer"]=24,
 	["shadowlife-shekzeer"]=12,
 	["shadowretri-mirage-raceway"]=15,

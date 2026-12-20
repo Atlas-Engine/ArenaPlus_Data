@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797796714,
-	builtText = "2026-12-20 02:58 PM",
+	built = 1797800315,
+	builtText = "2026-12-20 03:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,28 +31,28 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 0, 4, -21, 640 },
+			["Gzlol|dreamscythe"] = { 0, 4, -21, 700 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Morepower|nightslayer"] = { 28, 11, 55, 747 },
-			["Yodead|nightslayer"] = { 28, 11, -24, 747 },
-			["Gzlol|dreamscythe"] = { 9, 12, -27, 640 },
-			["Nîckolas|nightslayer"] = { 6, 2, -1, 820 },
-			["Cornyxd|nightslayer"] = { 3, 4, -16, 976 },
-			["Albinotrans|nightslayer"] = { 3, 3, -54, 957 },
-			["Cyaidiot|nightslayer"] = { 3, 3, -42, 947 },
-			["Doobmaxtwo|nightslayer"] = { 5, 1, 21, 865 },
-			["Swiftys|dreamscythe"] = { 3, 3, -16, 1039 },
-			["Triylz|nightslayer"] = { 5, 1, 2, 865 },
-			["Dillytree|dreamscythe"] = { 0, 4, -26, 731 },
-			["Dragoonii|nightslayer"] = { 1, 3, -12, 977 },
-			["Ynform|nightslayer"] = { 2, 1, 0, 1032 },
-			["Ryanin|dreamscythe"] = { 2, 0, 8, 1244 },
-			["Bananaphon|nightslayer"] = { 0, 1, -8, 817 },
-			["Cultxo|nightslayer"] = { 1, 0, 5, 1000 },
-			["Snoozin|nightslayer"] = { 1, 0, 5, 1000 },
+			["Morepower|nightslayer"] = { 28, 11, 55, 807 },
+			["Yodead|nightslayer"] = { 28, 11, -24, 807 },
+			["Gzlol|dreamscythe"] = { 9, 12, -27, 700 },
+			["Nîckolas|nightslayer"] = { 6, 2, -1, 880 },
+			["Cornyxd|nightslayer"] = { 3, 4, -16, 1036 },
+			["Albinotrans|nightslayer"] = { 3, 3, -54, 1017 },
+			["Cyaidiot|nightslayer"] = { 3, 3, -42, 1007 },
+			["Doobmaxtwo|nightslayer"] = { 5, 1, 21, 925 },
+			["Swiftys|dreamscythe"] = { 3, 3, -16, 1099 },
+			["Triylz|nightslayer"] = { 5, 1, 2, 925 },
+			["Dillytree|dreamscythe"] = { 0, 4, -26, 791 },
+			["Dragoonii|nightslayer"] = { 1, 3, -12, 1038 },
+			["Ynform|nightslayer"] = { 2, 1, 0, 1092 },
+			["Ryanin|dreamscythe"] = { 2, 0, 8, 1304 },
+			["Bananaphon|nightslayer"] = { 0, 1, -8, 877 },
+			["Cultxo|nightslayer"] = { 1, 0, 5, 1060 },
+			["Snoozin|nightslayer"] = { 1, 0, 5, 1060 },
 		},
 	},
 }
