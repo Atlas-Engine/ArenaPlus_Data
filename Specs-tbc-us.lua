@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9350 characters, read 2026-12-21 02:58 PM.
+-- Region tbc-us, 9350 characters, read 2026-12-21 03:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -8358,6 +8358,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["twistypete-nightslayer"]=111,
 	["twitchbabztv-nightslayer"]=11,
 	["twjinsun-nightslayer"]=20,
+	["twobans-nightslayer"]=61,
 	["twochomps-nightslayer"]=41,
 	["twodeep-nightslayer"]=80,
 	["twoeynation-nightslayer"]=71,
@@ -14736,7 +14737,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["nalkaria-dreamscythe"]=17,
 	["nalmuk-nightslayer"]=1,
 	["naloe-nightslayer"]=7,
-	["nameitis-dreamscythe"]=10,
+	["nameitis-dreamscythe"]=19,
 	["namkijun-nightslayer"]=5,
 	["nanaimo-nightslayer"]=11,
 	["nandazar-dreamscythe"]=18,
@@ -17694,7 +17695,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["twistypete-nightslayer"]=19,
 	["twitchbabztv-nightslayer"]=5,
 	["twjinsun-nightslayer"]=17,
-	["twobans-nightslayer"]=0,
+	["twobans-nightslayer"]=7,
 	["twochomps-nightslayer"]=7,
 	["twodeep-nightslayer"]=1,
 	["twoeynation-nightslayer"]=2,

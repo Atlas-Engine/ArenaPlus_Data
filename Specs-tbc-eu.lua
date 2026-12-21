@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-21 02:59 PM.
+-- Region tbc-eu, 9615 characters, read 2026-12-21 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2244,6 +2244,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["eanky-spineshatter"]=21,
 	["earlzmoade-spineshatter"]=70,
 	["earthtide-thunderstrike"]=110,
+	["easilyamused-thunderstrike"]=11,
 	["easyrelative-spineshatter"]=31,
 	["eatmytrap-spineshatter"]=20,
 	["eatthisboy-spineshatter"]=41,
@@ -3026,7 +3027,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["gisi-spineshatter"]=41,
 	["givemeup-spineshatter"]=31,
 	["givepvpservr-thunderstrike"]=101,
-	["givilsleg-thunderstrike"]=70,
 	["gixxeer-spineshatter"]=71,
 	["gixxer-spineshatter"]=10,
 	["gizmorc-spineshatter"]=21,
@@ -7542,6 +7542,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=21,
 	["skufessa-spineshatter"]=31,
 	["skuggnäbben-spineshatter"]=50,
+	["skullords-spineshatter"]=50,
 	["skúm-spineshatter"]=50,
 	["skurki-spineshatter"]=70,
 	["skurkish-spineshatter"]=111,
@@ -11768,6 +11769,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["eanky-spineshatter"]=24,
 	["earlzmoade-spineshatter"]=5,
 	["earthtide-thunderstrike"]=11,
+	["easilyamused-thunderstrike"]=14,
 	["easyrelative-spineshatter"]=2,
 	["eatmytrap-spineshatter"]=16,
 	["eatthisboy-spineshatter"]=3,
@@ -12560,7 +12562,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["gisi-spineshatter"]=1,
 	["givemeup-spineshatter"]=8,
 	["givepvpservr-thunderstrike"]=19,
-	["givilsleg-thunderstrike"]=4,
 	["gixxeer-spineshatter"]=5,
 	["gixxer-spineshatter"]=15,
 	["gizmorc-spineshatter"]=11,
@@ -13764,7 +13765,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["kielomyy-spineshatter"]=1,
 	["kievfiend-thunderstrike"]=1,
 	["kigemon-spineshatter"]=23,
-	["kiirbylølz-thunderstrike"]=17,
+	["kiirbylølz-thunderstrike"]=2,
 	["kiisan-spineshatter"]=13,
 	["kiise-spineshatter"]=1,
 	["kikiless-spineshatter"]=9,
@@ -17105,7 +17106,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["skepter-spineshatter"]=3,
 	["sketus-spineshatter"]=5,
 	["skilledz-spineshatter"]=10,
-	["skillexe-thunderstrike"]=3,
+	["skillexe-thunderstrike"]=19,
 	["skillmasterx-spineshatter"]=8,
 	["skillo-thunderstrike"]=19,
 	["skills-spineshatter"]=2,
@@ -17133,6 +17134,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=5,
 	["skufessa-spineshatter"]=2,
 	["skuggnäbben-spineshatter"]=3,
+	["skullords-spineshatter"]=3,
 	["skúm-spineshatter"]=2,
 	["skurki-spineshatter"]=4,
 	["skurkish-spineshatter"]=11,
