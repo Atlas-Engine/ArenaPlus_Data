@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 446 characters, 395 glyph names, read 2026-12-21 05:20 AM.
+-- Region us, 446 characters, 395 glyph names, read 2026-12-21 06:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -449,28 +449,9 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[6789]="Mortal Coil",
-	[16188]="Ancestral Swiftness",
-	[19386]="Wyvern Sting",
-	[30283]="Shadowfury",
-	[30884]="Nature's Guardian",
-	[82726]="Fervor",
-	[108273]="Windwalk Totem",
-	[108281]="Ancestral Guidance",
-	[108285]="Call of the Elements",
-	[108359]="Dark Regeneration",
-	[108371]="Harvest Life",
-	[108415]="Soul Link",
-	[108482]="Unbound Will",
-	[108499]="Grimoire of Supremacy",
-	[108503]="Grimoire of Sacrifice",
-	[108505]="Archimonde's Darkness",
 	[109212]="Spirit Bond",
 	[109248]="Binding Shot",
-	[109298]="Narrow Escape",
 	[109306]="Thrill of the Hunt",
-	[117012]="Unleashed Fury",
-	[117014]="Elemental Blast",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
 	[120679]="Dire Beast",
