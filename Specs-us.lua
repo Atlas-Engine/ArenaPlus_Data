@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-20 09:59 PM.
+-- Region us, 5203 characters, read 2026-12-20 10:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -816,7 +816,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["chumpw-raden"]=11,
 	["chunklèè-galakras"]=21,
 	["chùnli-pagle"]=51,
-	["churoxxiggar-pagle"]=20,
 	["chyse-pagle"]=80,
 	["ciapsyop-pagle"]=41,
 	["cìel-pagle"]=11,
@@ -3517,7 +3516,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["quickvanish-pagle"]=11,
 	["quinton-lei-shen"]=10,
 	["qwanya-raden"]=10,
-	["qwes-raden"]=10,
+	["qwes-raden"]=11,
 	["qzw-galakras"]=260,
 	["raasclaat-pagle"]=41,
 	["rabager-grobbulus"]=251,
@@ -4157,6 +4156,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["squanched-pagle"]=10,
 	["squeefward-pagle"]=41,
 	["squeezoh-pagle"]=11,
+	["squeezyx-raden"]=11,
 	["squeezyxx-raden"]=11,
 	["squince-pagle"]=20,
 	["squirrellyy-pagle"]=221,
@@ -5794,7 +5794,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["chunklèè-galakras"]=10,
 	["chùnli-pagle"]=10,
 	["chuppie-pagle"]=0,
-	["churoxxiggar-pagle"]=34,
+	["churoxb27f39-pagle"]=0,
 	["chyse-pagle"]=1,
 	["ciapsyop-pagle"]=12,
 	["cìel-pagle"]=10,
@@ -9324,6 +9324,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["squanched-pagle"]=7,
 	["squeefward-pagle"]=5,
 	["squeezoh-pagle"]=13,
+	["squeezyx-raden"]=4,
 	["squeezyxx-raden"]=4,
 	["squince-pagle"]=19,
 	["squirrellyy-pagle"]=17,
