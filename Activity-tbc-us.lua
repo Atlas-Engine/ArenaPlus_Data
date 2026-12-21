@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1797879512,
-	builtText = "2026-12-21 01:58 PM",
+	built = 1797883113,
+	builtText = "2026-12-21 02:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,31 +30,25 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Grazmelkan|dreamscythe"] = { 2, 8, -30, 666 },
-			["Quirkydomes|dreamscythe"] = { 2, 8, -29, 665 },
-			["Morepower|nightslayer"] = { 9, 0, 32, 691 },
-			["Yodead|nightslayer"] = { 9, 0, 30, 687 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 14, 24, -115, 666 },
-			["Quirkydomes|dreamscythe"] = { 14, 24, -113, 665 },
-			["Magechamp|nightslayer"] = { 11, 4, 71, 741 },
-			["Xandxr|nightslayer"] = { 11, 4, 114, 741 },
-			["Morepower|nightslayer"] = { 12, 2, 11, 691 },
-			["Yodead|nightslayer"] = { 12, 2, 7, 687 },
-			["Coneily|nightslayer"] = { 7, 5, 37, 846 },
-			["Thundersháft|nightslayer"] = { 7, 5, 31, 885 },
-			["Hillarybankz|nightslayer"] = { 5, 4, 8, 910 },
-			["Woodbugs|nightslayer"] = { 8, 1, 44, 912 },
-			["Ryybo|dreamscythe"] = { 3, 2, -20, 760 },
-			["Lockyoualot|nightslayer"] = { 0, 3, -44, 940 },
-			["Ashleybankz|nightslayer"] = { 1, 0, 3, 940 },
-			["Leafless|nightslayer"] = { 1, 0, 3, 940 },
-			["Shigekazu|nightslayer"] = { 1, 0, 0, 873 },
-			["Wílleh|nightslayer"] = { 1, 0, 0, 873 },
+			["Grazmelkan|dreamscythe"] = { 14, 24, -115, 726 },
+			["Quirkydomes|dreamscythe"] = { 14, 24, -113, 725 },
+			["Magechamp|nightslayer"] = { 11, 4, 71, 801 },
+			["Xandxr|nightslayer"] = { 11, 4, 114, 801 },
+			["Morepower|nightslayer"] = { 12, 2, 11, 751 },
+			["Yodead|nightslayer"] = { 12, 2, 7, 747 },
+			["Coneily|nightslayer"] = { 7, 5, 37, 906 },
+			["Thundersháft|nightslayer"] = { 7, 5, 31, 945 },
+			["Hillarybankz|nightslayer"] = { 5, 4, 8, 970 },
+			["Woodbugs|nightslayer"] = { 8, 1, 44, 972 },
+			["Ryybo|dreamscythe"] = { 3, 2, -20, 820 },
+			["Lockyoualot|nightslayer"] = { 0, 3, -44, 1000 },
+			["Ashleybankz|nightslayer"] = { 1, 0, 3, 1000 },
+			["Leafless|nightslayer"] = { 1, 0, 3, 1000 },
+			["Shigekazu|nightslayer"] = { 1, 0, 0, 933 },
+			["Wílleh|nightslayer"] = { 1, 0, 0, 933 },
 		},
 	},
 }

@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-21 02:00 PM.
+-- Region eu, season 14, read 2026-12-21 03:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-21 02:00 PM",
-	checkedEpoch = 1797879608,
+	checked = "2026-12-21 03:00 PM",
+	checkedEpoch = 1797883208,
 	snapshot = "2026-12-21 17:14",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -4552,7 +4552,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=4510, name="Eatmyshield", realm="shekzeer", rating=1636, won=23, lost=19, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=4510, name="Jesi", realm="norushen", rating=1636, won=52, lost=68, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=4510, name="Nosurrend", realm="garalon", rating=1636, won=61, lost=89, faction="HORDE", dr=0, dk=0 },
-		{ rank=4510, name="Struviouse", realm="hoptallus", rating=1636, won=23, lost=21, faction="ALLIANCE" },
+		{ rank=4510, name="Struviouse", realm="hoptallus", rating=1636, won=23, lost=25, faction="ALLIANCE" },
 		{ rank=4510, name="Wuxien", realm="shekzeer", rating=1636, won=31, lost=86, faction="ALLIANCE", mr=1643, dr=0, dk=0 },
 		{ rank=4516, name="Daozheng", realm="everlook", rating=1635, won=41, lost=46, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=4516, name="Falkìne", realm="auberdine", rating=1635, won=27, lost=35, faction="ALLIANCE", dr=0, dk=1 },
