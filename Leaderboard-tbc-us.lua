@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-20 11:58 PM.
+-- Region tbc-us, season 3, read 2026-12-21 12:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-20 11:58 PM",
-	checkedEpoch = 1797829095,
+	checked = "2026-12-21 12:58 AM",
+	checkedEpoch = 1797832696,
 	snapshot = "2026-12-21 03:19",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -568,8 +568,8 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=522, name="Thatdruid", realm="nightslayer", rating=2129, won=46, lost=29, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=522, name="Zirenn", realm="nightslayer", rating=2129, won=61, lost=33, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=531, name="Manlawlol", realm="nightslayer", rating=2128, won=55, lost=34, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=531, name="Shigekazu", realm="nightslayer", rating=2128, won=719, lost=643, faction="HORDE", mr=2202, dr=0, dk=0 },
-		{ rank=531, name="Wílleh", realm="nightslayer", rating=2128, won=771, lost=705, faction="HORDE", mr=2202, dr=0, dk=0 },
+		{ rank=531, name="Shigekazu", realm="nightslayer", rating=2128, won=720, lost=643, faction="HORDE", mr=2202, dr=0, dk=0 },
+		{ rank=531, name="Wílleh", realm="nightslayer", rating=2128, won=772, lost=705, faction="HORDE", mr=2202, dr=0, dk=0 },
 		{ rank=531, name="Xooji", realm="nightslayer", rating=2128, won=232, lost=197, faction="HORDE", mr=2186, dr=0, dk=0 },
 		{ rank=535, name="Cinar", realm="dreamscythe", rating=2127, won=73, lost=57, faction="ALLIANCE", mr=2137, dr=0, dk=0 },
 		{ rank=535, name="Earpugsqt", realm="nightslayer", rating=2127, won=138, lost=111, faction="ALLIANCE", dr=0, dk=0 },
