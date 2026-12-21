@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5203 characters, read 2026-12-21 12:59 AM.
+-- Region us, 5205 characters, read 2026-12-21 01:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1454,6 +1454,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["faiders-raden"]=11,
 	["failaxz-raden"]=11,
 	["fakalofa-galakras"]=20,
+	["fakeamiris-benediction"]=11,
 	["faketáximan-raden"]=41,
 	["faketrapz-raden"]=11,
 	["fakuulkd-raden"]=10,
@@ -2232,6 +2233,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["jellierolls-pagle"]=11,
 	["jellybeans-raden"]=41,
 	["jellytugger-raden"]=10,
+	["jerodox-pagle"]=10,
 	["jerryjuve-lei-shen"]=41,
 	["jesse-raden"]=10,
 	["jestymar-raden"]=11,
@@ -2882,6 +2884,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["minioutragé-raden"]=11,
 	["minizengirl-raden"]=71,
 	["minutex-raden"]=41,
+	["miposhká-lei-shen"]=11,
 	["mismarjorie-galakras"]=81,
 	["misprëdictio-nazgrim"]=51,
 	["missmama-galakras"]=41,
@@ -5794,7 +5797,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["chunklèè-galakras"]=10,
 	["chùnli-pagle"]=10,
 	["chuppie-pagle"]=0,
-	["churoxb27f39-pagle"]=0,
 	["chyse-pagle"]=1,
 	["ciapsyop-pagle"]=12,
 	["cìel-pagle"]=10,
@@ -6466,6 +6468,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["faiders-raden"]=3,
 	["failaxz-raden"]=3,
 	["fakalofa-galakras"]=10,
+	["fakeamiris-benediction"]=14,
 	["faketáximan-raden"]=5,
 	["faketrapz-raden"]=20,
 	["fakuulkd-raden"]=7,
@@ -7279,6 +7282,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["jellierolls-pagle"]=4,
 	["jellybeans-raden"]=3,
 	["jellytugger-raden"]=24,
+	["jerodox-pagle"]=29,
 	["jerryjuve-lei-shen"]=5,
 	["jerryyer-raden"]=0,
 	["jerth-raden"]=0,
@@ -7966,6 +7970,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["minizengirl-raden"]=10,
 	["minorsins-raden"]=0,
 	["minutex-raden"]=17,
+	["miposhká-lei-shen"]=26,
 	["miposhká-raden"]=0,
 	["mismarjorie-galakras"]=3,
 	["misprëdictio-nazgrim"]=21,
@@ -8153,7 +8158,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nc-lei-shen"]=7,
 	["neac-pagle"]=21,
 	["neat-immerseus"]=24,
-	["nebubanana-raden"]=28,
+	["nebubanana-raden"]=8,
 	["nebuboom-nazgrim"]=17,
 	["nebugrape-raden"]=8,
 	["nebupeach-nazgrim"]=8,
@@ -8208,7 +8213,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nihcnims-pagle"]=29,
 	["nik-galakras"]=0,
 	["nikkah-lei-shen"]=13,
-	["nikotina-galakras"]=14,
+	["nikotina-galakras"]=29,
 	["nili-pagle"]=28,
 	["nilio-raden"]=1,
 	["nimíx-pagle"]=6,
