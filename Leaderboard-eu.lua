@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-21 05:00 PM.
+-- Region eu, season 14, read 2026-12-21 06:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-21 05:00 PM",
-	checkedEpoch = 1797890406,
+	checked = "2026-12-21 06:00 PM",
+	checkedEpoch = 1797894006,
 	snapshot = "2026-12-21 20:14",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -65,13 +65,13 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=24, name="Juicedog", realm="shekzeer", rating=2799, won=140, lost=33, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=25, name="Aereus", realm="shekzeer", rating=2794, won=184, lost=100, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=26, name="Királyfickó", realm="shekzeer", rating=2787, won=383, lost=204, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=27, name="Fiftyzen", realm="everlook", rating=2780, won=143, lost=57, faction="ALLIANCE", mr=2792, dr=-12, dk=1 },
-		{ rank=28, name="Cavitonnee", realm="everlook", rating=2777, won=154, lost=78, faction="ALLIANCE", mr=2789, dr=-12, dk=1 },
-		{ rank=28, name="Madaurpapa", realm="shekzeer", rating=2777, won=164, lost=43, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=30, name="Jâgerr", realm="shekzeer", rating=2776, won=190, lost=129, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=31, name="Yhwatch", realm="shekzeer", rating=2773, won=372, lost=152, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=32, name="Flárin", realm="shekzeer", rating=2765, won=205, lost=119, faction="ALLIANCE", mr=2783, dr=0, dk=0 },
-		{ rank=33, name="Squêêzýx", realm="shekzeer", rating=2763, won=103, lost=7, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=27, name="Madaurpapa", realm="shekzeer", rating=2777, won=164, lost=43, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=28, name="Jâgerr", realm="shekzeer", rating=2776, won=190, lost=129, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=29, name="Yhwatch", realm="shekzeer", rating=2773, won=372, lost=152, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=30, name="Fiftyzen", realm="everlook", rating=2766, won=145, lost=59, faction="ALLIANCE", mr=2792, dr=-26, dk=4 },
+		{ rank=31, name="Flárin", realm="shekzeer", rating=2765, won=205, lost=119, faction="ALLIANCE", mr=2783, dr=0, dk=-1 },
+		{ rank=32, name="Cavitonnee", realm="everlook", rating=2763, won=156, lost=80, faction="ALLIANCE", mr=2789, dr=-26, dk=5 },
+		{ rank=32, name="Squêêzýx", realm="shekzeer", rating=2763, won=103, lost=7, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=34, name="Vercettix", realm="shekzeer", rating=2762, won=113, lost=29, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=34, name="Xladerinø", realm="shekzeer", rating=2762, won=133, lost=60, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=36, name="Bakomba", realm="shekzeer", rating=2754, won=297, lost=194, faction="ALLIANCE", mr=2770, dr=0, dk=0 },
