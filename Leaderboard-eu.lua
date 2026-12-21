@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-20 09:00 PM.
+-- Region eu, season 14, read 2026-12-20 10:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-20 09:00 PM",
-	checkedEpoch = 1797818407,
-	snapshot = "2026-12-20 23:14",
+	checked = "2026-12-20 10:00 PM",
+	checkedEpoch = 1797822007,
+	snapshot = "2026-12-21 02:14",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1047 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2949, won=192, lost=38, faction="ALLIANCE", dr=0, dk=0 },
@@ -5044,7 +5044,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=5000, name="Givroz", realm="auberdine", rating=1581, won=20, lost=15, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=5000, name="Slipknota", realm="shekzeer", rating=1581, won=36, lost=52, faction="ALLIANCE", dr=0, dk=2 },
 	},
-	[2] = {  -- 3v3, 696 places, down to rating 833
+	[2] = {  -- 3v3, 695 places, down to rating 860
 		{ rank=1, name="Eternàl", realm="shekzeer", rating=2929, won=138, lost=12, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=2, name="Hugsnotdrugs", realm="shekzeer", rating=2917, won=136, lost=13, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=3, name="Lkdsjciks", realm="shekzeer", rating=2910, won=129, lost=20, faction="ALLIANCE", dr=0, dk=0 },
@@ -5693,7 +5693,6 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=645, name="Slowjamz", realm="everlook", rating=861, won=9, lost=5, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=645, name="Thylé", realm="norushen", rating=861, won=9, lost=16, faction="HORDE", dr=0, dk=-1 },
 		{ rank=648, name="Whoppa", realm="shekzeer", rating=860, won=9, lost=4, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=649, name="Нилиссит", realm="flamegor", rating=833, won=9, lost=4, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=650, name="Chìpolata", realm="auberdine", rating=768, won=8, lost=39, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=650, name="Ellitta", realm="everlook", rating=768, won=8, lost=12, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=650, name="Fearbreaker", realm="shekzeer", rating=768, won=8, lost=19, faction="ALLIANCE", dr=0, dk=-1 },
