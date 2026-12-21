@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-21 06:59 AM.
+-- Region us, 5202 characters, read 2026-12-21 07:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1534,7 +1534,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["firecano-raden"]=10,
 	["fireflamelol-pagle"]=41,
 	["firegangsrt-raden"]=11,
-	["firegegg-pagle"]=50,
 	["fisherpete-arugal-au"]=10,
 	["fistenjoyer-raden"]=11,
 	["fistfurryz-pagle"]=10,
@@ -1710,6 +1709,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["gezzel-raden"]=11,
 	["gfdclaws-raden"]=10,
 	["ggholy-galakras"]=101,
+	["ggodg-pagle"]=50,
 	["ggrenz-pagle"]=10,
 	["ghanic-pagle"]=11,
 	["ghizzlane-galakras"]=101,
@@ -6552,7 +6552,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["firecano-raden"]=11,
 	["fireflamelol-pagle"]=17,
 	["firegangsrt-raden"]=1,
-	["firegegg-pagle"]=11,
 	["fisherpete-arugal-au"]=25,
 	["fistenjoyer-raden"]=4,
 	["fistfurryz-pagle"]=10,
@@ -6731,6 +6730,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["gezzel-raden"]=21,
 	["gfdclaws-raden"]=10,
 	["ggholy-galakras"]=32,
+	["ggodg-pagle"]=11,
 	["ggrenz-pagle"]=7,
 	["ghanic-pagle"]=10,
 	["ghizzlane-galakras"]=9,

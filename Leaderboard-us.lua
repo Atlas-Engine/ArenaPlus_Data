@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-21 06:59 AM.
+-- Region us, season 14, read 2026-12-21 07:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,9 +35,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-21 06:59 AM",
-	checkedEpoch = 1797854368,
-	snapshot = "2026-12-21 09:14",
+	checked = "2026-12-21 07:59 AM",
+	checkedEpoch = 1797857968,
+	snapshot = "2026-12-21 12:14",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1131 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
@@ -3531,7 +3531,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=3489, name="Cathm", realm="raden", rating=1719, won=29, lost=23, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=3489, name="Choosen", realm="pagle", rating=1719, won=58, lost=63, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=3489, name="Diviñe", realm="pagle", rating=1719, won=34, lost=25, faction="HORDE", dr=0, dk=1 },
-		{ rank=3489, name="Firegegg", realm="pagle", rating=1719, won=1374, lost=2360, faction="HORDE", mr=1727, dr=-8, dk=68 },
+		{ rank=3489, name="Ggodg", realm="pagle", rating=1719, won=1374, lost=2360, faction="HORDE" },
 		{ rank=3489, name="Jirensenpai", realm="pagle", rating=1719, won=35, lost=23, faction="HORDE", dr=0, dk=1 },
 		{ rank=3489, name="Kasmein", realm="pagle", rating=1719, won=48, lost=62, faction="HORDE", mr=1765, dr=0, dk=1 },
 		{ rank=3489, name="Lacrossè", realm="pagle", rating=1719, won=41, lost=54, faction="ALLIANCE", mr=1734, dr=0, dk=1 },
