@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-21 01:00 PM.
+-- Region eu, season 14, read 2026-12-21 02:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-21 01:00 PM",
-	checkedEpoch = 1797876008,
+	checked = "2026-12-21 02:00 PM",
+	checkedEpoch = 1797879608,
 	snapshot = "2026-12-21 17:14",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -403,13 +403,13 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=362, name="Erzfeínd", realm="everlook", rating=2392, won=86, lost=57, faction="HORDE", mr=2418, dr=0, dk=0 },
 		{ rank=362, name="Topshotta", realm="everlook", rating=2392, won=136, lost=129, faction="ALLIANCE", mr=2461, dr=0, dk=0 },
 		{ rank=364, name="Pupsik", realm="shekzeer", rating=2391, won=62, lost=31, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=364, name="Savexx", realm="shekzeer", rating=2391, won=566, lost=586, faction="ALLIANCE", mr=2549, dr=-27, dk=52 },
-		{ rank=366, name="Zabir", realm="everlook", rating=2390, won=179, lost=156, faction="ALLIANCE", mr=2413, dr=22, dk=-39 },
-		{ rank=367, name="Abdiwallahi", realm="shekzeer", rating=2389, won=86, lost=57, faction="ALLIANCE", mr=2460, dr=0, dk=2 },
-		{ rank=368, name="Ógstreet", realm="shekzeer", rating=2388, won=97, lost=85, faction="ALLIANCE", mr=2407, dr=0, dk=2 },
-		{ rank=369, name="Keydan", realm="ook-ook", rating=2387, won=81, lost=55, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=369, name="Otexzz", realm="shekzeer", rating=2387, won=142, lost=126, faction="ALLIANCE", mr=2406, dr=0, dk=2 },
-		{ rank=369, name="Sýgýtt", realm="shekzeer", rating=2387, won=142, lost=126, faction="ALLIANCE", mr=2406, dr=0, dk=2 },
+		{ rank=365, name="Zabir", realm="everlook", rating=2390, won=179, lost=156, faction="ALLIANCE", mr=2413, dr=22, dk=-40 },
+		{ rank=366, name="Abdiwallahi", realm="shekzeer", rating=2389, won=86, lost=57, faction="ALLIANCE", mr=2460, dr=0, dk=1 },
+		{ rank=367, name="Ógstreet", realm="shekzeer", rating=2388, won=97, lost=85, faction="ALLIANCE", mr=2407, dr=0, dk=1 },
+		{ rank=368, name="Keydan", realm="ook-ook", rating=2387, won=81, lost=55, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=368, name="Otexzz", realm="shekzeer", rating=2387, won=142, lost=126, faction="ALLIANCE", mr=2406, dr=0, dk=1 },
+		{ rank=368, name="Savexx", realm="shekzeer", rating=2387, won=566, lost=587, faction="ALLIANCE", mr=2549, dr=-31, dk=56 },
+		{ rank=368, name="Sýgýtt", realm="shekzeer", rating=2387, won=142, lost=126, faction="ALLIANCE", mr=2406, dr=0, dk=1 },
 		{ rank=372, name="Awuawoawawow", realm="shekzeer", rating=2386, won=89, lost=54, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=372, name="Jaack", realm="shekzeer", rating=2386, won=236, lost=189, faction="ALLIANCE", mr=2410, dr=0, dk=2 },
 		{ rank=374, name="Cuckquatre", realm="shekzeer", rating=2385, won=134, lost=71, faction="ALLIANCE", mr=2496, dr=0, dk=2 },
