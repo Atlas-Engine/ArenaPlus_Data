@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-22 03:59 AM.
+-- Region us, 5204 characters, read 2026-12-22 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3720,6 +3720,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["rokh-pagle"]=20,
 	["role-galakras"]=21,
 	["rollwon-raden"]=10,
+	["romanticide-raden"]=10,
 	["romdruid-pagle"]=61,
 	["röninraged-galakras"]=21,
 	["ronsol-nazgrim"]=20,
@@ -4815,6 +4816,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["xanacs-nazgrim"]=101,
 	["xanaxlolz-galakras"]=41,
 	["xander-raden"]=11,
+	["xandxr-raden"]=11,
 	["xanybar-raden"]=41,
 	["xaravi-raden"]=11,
 	["xatica-pagle"]=41,
@@ -7152,7 +7154,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["illumna-grobbulus"]=24,
 	["ilnicoll-pagle"]=2,
 	["ilockedyouup-pagle"]=24,
-	["ilockthis-galakras"]=28,
+	["ilockthis-galakras"]=8,
 	["iloveyouxx-raden"]=0,
 	["ilpeguerosll-pagle"]=1,
 	["ilpilgrim-raden"]=7,
@@ -7614,7 +7616,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["leonidasxl-pagle"]=4,
 	["leowna-pagle"]=2,
 	["leownaa-pagle"]=2,
-	["lepson-nazgrim"]=7,
+	["lepson-nazgrim"]=23,
 	["lequavious-pagle"]=7,
 	["lester-raden"]=3,
 	["lesthoukov-pagle"]=3,
@@ -8847,6 +8849,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["rokh-pagle"]=3,
 	["role-galakras"]=20,
 	["rollwon-raden"]=10,
+	["romanticide-raden"]=1,
 	["romdruid-pagle"]=5,
 	["rompah-raden"]=0,
 	["röninraged-galakras"]=7,
@@ -9487,7 +9490,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["takyto-nazgrim"]=16,
 	["talksíck-pagle"]=1,
 	["tamerac-raden"]=28,
-	["tamerak-raden"]=28,
+	["tamerak-raden"]=8,
 	["tamhee-immerseus"]=4,
 	["tammyjane-pagle"]=16,
 	["tamnar-immerseus"]=20,
@@ -10010,6 +10013,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["xanacs-nazgrim"]=10,
 	["xanaxlolz-galakras"]=12,
 	["xander-raden"]=24,
+	["xandxr-raden"]=24,
 	["xanybar-raden"]=17,
 	["xaravi-raden"]=9,
 	["xatica-pagle"]=29,
