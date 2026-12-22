@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9614 characters, read 2026-12-22 02:59 PM.
+-- Region tbc-eu, 9615 characters, read 2026-12-22 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1750,6 +1750,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["deâdeye-spineshatter"]=21,
 	["deadgcd-spineshatter"]=71,
 	["deadgi-spineshatter"]=50,
+	["deadhost-spineshatter"]=50,
 	["deadlaady-spineshatter"]=51,
 	["deadlol-spineshatter"]=11,
 	["deadlycut-spineshatter"]=50,
@@ -10094,7 +10095,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["badpreist-spineshatter"]=2,
 	["badsophie-spineshatter"]=3,
 	["badsyrup-spineshatter"]=17,
-	["bæbïanø-spineshatter"]=4,
+	["bæbïanø-spineshatter"]=9,
 	["bæddy-thunderstrike"]=9,
 	["baeerrys-spineshatter"]=2,
 	["bagaren-spineshatter"]=22,
@@ -10379,7 +10380,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["blarrytotem-spineshatter"]=12,
 	["blasfem-spineshatter"]=7,
 	["blastman-spineshatter"]=9,
-	["blasttortle-spineshatter"]=18,
+	["blasttortle-spineshatter"]=14,
 	["blazebleed-thunderstrike"]=15,
 	["blazedberry-spineshatter"]=7,
 	["blazedx-spineshatter"]=3,
@@ -11204,7 +11205,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["dapqueue-spineshatter"]=2,
 	["darâ-spineshatter"]=1,
 	["darckness-spineshatter"]=1,
-	["darcula-thunderstrike"]=17,
+	["darcula-thunderstrike"]=2,
 	["daregii-spineshatter"]=5,
 	["darffle-spineshatter"]=12,
 	["dargonsalyer-spineshatter"]=3,
@@ -11270,6 +11271,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["deâdeye-spineshatter"]=11,
 	["deadgcd-spineshatter"]=9,
 	["deadgi-spineshatter"]=17,
+	["deadhost-spineshatter"]=17,
 	["deadlaady-spineshatter"]=3,
 	["deadlol-spineshatter"]=3,
 	["deadlycut-spineshatter"]=3,
@@ -14624,7 +14626,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["mdamazingx-spineshatter"]=1,
 	["mdâx-spineshatter"]=25,
 	["mdfast-spineshatter"]=17,
-	["mdmaxlockx-spineshatter"]=13,
+	["mdmaxlockx-spineshatter"]=18,
 	["mdmazing-thunderstrike"]=11,
 	["mds-spineshatter"]=11,
 	["mdutilleul-spineshatter"]=7,
@@ -14937,7 +14939,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["mørtlock-spineshatter"]=11,
 	["mortlol-spineshatter"]=3,
 	["moschlord-spineshatter"]=23,
-	["moscuerta-spineshatter"]=10,
+	["moscuerta-spineshatter"]=7,
 	["mósha-thunderstrike"]=2,
 	["moshmongo-spineshatter"]=12,
 	["moshu-thunderstrike"]=4,
@@ -15457,7 +15459,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["nurfzy-spineshatter"]=1,
 	["nurofen-spineshatter"]=1,
 	["nushak-thunderstrike"]=26,
-	["nutcracky-spineshatter"]=9,
+	["nutcracky-spineshatter"]=4,
 	["nutellaskurk-spineshatter"]=3,
 	["nutlust-spineshatter"]=23,
 	["nuttý-spineshatter"]=15,
