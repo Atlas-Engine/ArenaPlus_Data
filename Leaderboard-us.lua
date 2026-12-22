@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-22 03:59 PM.
+-- Region us, season 14, read 2026-12-22 04:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,9 +35,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-22 03:59 PM",
-	checkedEpoch = 1797973171,
-	snapshot = "2026-12-22 18:17",
+	checked = "2026-12-22 04:59 PM",
+	checkedEpoch = 1797976769,
+	snapshot = "2026-12-22 21:17",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1133 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
@@ -3000,7 +3000,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=2957, name="Crysisdeath", realm="pagle", rating=1778, won=55, lost=55, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=2957, name="Heliós", realm="nazgrim", rating=1778, won=41, lost=37, faction="HORDE", dr=0, dk=4 },
 		{ rank=2957, name="Hisokä", realm="raden", rating=1778, won=248, lost=274, faction="ALLIANCE", dr=0, dk=4 },
-		{ rank=2957, name="Holidayhamii", realm="pagle", rating=1778, won=615, lost=911, faction="ALLIANCE", mr=2013, dr=-76, dk=567 },
+		{ rank=2957, name="Iimahyadiloh", realm="pagle", rating=1778, won=615, lost=911, faction="ALLIANCE" },
 		{ rank=2957, name="Ipeelufeel", realm="pagle", rating=1778, won=50, lost=93, faction="HORDE", dr=0, dk=4 },
 		{ rank=2957, name="Kárin", realm="nazgrim", rating=1778, won=31, lost=36, faction="HORDE", dr=0, dk=4 },
 		{ rank=2957, name="Ktm", realm="lei-shen", rating=1778, won=55, lost=92, faction="HORDE", dr=0, dk=4 },
@@ -5665,7 +5665,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=617, name="Crimsonvow", realm="pagle", rating=1245, won=13, lost=20, faction="HORDE", dr=0, dk=-1 },
 		{ rank=617, name="Mindlessjack", realm="raden", rating=1245, won=13, lost=10, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=619, name="Ttawdirg", realm="pagle", rating=1244, won=13, lost=6, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=620, name="Holidayhamii", realm="pagle", rating=1243, won=13, lost=22, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=620, name="Iimahyadiloh", realm="pagle", rating=1243, won=13, lost=22, faction="ALLIANCE" },
 		{ rank=620, name="Onepiecem", realm="pagle", rating=1243, won=13, lost=6, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=622, name="Balsymonk", realm="raden", rating=1241, won=13, lost=30, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=622, name="Dunardel", realm="raden", rating=1241, won=13, lost=36, faction="ALLIANCE", dr=0, dk=-1 },

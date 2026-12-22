@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-12-22 03:59 PM.
+-- Region us, 5204 characters, read 2026-12-22 04:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1968,7 +1968,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["hojosatoru-raden"]=11,
 	["hojreplol-raden"]=11,
 	["hojville-pagle"]=10,
-	["holidayhamii-pagle"]=10,
 	["holmz-pagle"]=40,
 	["holtxd-raden"]=11,
 	["holyangelz-pagle"]=10,
@@ -2098,6 +2097,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["ihealufeelz-pagle"]=100,
 	["ihuntyourmum-arugal-au"]=10,
 	["iightz-raden"]=11,
+	["iimahyadiloh-pagle"]=100,
 	["ikillondc-raden"]=41,
 	["ikillufeel-pagle"]=50,
 	["ikillufeelz-pagle"]=80,
@@ -7005,7 +7005,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["hojosatoru-raden"]=16,
 	["hojreplol-raden"]=16,
 	["hojville-pagle"]=16,
-	["holidayhamii-pagle"]=2,
 	["holmz-pagle"]=3,
 	["holtxd-raden"]=7,
 	["holyangelz-pagle"]=2,
@@ -7139,6 +7138,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ihealufeelz-pagle"]=2,
 	["ihuntyourmum-arugal-au"]=3,
 	["iightz-raden"]=9,
+	["iimahyadiloh-pagle"]=2,
 	["ikillondc-raden"]=4,
 	["ikillufeel-pagle"]=24,
 	["ikillufeelz-pagle"]=20,
