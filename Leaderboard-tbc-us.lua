@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-22 09:58 AM.
+-- Region tbc-us, season 3, read 2026-12-22 10:58 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,9 +32,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-22 09:58 AM",
-	checkedEpoch = 1797951495,
-	snapshot = "2026-12-22 12:19",
+	checked = "2026-12-22 10:58 AM",
+	checkedEpoch = 1797955095,
+	snapshot = "2026-12-22 15:20",
 
 	[1] = {  -- 2v2, 5005 places, down to rating 1486 -- the API stops here, short of the cutoff
 		{ rank=1, name="Mosquietos", realm="nightslayer", rating=2700, won=381, lost=115, faction="HORDE", dr=0, dk=0 },
@@ -627,25 +627,25 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=588, name="Adequacy", realm="nightslayer", rating=2111, won=161, lost=140, faction="ALLIANCE", mr=2154, dr=0, dk=-3 },
 		{ rank=588, name="Jangilso", realm="nightslayer", rating=2111, won=58, lost=21, faction="ALLIANCE", dr=0, dk=-3 },
 		{ rank=588, name="Ohe", realm="nightslayer", rating=2111, won=178, lost=157, faction="ALLIANCE", mr=2154, dr=0, dk=-3 },
-		{ rank=591, name="Apríll", realm="nightslayer", rating=2110, won=483, lost=365, faction="ALLIANCE", mr=2260, dr=0, dk=-4 },
-		{ rank=591, name="Leetpre", realm="nightslayer", rating=2110, won=78, lost=60, faction="ALLIANCE", dr=0, dk=-4 },
-		{ rank=591, name="Loko", realm="nightslayer", rating=2110, won=171, lost=151, faction="ALLIANCE", dr=0, dk=-4 },
-		{ rank=594, name="Explicitlul", realm="nightslayer", rating=2109, won=51, lost=22, faction="ALLIANCE", mr=2131, dr=0, dk=-4 },
-		{ rank=594, name="Midi", realm="nightslayer", rating=2109, won=214, lost=196, faction="HORDE", mr=2151, dr=0, dk=-4 },
-		{ rank=594, name="Niceguycanni", realm="nightslayer", rating=2109, won=516, lost=489, faction="HORDE", mr=2169, dr=0, dk=-4 },
-		{ rank=594, name="Praísed", realm="nightslayer", rating=2109, won=73, lost=47, faction="ALLIANCE", dr=0, dk=-4 },
-		{ rank=598, name="Esfandina", realm="nightslayer", rating=2108, won=58, lost=44, faction="HORDE", mr=2118, dr=0, dk=-4 },
-		{ rank=598, name="Gâtêkèépêr", realm="nightslayer", rating=2108, won=62, lost=39, faction="HORDE", dr=0, dk=-4 },
-		{ rank=598, name="Kyer", realm="nightslayer", rating=2108, won=305, lost=220, faction="ALLIANCE", mr=2267, dr=0, dk=-4 },
-		{ rank=598, name="Ultrah", realm="nightslayer", rating=2108, won=50, lost=28, faction="ALLIANCE", dr=0, dk=-4 },
-		{ rank=602, name="Dinnamon", realm="dreamscythe", rating=2107, won=144, lost=128, faction="HORDE", dr=0, dk=-4 },
-		{ rank=602, name="Displease", realm="nightslayer", rating=2107, won=300, lost=266, faction="ALLIANCE", mr=2124, dr=0, dk=-4 },
-		{ rank=602, name="Voxbox", realm="nightslayer", rating=2107, won=77, lost=57, faction="ALLIANCE", dr=0, dk=-4 },
-		{ rank=605, name="Kaobeecee", realm="nightslayer", rating=2106, won=619, lost=578, faction="ALLIANCE", dr=0, dk=-4 },
-		{ rank=605, name="Suavemate", realm="nightslayer", rating=2106, won=56, lost=31, faction="ALLIANCE", dr=0, dk=-4 },
-		{ rank=605, name="Zukralol", realm="dreamscythe", rating=2106, won=77, lost=57, faction="ALLIANCE", mr=2112, dr=0, dk=-4 },
-		{ rank=608, name="Chancesxd", realm="nightslayer", rating=2105, won=88, lost=56, faction="ALLIANCE", mr=2156, dr=0, dk=-4 },
-		{ rank=608, name="Rmbrain", realm="nightslayer", rating=2105, won=81, lost=45, faction="HORDE", mr=2147, dr=68, dk=-269 },
+		{ rank=588, name="Rmbrain", realm="nightslayer", rating=2111, won=85, lost=45, faction="HORDE", mr=2147, dr=74, dk=-289 },
+		{ rank=592, name="Apríll", realm="nightslayer", rating=2110, won=483, lost=365, faction="ALLIANCE", mr=2260, dr=0, dk=-3 },
+		{ rank=592, name="Leetpre", realm="nightslayer", rating=2110, won=78, lost=60, faction="ALLIANCE", dr=0, dk=-3 },
+		{ rank=592, name="Loko", realm="nightslayer", rating=2110, won=171, lost=151, faction="ALLIANCE", dr=0, dk=-3 },
+		{ rank=595, name="Explicitlul", realm="nightslayer", rating=2109, won=51, lost=22, faction="ALLIANCE", mr=2131, dr=0, dk=-3 },
+		{ rank=595, name="Midi", realm="nightslayer", rating=2109, won=214, lost=196, faction="HORDE", mr=2151, dr=0, dk=-3 },
+		{ rank=595, name="Niceguycanni", realm="nightslayer", rating=2109, won=516, lost=489, faction="HORDE", mr=2169, dr=0, dk=-3 },
+		{ rank=595, name="Praísed", realm="nightslayer", rating=2109, won=73, lost=47, faction="ALLIANCE", dr=0, dk=-3 },
+		{ rank=599, name="Esfandina", realm="nightslayer", rating=2108, won=58, lost=44, faction="HORDE", mr=2118, dr=0, dk=-3 },
+		{ rank=599, name="Gâtêkèépêr", realm="nightslayer", rating=2108, won=62, lost=39, faction="HORDE", dr=0, dk=-3 },
+		{ rank=599, name="Kyer", realm="nightslayer", rating=2108, won=305, lost=220, faction="ALLIANCE", mr=2267, dr=0, dk=-3 },
+		{ rank=599, name="Ultrah", realm="nightslayer", rating=2108, won=50, lost=28, faction="ALLIANCE", dr=0, dk=-3 },
+		{ rank=603, name="Dinnamon", realm="dreamscythe", rating=2107, won=144, lost=128, faction="HORDE", dr=0, dk=-3 },
+		{ rank=603, name="Displease", realm="nightslayer", rating=2107, won=300, lost=266, faction="ALLIANCE", mr=2124, dr=0, dk=-3 },
+		{ rank=603, name="Voxbox", realm="nightslayer", rating=2107, won=77, lost=57, faction="ALLIANCE", dr=0, dk=-3 },
+		{ rank=606, name="Kaobeecee", realm="nightslayer", rating=2106, won=619, lost=578, faction="ALLIANCE", dr=0, dk=-3 },
+		{ rank=606, name="Suavemate", realm="nightslayer", rating=2106, won=56, lost=31, faction="ALLIANCE", dr=0, dk=-3 },
+		{ rank=606, name="Zukralol", realm="dreamscythe", rating=2106, won=77, lost=57, faction="ALLIANCE", mr=2112, dr=0, dk=-3 },
+		{ rank=609, name="Chancesxd", realm="nightslayer", rating=2105, won=88, lost=56, faction="ALLIANCE", mr=2156, dr=0, dk=-3 },
 		{ rank=610, name="Fahzoo", realm="nightslayer", rating=2104, won=62, lost=45, faction="ALLIANCE", dr=0, dk=-3 },
 		{ rank=610, name="Ironfox", realm="nightslayer", rating=2104, won=980, lost=877, faction="HORDE", mr=2108, dr=0, dk=-3 },
 		{ rank=610, name="Isofrog", realm="nightslayer", rating=2104, won=198, lost=165, faction="ALLIANCE", dr=0, dk=-3 },
