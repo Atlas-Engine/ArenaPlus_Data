@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9615 characters, read 2026-12-21 05:59 PM.
+-- Region tbc-eu, 9614 characters, read 2026-12-21 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2244,7 +2244,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["eanky-spineshatter"]=21,
 	["earlzmoade-spineshatter"]=70,
 	["earthtide-thunderstrike"]=110,
-	["easilyamused-thunderstrike"]=11,
 	["easyrelative-spineshatter"]=31,
 	["eatmytrap-spineshatter"]=20,
 	["eatthisboy-spineshatter"]=41,
@@ -11769,7 +11768,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["eanky-spineshatter"]=24,
 	["earlzmoade-spineshatter"]=5,
 	["earthtide-thunderstrike"]=11,
-	["easilyamused-thunderstrike"]=13,
 	["easyrelative-spineshatter"]=2,
 	["eatmytrap-spineshatter"]=16,
 	["eatthisboy-spineshatter"]=3,
@@ -12287,7 +12285,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["flexyx-spineshatter"]=12,
 	["flimgirl-spineshatter"]=3,
 	["flimman-spineshatter"]=3,
-	["flindy-spineshatter"]=22,
+	["flindy-spineshatter"]=5,
 	["flinganx-spineshatter"]=9,
 	["flipmode-spineshatter"]=5,
 	["flippu-thunderstrike"]=5,
