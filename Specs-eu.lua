@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5377 characters, read 2026-12-22 08:00 AM.
+-- Region eu, 5377 characters, read 2026-12-22 09:00 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6136,7 +6136,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["deathspark-mirage-raceway"]=33,
 	["deathwarr-shekzeer"]=1,
 	["deathwàrs-auberdine"]=1,
-	["decader-norushen"]=24,
+	["decader-norushen"]=26,
 	["deepfreezee-shekzeer"]=2,
 	["deepfull-shekzeer"]=2,
 	["deepoxy-shekzeer"]=6,
@@ -6928,7 +6928,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["holygeneral-shekzeer"]=5,
 	["holygodx-auberdine"]=30,
 	["holyknightlx-shekzeer"]=5,
-	["holylax-garalon"]=12,
+	["holylax-garalon"]=22,
 	["holylightx-shekzeer"]=15,
 	["holymarry-shekzeer"]=5,
 	["holyneff-shekzeer"]=15,
