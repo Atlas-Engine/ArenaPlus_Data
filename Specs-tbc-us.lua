@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9350 characters, read 2026-12-21 06:58 PM.
+-- Region tbc-us, 9350 characters, read 2026-12-21 07:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -10866,7 +10866,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["corrosioon-nightslayer"]=10,
 	["corsa-nightslayer"]=0,
 	["corvish-nightslayer"]=13,
-	["cossera-dreamscythe"]=11,
+	["cossera-dreamscythe"]=25,
 	["couchman-dreamscythe"]=5,
 	["cøurage-nightslayer"]=7,
 	["cousineddiy-dreamscythe"]=7,
@@ -17833,7 +17833,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["väns-dreamscythe"]=25,
 	["vantagex-nightslayer"]=4,
 	["vapelordgord-nightslayer"]=3,
-	["varedis-dreamscythe"]=5,
+	["varedis-dreamscythe"]=8,
 	["varnigan-nightslayer"]=14,
 	["varradan-dreamscythe"]=11,
 	["varrain-nightslayer"]=2,
