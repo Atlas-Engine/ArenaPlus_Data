@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 446 characters, 395 glyph names, read 2026-12-22 09:20 AM.
+-- Region us, 446 characters, 395 glyph names, read 2026-12-22 11:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -449,50 +449,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[99]="Disorienting Roar",
-	[5211]="Mighty Bash",
-	[6789]="Mortal Coil",
-	[14062]="Nightstalker",
-	[30283]="Shadowfury",
-	[31230]="Cheat Death",
-	[74001]="Combat Readiness",
-	[79008]="Elusiveness",
-	[102280]="Displacer Beast",
-	[102351]="Cenarion Ward",
-	[102359]="Mass Entanglement",
-	[102401]="Wild Charge",
-	[102793]="Ursol's Vortex",
-	[106707]="Faerie Swarm",
-	[106731]="Incarnation",
-	[106737]="Force of Nature",
-	[108208]="Subterfuge",
-	[108210]="Nerve Strike",
-	[108211]="Leeching Poison",
-	[108212]="Burst of Speed",
-	[108215]="Paralytic Poison",
-	[108238]="Renewal",
-	[108288]="Heart of the Wild",
-	[108359]="Dark Regeneration",
-	[108371]="Harvest Life",
-	[108373]="Dream of Cenarius",
-	[108415]="Soul Link",
-	[108482]="Unbound Will",
-	[108499]="Grimoire of Supremacy",
-	[108505]="Archimonde's Darkness",
 	[109212]="Spirit Bond",
 	[109248]="Binding Shot",
 	[109306]="Thrill of the Hunt",
-	[114015]="Anticipation",
-	[114107]="Soul of the Forest",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
 	[120679]="Dire Beast",
-	[124974]="Nature's Vigil",
-	[131511]="Prey on the Weak",
 	[131894]="A Murder of Crows",
-	[132469]="Typhoon",
-	[137619]="Marked for Death",
-	[145108]="Ysera's Gift",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
