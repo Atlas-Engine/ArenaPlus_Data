@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9352 characters, read 2026-12-22 04:58 PM.
+-- Region tbc-us, 9352 characters, read 2026-12-22 05:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2688,6 +2688,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["fearhand-nightslayer"]=50,
 	["fearkíll-nightslayer"]=50,
 	["fearnoob-nightslayer"]=51,
+	["fearpugs-dreamscythe"]=10,
 	["fearwardgg-nightslayer"]=31,
 	["featherfeet-nightslayer"]=20,
 	["fecklyy-dreamscythe"]=10,
@@ -9745,7 +9746,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["badzor-nightslayer"]=2,
 	["bäe-nightslayer"]=1,
 	["baekek-nightslayer"]=8,
-	["baekgitae-nightslayer"]=23,
+	["baekgitae-nightslayer"]=16,
 	["baekma-nightslayer"]=12,
 	["baerform-nightslayer"]=7,
 	["bàethoven-nightslayer"]=5,
@@ -11960,7 +11961,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["fearhand-nightslayer"]=12,
 	["fearkíll-nightslayer"]=14,
 	["fearnoob-nightslayer"]=1,
-	["fearpugs-dreamscythe"]=0,
+	["fearpugs-dreamscythe"]=16,
 	["fearwardgg-nightslayer"]=1,
 	["featherfeet-nightslayer"]=16,
 	["fecklyy-dreamscythe"]=13,
@@ -14089,7 +14090,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["luciemvp-nightslayer"]=1,
 	["lucifeor-nightslayer"]=8,
 	["lucillexoxo-nightslayer"]=1,
-	["lucistwo-nightslayer"]=23,
+	["lucistwo-nightslayer"]=16,
 	["luciun-nightslayer"]=6,
 	["luckëy-nightslayer"]=2,
 	["luckkx-nightslayer"]=22,
