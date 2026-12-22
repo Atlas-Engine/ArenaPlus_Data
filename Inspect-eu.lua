@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region eu, 456 characters, 391 glyph names, read 2026-12-21 08:20 PM.
+-- Region eu, 456 characters, 391 glyph names, read 2026-12-21 11:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -445,51 +445,12 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[99]="Disorienting Roar",
-	[605]="Dominate Mind",
-	[5211]="Mighty Bash",
-	[46924]="Bladestorm",
-	[55694]="Enraged Regeneration",
 	[79008]="Elusiveness",
-	[85499]="Speed of Light",
-	[86172]="Divine Purpose",
-	[102060]="Disrupting Shout",
-	[102280]="Displacer Beast",
-	[102351]="Cenarion Ward",
-	[103826]="Juggernaut",
-	[103827]="Double Time",
-	[105622]="Clemency",
-	[106737]="Force of Nature",
-	[107566]="Staggering Shout",
-	[107570]="Storm Bolt",
 	[108208]="Subterfuge",
 	[108210]="Nerve Strike",
 	[108212]="Burst of Speed",
 	[108215]="Paralytic Poison",
 	[108216]="Dirty Tricks",
-	[108288]="Heart of the Wild",
-	[108921]="Psyfiend",
-	[109142]="Twist of Fate",
-	[109186]="From Darkness, Comes Light",
-	[110301]="Evil is a Point of View",
-	[110744]="Divine Star",
-	[112833]="Spectral Guise",
-	[114029]="Safeguard",
-	[114030]="Vigilance",
-	[114107]="Soul of the Forest",
-	[114163]="Eternal Flame",
-	[114165]="Holy Prism",
-	[115098]="Chi Wave",
-	[115173]="Celerity",
-	[115396]="Ascension",
-	[115399]="Chi Brew",
-	[116841]="Tiger's Lust",
-	[116847]="Rushing Jade Wind",
-	[119381]="Leg Sweep",
-	[121536]="Angelic Feather",
-	[122280]="Healing Elixirs",
-	[123904]="Invoke Xuen, the White Tiger",
-	[132469]="Typhoon",
 	[137619]="Marked for Death",
 }) do ns.TALENT_NAMES[id] = name end
 
