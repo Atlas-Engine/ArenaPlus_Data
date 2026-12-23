@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5375 characters, read 2026-12-23 02:00 PM.
+-- Region eu, 5375 characters, read 2026-12-23 03:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3320,6 +3320,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["reckxcut-shekzeer"]=10,
 	["recup-hoptallus"]=11,
 	["redémption-shekzeer"]=11,
+	["redflàg-shekzeer"]=11,
 	["redition-auberdine"]=11,
 	["redrocket-garalon"]=50,
 	["reev-garalon"]=21,
@@ -6064,7 +6065,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["cyßerstar-shekzeer"]=21,
 	["czy-shekzeer"]=1,
 	["daçtera-shekzeer"]=7,
-	["daddylloyd-garalon"]=5,
+	["daddylloyd-garalon"]=15,
 	["daddysticks-garalon"]=7,
 	["dadsoldman-shekzeer"]=12,
 	["dadsoldmommy-shekzeer"]=12,
@@ -8612,7 +8613,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["reckxcut-shekzeer"]=1,
 	["recup-hoptallus"]=9,
 	["redémption-shekzeer"]=5,
-	["redflàg-shekzeer"]=0,
+	["redflàg-shekzeer"]=4,
 	["redition-auberdine"]=28,
 	["redrocket-garalon"]=9,
 	["reev-garalon"]=24,
