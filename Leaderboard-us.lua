@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-22 07:59 PM.
+-- Region us, season 14, read 2026-12-22 08:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-22 07:59 PM",
-	checkedEpoch = 1797987570,
+	checked = "2026-12-22 08:59 PM",
+	checkedEpoch = 1797991169,
 	snapshot = "2026-12-23 00:17",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1133 -- the API stops here, short of the cutoff
@@ -4133,7 +4133,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=4086, name="Fire", realm="whitemane", rating=1658, won=22, lost=25, faction="ALLIANCE", dr=0, dk=8 },
 		{ rank=4086, name="Hefini", realm="nazgrim", rating=1658, won=73, lost=79, faction="HORDE", dr=0, dk=8 },
 		{ rank=4086, name="Intru", realm="raden", rating=1658, won=25, lost=23, faction="ALLIANCE", dr=0, dk=8 },
-		{ rank=4086, name="Jaymayn", realm="raden", rating=1658, won=66, lost=91, faction="ALLIANCE", mr=1669, dr=0, dk=8 },
+		{ rank=4086, name="Jaymayn", realm="raden", rating=1658, won=66, lost=92, faction="ALLIANCE", mr=1669, dr=0, dk=8 },
 		{ rank=4086, name="Kawika", realm="pagle", rating=1658, won=31, lost=27, faction="ALLIANCE", dr=0, dk=8 },
 		{ rank=4086, name="Mitssukodh", realm="raden", rating=1658, won=30, lost=42, faction="ALLIANCE", dr=0, dk=8 },
 		{ rank=4086, name="Mynthore", realm="raden", rating=1658, won=23, lost=13, faction="ALLIANCE", dr=0, dk=8 },
