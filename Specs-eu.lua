@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5375 characters, read 2026-12-23 11:00 AM.
+-- Region eu, 5375 characters, read 2026-12-23 12:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4203,7 +4203,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["turbotime-mirage-raceway"]=10,
 	["turles-shekzeer"]=10,
 	["turnipfarmer-shekzeer"]=11,
-	["türtle-garalon"]=31,
 	["tusneldah-everlook"]=111,
 	["twanti-hoptallus"]=111,
 	["twarlx-shekzeer"]=11,
@@ -9539,7 +9538,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["turbotime-mirage-raceway"]=14,
 	["turles-shekzeer"]=1,
 	["turnipfarmer-shekzeer"]=4,
-	["türtle-garalon"]=13,
+	["türtle-garalon"]=0,
 	["tusneldah-everlook"]=30,
 	["tutze-shekzeer"]=0,
 	["tvarina-shekzeer"]=0,
@@ -9653,7 +9652,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["vej-shekzeer"]=23,
 	["velani-shekzeer"]=7,
 	["velena-shekzeer"]=8,
-	["vemer-shekzeer"]=8,
+	["vemer-shekzeer"]=31,
 	["vendeta-shekzeer"]=8,
 	["venire-mirage-raceway"]=3,
 	["venóm-shekzeer"]=14,
