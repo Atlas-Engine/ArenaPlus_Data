@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5377 characters, read 2026-12-23 09:00 AM.
+-- Region eu, 5375 characters, read 2026-12-23 10:00 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4740,7 +4740,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["zive-mirage-raceway"]=60,
 	["zivká-everlook"]=20,
 	["zivojin-mirage-raceway"]=11,
-	["zizmo-shekzeer"]=81,
 	["zloto-garalon"]=60,
 	["zlugi-hoptallus"]=11,
 	["zmus-garalon"]=50,
@@ -4941,7 +4940,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["Запятьнапять-flamegor"]=11,
 	["Зверомастерр-flamegor"]=10,
 	["Зебастиан-flamegor"]=20,
-	["Зизмо-flamegor"]=50,
 	["Иванбарабан-flamegor"]=11,
 	["Игвис-flamegor"]=11,
 	["Изиреккордс-flamegor"]=41,
@@ -6930,7 +6928,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["holygeneral-shekzeer"]=5,
 	["holygodx-auberdine"]=30,
 	["holyknightlx-shekzeer"]=5,
-	["holylax-garalon"]=22,
+	["holylax-garalon"]=12,
 	["holylightx-shekzeer"]=15,
 	["holymarry-shekzeer"]=5,
 	["holyneff-shekzeer"]=15,
@@ -10101,7 +10099,6 @@ ns.SPECS_BY_REGION["eu"] = {
 	["zive-mirage-raceway"]=13,
 	["zivká-everlook"]=13,
 	["zivojin-mirage-raceway"]=4,
-	["zizmo-shekzeer"]=34,
 	["zloto-garalon"]=14,
 	["zlugi-hoptallus"]=34,
 	["zmus-garalon"]=1,
@@ -10306,7 +10303,6 @@ ns.SPECS_BY_REGION["eu"] = {
 	["Запятьнапять-flamegor"]=17,
 	["Зверомастерр-flamegor"]=4,
 	["Зебастиан-flamegor"]=8,
-	["Зизмо-flamegor"]=34,
 	["Иванбарабан-flamegor"]=6,
 	["Игвис-flamegor"]=24,
 	["Изиреккордс-flamegor"]=21,
