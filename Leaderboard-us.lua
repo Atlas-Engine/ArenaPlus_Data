@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-23 12:59 PM.
+-- Region us, season 14, read 2026-12-23 01:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,9 +35,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-23 12:59 PM",
-	checkedEpoch = 1798048769,
-	snapshot = "2026-12-23 15:17",
+	checked = "2026-12-23 01:59 PM",
+	checkedEpoch = 1798052369,
+	snapshot = "2026-12-23 18:05",
 
 	[1] = {  -- 2v2, 5005 places, down to rating 1131 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
@@ -711,8 +711,8 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=666, name="Sheerwill", realm="pagle", rating=2213, won=194, lost=176, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=666, name="Thlamx", realm="pagle", rating=2213, won=122, lost=122, faction="HORDE", mr=2243, dr=0, dk=9 },
 		{ rank=666, name="Zârkø", realm="nazgrim", rating=2213, won=264, lost=203, faction="HORDE", dr=0, dk=9 },
-		{ rank=672, name="Hifukface", realm="raden", rating=2212, won=476, lost=502, faction="ALLIANCE", mr=2321, dr=-18, dk=85 },
 		{ rank=672, name="Jazzwar", realm="pagle", rating=2212, won=200, lost=198, faction="ALLIANCE", dr=0, dk=8 },
+		{ rank=672, name="PlayerYSGDMX", realm="raden", rating=2212, won=476, lost=502, faction="ALLIANCE" },
 		{ rank=674, name="Malvin", realm="raden", rating=2211, won=84, lost=67, faction="ALLIANCE", mr=2221, dr=0, dk=9 },
 		{ rank=674, name="Møønzx", realm="galakras", rating=2211, won=264, lost=207, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=674, name="Ow", realm="nazgrim", rating=2211, won=83, lost=45, faction="HORDE", dr=0, dk=9 },
@@ -5280,7 +5280,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=231, name="Vibezx", realm="pagle", rating=2061, won=63, lost=72, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=232, name="Eka", realm="raden", rating=2058, won=47, lost=40, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=233, name="Algreen", realm="pagle", rating=2056, won=64, lost=76, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=233, name="Hifukface", realm="raden", rating=2056, won=40, lost=55, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=233, name="PlayerYSGDMX", realm="raden", rating=2056, won=40, lost=55, faction="ALLIANCE" },
 		{ rank=235, name="Crepes", realm="pagle", rating=2054, won=60, lost=114, faction="HORDE", mr=2057, dr=0, dk=0 },
 		{ rank=236, name="Dakini", realm="raden", rating=2047, won=55, lost=70, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=236, name="Sponsorx", realm="raden", rating=2047, won=38, lost=30, faction="ALLIANCE", dr=0, dk=0 },
