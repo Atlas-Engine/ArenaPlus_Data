@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-12-23 03:59 AM.
+-- Region us, 5205 characters, read 2026-12-23 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3721,7 +3721,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["rokh-pagle"]=20,
 	["role-galakras"]=21,
 	["rollwon-raden"]=10,
-	["romanticide-raden"]=10,
 	["romdruid-pagle"]=61,
 	["röninraged-galakras"]=21,
 	["ronsol-nazgrim"]=20,
@@ -5156,7 +5155,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["anêl-pagle"]=21,
 	["angrycubanx-raden"]=2,
 	["anielynnai-pagle"]=2,
-	["anihalator-pagle"]=6,
+	["anihalator-pagle"]=26,
 	["anikdote-raden"]=16,
 	["animalzx-lei-shen"]=17,
 	["anjurus-pagle"]=3,
@@ -8850,7 +8849,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["rokh-pagle"]=3,
 	["role-galakras"]=20,
 	["rollwon-raden"]=10,
-	["romanticide-raden"]=1,
+	["romanticide-raden"]=0,
 	["romdruid-pagle"]=5,
 	["rompah-raden"]=0,
 	["röninraged-galakras"]=7,
@@ -9109,6 +9108,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["sïegfrïed-lei-shen"]=16,
 	["siffera-pagle"]=25,
 	["sifudragon-galakras"]=4,
+	["sifus-pagle"]=0,
 	["siiuu-grobbulus"]=7,
 	["silaeriel-raden"]=10,
 	["silhas-galakras"]=21,
