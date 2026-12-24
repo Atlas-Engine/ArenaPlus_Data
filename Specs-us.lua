@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-12-23 09:59 PM.
+-- Region us, 5205 characters, read 2026-12-23 10:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3403,6 +3403,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["plaguesqt-raden"]=11,
 	["plañetfonexi-pagle"]=51,
 	["playerdktkdl-pagle"]=11,
+	["playervwhywb-raden"]=41,
 	["playerwlkjlw-galakras"]=30,
 	["playziyam-raden"]=41,
 	["plinkoitup-galakras"]=50,
@@ -6257,7 +6258,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["Ðressrøsa-immerseus"]=27,
 	["drewdipsy-pagle"]=7,
 	["drewleon-pagle"]=5,
-	["drewwd-nazgrim"]=5,
+	["drewwd-nazgrim"]=17,
 	["dreyad-pagle"]=5,
 	["dreyas-pagle"]=7,
 	["drfault-immerseus"]=5,
@@ -8515,8 +8516,8 @@ ns.SPECS_BY_REGION["us"] = {
 	["plaguesqt-raden"]=28,
 	["plañetfonexi-pagle"]=13,
 	["playerdktkdl-pagle"]=7,
+	["playervwhywb-raden"]=5,
 	["playerwlkjlw-galakras"]=22,
-	["playerysgdmx-raden"]=0,
 	["playziyam-raden"]=1,
 	["plinkoitup-galakras"]=4,
 	["pllsx-raden"]=10,
