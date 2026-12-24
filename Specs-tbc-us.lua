@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9351 characters, read 2026-12-24 12:58 AM.
+-- Region tbc-us, 9349 characters, read 2026-12-24 01:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4349,7 +4349,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["kinkysblues-nightslayer"]=60,
 	["kinkysshamna-nightslayer"]=110,
 	["kìp-dreamscythe"]=41,
-	["kipesh-nightslayer"]=50,
 	["kipw-nightslayer"]=11,
 	["kirbylolxd-nightslayer"]=11,
 	["kirbyxqt-nightslayer"]=71,
@@ -5998,7 +5997,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["peacemanx-nightslayer"]=51,
 	["peacesignz-nightslayer"]=20,
 	["peachesxr-nightslayer"]=101,
-	["peachnut-nightslayer"]=51,
 	["peadiddy-nightslayer"]=70,
 	["pecancrúnch-dreamscythe"]=31,
 	["pecks-nightslayer"]=50,
@@ -9422,7 +9420,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["albinotrans-nightslayer"]=1,
 	["albitaa-nightslayer"]=1,
 	["albo-nightslayer"]=4,
-	["albophd-nightslayer"]=12,
+	["albophd-nightslayer"]=1,
 	["alcas-nightslayer"]=10,
 	["aleks-nightslayer"]=2,
 	["aleksandre-nightslayer"]=6,
@@ -13642,7 +13640,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["kinkysshamna-nightslayer"]=19,
 	["kinolog-dreamscythe"]=0,
 	["kìp-dreamscythe"]=8,
-	["kipesh-nightslayer"]=5,
 	["kipw-nightslayer"]=2,
 	["kirbylolxd-nightslayer"]=13,
 	["kirbyxqt-nightslayer"]=4,
@@ -15312,7 +15309,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["peacemanx-nightslayer"]=4,
 	["peacesignz-nightslayer"]=24,
 	["peachesxr-nightslayer"]=8,
-	["peachnut-nightslayer"]=1,
 	["peadiddy-nightslayer"]=4,
 	["pecancrúnch-dreamscythe"]=14,
 	["pecks-nightslayer"]=13,
