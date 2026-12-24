@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798120759,
-	builtText = "2026-12-24 08:59 AM",
+	built = 1798124359,
+	builtText = "2026-12-24 09:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,32 +30,28 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Kugellblitz|spineshatter"] = { 1, 2, -17, 704 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Izabelyrg|spineshatter"] = { 14, 6, 87, 884 },
-			["Enlightmee|spineshatter"] = { 13, 6, -54, 991 },
-			["Clivv|spineshatter"] = { 9, 9, 6, 947 },
-			["Daisyqt|spineshatter"] = { 9, 9, 6, 937 },
-			["Psychapeute|spineshatter"] = { 9, 6, -101, 944 },
-			["Quzy|spineshatter"] = { 9, 6, -54, 942 },
-			["Meramoon|spineshatter"] = { 7, 4, -18, 962 },
-			["Tomatohead|spineshatter"] = { 7, 4, -16, 961 },
-			["Xiaohong|spineshatter"] = { 9, 2, 28, 1081 },
-			["Krombopulos|spineshatter"] = { 4, 6, -56, 976 },
-			["Qusy|spineshatter"] = { 4, 6, -6, 976 },
-			["Ilovejade|spineshatter"] = { 4, 4, -62, 965 },
-			["Invinciblexx|spineshatter"] = { 4, 4, -62, 963 },
-			["Azeii|spineshatter"] = { 4, 1, -3, 1244 },
-			["Dapqueue|spineshatter"] = { 4, 0, 15, 1244 },
-			["Kugellblitz|spineshatter"] = { 2, 2, -14, 704 },
-			["Myrtilles|spineshatter"] = { 4, 0, 7, 1244 },
-			["Reasonicus|spineshatter"] = { 2, 2, -39, 857 },
-			["Mblol|spineshatter"] = { 3, 0, 11, 1134 },
-			["Bratly|spineshatter"] = { 0, 1, -22, 1424 },
+			["Izabelyrg|spineshatter"] = { 14, 6, 87, 944 },
+			["Enlightmee|spineshatter"] = { 13, 6, -54, 1051 },
+			["Clivv|spineshatter"] = { 9, 9, 6, 1007 },
+			["Daisyqt|spineshatter"] = { 9, 9, 6, 997 },
+			["Psychapeute|spineshatter"] = { 9, 6, -101, 1004 },
+			["Quzy|spineshatter"] = { 9, 6, -54, 1002 },
+			["Meramoon|spineshatter"] = { 7, 4, -18, 1022 },
+			["Tomatohead|spineshatter"] = { 7, 4, -16, 1021 },
+			["Xiaohong|spineshatter"] = { 9, 2, 28, 1141 },
+			["Krombopulos|spineshatter"] = { 4, 6, -56, 1036 },
+			["Qusy|spineshatter"] = { 4, 6, -6, 1036 },
+			["Ilovejade|spineshatter"] = { 4, 4, -62, 1025 },
+			["Invinciblexx|spineshatter"] = { 4, 4, -62, 1023 },
+			["Azeii|spineshatter"] = { 4, 1, -3, 1304 },
+			["Dapqueue|spineshatter"] = { 4, 0, 15, 1304 },
+			["Kugellblitz|spineshatter"] = { 2, 2, -14, 764 },
+			["Myrtilles|spineshatter"] = { 4, 0, 7, 1304 },
+			["Reasonicus|spineshatter"] = { 2, 2, -39, 917 },
+			["Mblol|spineshatter"] = { 3, 0, 11, 1194 },
 		},
 	},
 }

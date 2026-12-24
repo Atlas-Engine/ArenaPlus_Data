@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5374 characters, read 2026-12-24 09:00 AM.
+-- Region eu, 5374 characters, read 2026-12-24 10:00 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -973,7 +973,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["deathwàrs-auberdine"]=10,
 	["decader-norushen"]=10,
 	["deepfreezee-shekzeer"]=11,
-	["deepfull-shekzeer"]=11,
 	["deepoxy-shekzeer"]=41,
 	["dèépthroot-shekzeer"]=41,
 	["deevazz-everlook"]=50,
@@ -6139,7 +6138,6 @@ ns.SPECS_BY_REGION["eu"] = {
 	["deathwàrs-auberdine"]=1,
 	["decader-norushen"]=26,
 	["deepfreezee-shekzeer"]=2,
-	["deepfull-shekzeer"]=2,
 	["deepoxy-shekzeer"]=6,
 	["deepshelter-shekzeer"]=0,
 	["dèépthroot-shekzeer"]=11,
@@ -6265,6 +6263,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["dook-garalon"]=1,
 	["dopeboyxd-shekzeer"]=9,
 	["dopustim-ook-ook"]=4,
+	["dorbluchees-shekzeer"]=0,
 	["dørgana-shekzeer"]=2,
 	["dóris-ook-ook"]=34,
 	["dorotina-mirage-raceway"]=13,
@@ -10368,7 +10367,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["Миллразор-flamegor"]=2,
 	["Мирайли-flamegor"]=13,
 	["Миссдупло-flamegor"]=9,
-	["Мишамастер-flamegor"]=15,
+	["Мишамастер-flamegor"]=30,
 	["Могреейнн-flamegor"]=25,
 	["Моом-flamegor"]=5,
 	["Морикконе-flamegor"]=5,

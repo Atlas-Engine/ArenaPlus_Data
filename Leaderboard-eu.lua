@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-24 09:00 AM.
+-- Region eu, season 14, read 2026-12-24 10:00 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-24 09:00 AM",
-	checkedEpoch = 1798120806,
-	snapshot = "2026-12-24 11:14",
+	checked = "2026-12-24 10:00 AM",
+	checkedEpoch = 1798124407,
+	snapshot = "2026-12-24 14:14",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1047 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2949, won=192, lost=38, faction="ALLIANCE", dr=0, dk=0 },
@@ -329,7 +329,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=288, name="Yezze", realm="shekzeer", rating=2440, won=229, lost=172, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=289, name="Kayzee", realm="ook-ook", rating=2439, won=89, lost=62, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=289, name="Zeroimpact", realm="shekzeer", rating=2439, won=130, lost=88, faction="ALLIANCE", mr=2455, dr=0, dk=4 },
-		{ rank=291, name="Deepfull", realm="shekzeer", rating=2438, won=156, lost=137, faction="ALLIANCE", mr=2458, dr=24, dk=-30 },
+		{ rank=291, name="Dorbluchees", realm="shekzeer", rating=2438, won=156, lost=137, faction="ALLIANCE" },
 		{ rank=291, name="Nollij", realm="shekzeer", rating=2438, won=90, lost=56, faction="ALLIANCE", mr=2463, dr=0, dk=4 },
 		{ rank=293, name="ßlinkd", realm="shekzeer", rating=2437, won=277, lost=255, faction="ALLIANCE", mr=2582, dr=0, dk=5 },
 		{ rank=293, name="Yony", realm="shekzeer", rating=2437, won=107, lost=75, faction="ALLIANCE", mr=2495, dr=0, dk=5 },

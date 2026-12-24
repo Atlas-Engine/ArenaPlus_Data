@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-12-24 08:59 AM.
+-- Region us, 5204 characters, read 2026-12-24 09:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6527,7 +6527,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["fenfoo-pagle"]=10,
 	["fenrís-grobbulus"]=0,
 	["fentamonk-pagle"]=10,
-	["feraldruidd-arugal-au"]=12,
+	["feraldruidd-arugal-au"]=5,
 	["feråltyger-pagle"]=0,
 	["fernandes-nazgrim"]=16,
 	["fernandita-galakras"]=21,
@@ -7064,7 +7064,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["huñt-pagle"]=18,
 	["huntardspec-raden"]=3,
 	["huntbrothers-pagle"]=20,
-	["hunteesha-pagle"]=3,
+	["hunteesha-pagle"]=18,
 	["hunterbiden-pagle"]=3,
 	["hunterhacks-pagle"]=20,
 	["hunterivz-galakras"]=18,
