@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-12-23 08:59 PM.
+-- Region us, 5205 characters, read 2026-12-23 09:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3997,6 +3997,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["skingreen-pagle"]=20,
 	["skinwalkin-nazgrim"]=80,
 	["skirmsherman-pagle"]=11,
+	["skizzymars-raden"]=11,
 	["sklutz-raden"]=11,
 	["skoopdiwhoop-raden"]=31,
 	["skoopdiwoop-pagle"]=41,
@@ -7968,7 +7969,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["minizengirl-raden"]=10,
 	["minorsins-raden"]=0,
 	["minutex-raden"]=17,
-	["miposhká-lei-shen"]=6,
+	["miposhká-lei-shen"]=26,
 	["miposhká-raden"]=0,
 	["mismarjorie-galakras"]=3,
 	["misprëdictio-nazgrim"]=21,
@@ -8114,7 +8115,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["naghvoid-pagle"]=21,
 	["nahfr-pagle"]=6,
 	["naigerle-pagle"]=24,
-	["naïlo-galakras"]=13,
+	["naïlo-galakras"]=9,
 	["nairtas-nazgrim"]=3,
 	["nalix-nazgrim"]=5,
 	["nalx-raden"]=5,
@@ -9148,7 +9149,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["skingreen-pagle"]=7,
 	["skinwalkin-nazgrim"]=5,
 	["skirmsherman-pagle"]=14,
-	["skizzymars-raden"]=0,
+	["skizzymars-raden"]=9,
 	["sklutz-raden"]=10,
 	["skógarmaðr-raden"]=0,
 	["skoopdiwhoop-raden"]=15,
@@ -9649,7 +9650,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["totemhub-galakras"]=15,
 	["totemicoo-nazgrim"]=19,
 	["totemposter-pagle"]=15,
-	["totemzz-immerseus"]=19,
+	["totemzz-immerseus"]=22,
 	["touchmywañd-nazgrim"]=1,
 	["toughstuff-raden"]=7,
 	["tøxic-nazgrim"]=29,
