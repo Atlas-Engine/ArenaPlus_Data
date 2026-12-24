@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-12-23 11:59 PM.
+-- Region us, 5205 characters, read 2026-12-24 12:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5658,7 +5658,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["butcherr-raden"]=18,
 	["buttafingaz-pagle"]=17,
 	["buttérr-pagle"]=20,
-	["butthuff-pagle"]=19,
+	["butthuff-pagle"]=15,
 	["buubookittyf-pagle"]=3,
 	["buymysoup-raden"]=19,
 	["buypower-immerseus"]=34,
@@ -7970,7 +7970,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["minizengirl-raden"]=10,
 	["minorsins-raden"]=0,
 	["minutex-raden"]=17,
-	["miposhká-lei-shen"]=26,
+	["miposhká-lei-shen"]=6,
 	["miposhká-raden"]=0,
 	["mismarjorie-galakras"]=3,
 	["misprëdictio-nazgrim"]=21,
@@ -10015,7 +10015,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["xaj-raden"]=5,
 	["xanacs-nazgrim"]=10,
 	["xanaxlolz-galakras"]=12,
-	["xander-raden"]=24,
+	["xander-raden"]=28,
 	["xandxr-raden"]=24,
 	["xanybar-raden"]=17,
 	["xaravi-raden"]=9,
