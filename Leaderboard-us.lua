@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-23 07:59 PM.
+-- Region us, season 14, read 2026-12-23 08:59 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-23 07:59 PM",
-	checkedEpoch = 1798073968,
+	checked = "2026-12-23 08:59 PM",
+	checkedEpoch = 1798077569,
 	snapshot = "2026-12-24 00:05",
 
 	[1] = {  -- 2v2, 5005 places, down to rating 1131 -- the API stops here, short of the cutoff
@@ -993,22 +993,22 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=948, name="Skulldrinker", realm="raden", rating=2128, won=61, lost=41, faction="ALLIANCE", dr=0, dk=11 },
 		{ rank=952, name="Nightmre", realm="lei-shen", rating=2127, won=920, lost=966, faction="HORDE", mr=2221, dr=0, dk=11 },
 		{ rank=952, name="Vvarrior", realm="raden", rating=2127, won=136, lost=112, faction="ALLIANCE", mr=2231, dr=0, dk=11 },
-		{ rank=954, name="Drogon", realm="immerseus", rating=2126, won=207, lost=261, faction="HORDE", mr=2148, dr=0, dk=11 },
 		{ rank=954, name="Marianslayer", realm="pagle", rating=2126, won=516, lost=523, faction="HORDE", mr=2186, dr=0, dk=11 },
 		{ rank=954, name="Murdradis", realm="pagle", rating=2126, won=155, lost=129, faction="ALLIANCE", mr=2204, dr=0, dk=11 },
 		{ rank=954, name="Spaak", realm="raden", rating=2126, won=157, lost=123, faction="ALLIANCE", mr=2138, dr=0, dk=11 },
-		{ rank=958, name="Ebtsniper", realm="raden", rating=2125, won=51, lost=51, faction="ALLIANCE", mr=2147, dr=0, dk=11 },
-		{ rank=958, name="Paulmanafort", realm="pagle", rating=2125, won=173, lost=168, faction="ALLIANCE", mr=2178, dr=0, dk=11 },
-		{ rank=958, name="Shocknfuhboy", realm="pagle", rating=2125, won=85, lost=83, faction="ALLIANCE", mr=2158, dr=0, dk=11 },
-		{ rank=961, name="Hellshót", realm="galakras", rating=2124, won=182, lost=148, faction="HORDE", mr=2130, dr=0, dk=10 },
-		{ rank=961, name="Oddenuff", realm="immerseus", rating=2124, won=136, lost=111, faction="HORDE", dr=47, dk=-175 },
-		{ rank=963, name="Jeffatality", realm="nazgrim", rating=2123, won=281, lost=290, faction="HORDE", mr=2216, dr=0, dk=10 },
-		{ rank=963, name="Nogame", realm="pagle", rating=2123, won=295, lost=282, faction="ALLIANCE", mr=2130, dr=0, dk=10 },
-		{ rank=963, name="Stootns", realm="nazgrim", rating=2123, won=131, lost=131, faction="ALLIANCE", dr=0, dk=10 },
-		{ rank=963, name="Traplauncher", realm="pagle", rating=2123, won=67, lost=69, faction="ALLIANCE", dr=0, dk=10 },
-		{ rank=967, name="Drinkbeerz", realm="raden", rating=2122, won=228, lost=225, faction="ALLIANCE", mr=2266, dr=0, dk=10 },
-		{ rank=967, name="Recklesswinz", realm="raden", rating=2122, won=100, lost=70, faction="ALLIANCE", dr=0, dk=10 },
-		{ rank=967, name="Trevoso", realm="pagle", rating=2122, won=482, lost=539, faction="HORDE", mr=2177, dr=0, dk=10 },
+		{ rank=957, name="Ebtsniper", realm="raden", rating=2125, won=51, lost=51, faction="ALLIANCE", mr=2147, dr=0, dk=10 },
+		{ rank=957, name="Paulmanafort", realm="pagle", rating=2125, won=173, lost=168, faction="ALLIANCE", mr=2178, dr=0, dk=10 },
+		{ rank=957, name="Shocknfuhboy", realm="pagle", rating=2125, won=85, lost=83, faction="ALLIANCE", mr=2158, dr=0, dk=10 },
+		{ rank=960, name="Hellshót", realm="galakras", rating=2124, won=182, lost=148, faction="HORDE", mr=2130, dr=0, dk=9 },
+		{ rank=960, name="Oddenuff", realm="immerseus", rating=2124, won=136, lost=111, faction="HORDE", dr=47, dk=-176 },
+		{ rank=962, name="Jeffatality", realm="nazgrim", rating=2123, won=281, lost=290, faction="HORDE", mr=2216, dr=0, dk=9 },
+		{ rank=962, name="Nogame", realm="pagle", rating=2123, won=295, lost=282, faction="ALLIANCE", mr=2130, dr=0, dk=9 },
+		{ rank=962, name="Stootns", realm="nazgrim", rating=2123, won=131, lost=131, faction="ALLIANCE", dr=0, dk=9 },
+		{ rank=962, name="Traplauncher", realm="pagle", rating=2123, won=67, lost=69, faction="ALLIANCE", dr=0, dk=9 },
+		{ rank=966, name="Drinkbeerz", realm="raden", rating=2122, won=228, lost=225, faction="ALLIANCE", mr=2266, dr=0, dk=9 },
+		{ rank=966, name="Drogon", realm="immerseus", rating=2122, won=207, lost=262, faction="HORDE", mr=2148, dr=-4, dk=23 },
+		{ rank=966, name="Recklesswinz", realm="raden", rating=2122, won=100, lost=70, faction="ALLIANCE", dr=0, dk=9 },
+		{ rank=966, name="Trevoso", realm="pagle", rating=2122, won=482, lost=539, faction="HORDE", mr=2177, dr=0, dk=9 },
 		{ rank=970, name="Lockholidays", realm="pagle", rating=2121, won=72, lost=63, faction="ALLIANCE", dr=0, dk=10 },
 		{ rank=970, name="Mindlessjak", realm="raden", rating=2121, won=71, lost=45, faction="ALLIANCE", dr=0, dk=10 },
 		{ rank=972, name="Cdioxide", realm="raden", rating=2120, won=54, lost=22, faction="ALLIANCE", dr=0, dk=10 },

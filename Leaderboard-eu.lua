@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-23 08:00 PM.
+-- Region eu, season 14, read 2026-12-23 09:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-23 08:00 PM",
-	checkedEpoch = 1798074011,
+	checked = "2026-12-23 09:00 PM",
+	checkedEpoch = 1798077611,
 	snapshot = "2026-12-23 23:14",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -479,11 +479,11 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=436, name="Лолпыщпыщ", realm="flamegor", rating=2351, won=76, lost=70, faction="HORDE", dr=0, dk=2 },
 		{ rank=439, name="Ðîóñýsûs", realm="shekzeer", rating=2350, won=145, lost=123, faction="ALLIANCE", mr=2357, dr=0, dk=2 },
 		{ rank=439, name="Itsnotmeyeye", realm="garalon", rating=2350, won=122, lost=46, faction="HORDE", mr=2352, dr=0, dk=2 },
-		{ rank=439, name="Judithx", realm="shekzeer", rating=2350, won=62, lost=51, faction="ALLIANCE", mr=2357, dr=0, dk=2 },
 		{ rank=439, name="Kazemí", realm="everlook", rating=2350, won=559, lost=440, faction="ALLIANCE", mr=2469, dr=0, dk=2 },
 		{ rank=439, name="Nëverblind", realm="shekzeer", rating=2350, won=94, lost=70, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=439, name="Windpotata", realm="shekzeer", rating=2350, won=159, lost=115, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=445, name="Helmetboy", realm="shekzeer", rating=2346, won=132, lost=118, faction="ALLIANCE", mr=2371, dr=0, dk=2 },
+		{ rank=444, name="Helmetboy", realm="shekzeer", rating=2346, won=132, lost=118, faction="ALLIANCE", mr=2371, dr=0, dk=1 },
+		{ rank=444, name="Judithx", realm="shekzeer", rating=2346, won=65, lost=54, faction="ALLIANCE", mr=2357, dr=-4, dk=7 },
 		{ rank=446, name="Letmebangbro", realm="shekzeer", rating=2345, won=189, lost=136, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=447, name="Gelexica", realm="shekzeer", rating=2344, won=95, lost=40, faction="ALLIANCE", dr=0, dk=1 },
 		{ rank=448, name="Brapbraphoe", realm="shekzeer", rating=2343, won=96, lost=44, faction="ALLIANCE", mr=2358, dr=0, dk=1 },
