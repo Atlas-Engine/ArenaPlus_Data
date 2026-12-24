@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-12-23 10:59 PM.
+-- Region us, 5205 characters, read 2026-12-23 11:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6258,7 +6258,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["Ðressrøsa-immerseus"]=27,
 	["drewdipsy-pagle"]=7,
 	["drewleon-pagle"]=5,
-	["drewwd-nazgrim"]=17,
+	["drewwd-nazgrim"]=5,
 	["dreyad-pagle"]=5,
 	["dreyas-pagle"]=7,
 	["drfault-immerseus"]=5,
@@ -9640,7 +9640,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["toopump-immerseus"]=15,
 	["toorun-pagle"]=21,
 	["topshottaa-pagle"]=23,
-	["topstockron-immerseus"]=8,
+	["topstockron-immerseus"]=28,
 	["toquiktokill-benediction"]=20,
 	["torco-immerseus"]=3,
 	["torontopally-raden"]=2,
