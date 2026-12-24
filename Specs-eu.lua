@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5374 characters, read 2026-12-24 07:00 AM.
+-- Region eu, 5374 characters, read 2026-12-24 08:00 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1663,6 +1663,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["hearthyeeter-everlook"]=41,
 	["heartwound-garalon"]=100,
 	["heavenbound-shekzeer"]=10,
+	["heavylux-shekzeer"]=41,
 	["hèctør-shekzeer"]=10,
 	["heetsx-ook-ook"]=101,
 	["heigan-shekzeer"]=10,
@@ -3289,6 +3290,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["raman-garalon"]=60,
 	["ramsei-auberdine"]=10,
 	["randomfury-mirage-raceway"]=20,
+	["ranji-shekzeer"]=41,
 	["rankonedemon-shekzeer"]=41,
 	["rankwar-mirage-raceway"]=20,
 	["rashgath-shekzeer"]=10,
@@ -6856,7 +6858,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["hearthyeeter-everlook"]=4,
 	["heartwound-garalon"]=31,
 	["heavenbound-shekzeer"]=8,
-	["heavylux-shekzeer"]=0,
+	["heavylux-shekzeer"]=6,
 	["hèctør-shekzeer"]=1,
 	["heetsx-ook-ook"]=5,
 	["heigan-shekzeer"]=1,
@@ -8577,7 +8579,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ramsei-auberdine"]=25,
 	["randomboi-shekzeer"]=0,
 	["randomfury-mirage-raceway"]=19,
-	["ranji-shekzeer"]=0,
+	["ranji-shekzeer"]=9,
 	["rankonedemon-shekzeer"]=9,
 	["rankwar-mirage-raceway"]=1,
 	["rareshawty-shekzeer"]=0,
