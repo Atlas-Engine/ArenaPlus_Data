@@ -12,16 +12,16 @@ local ns = ArenaPlusData
 -- Arena title cutoffs, written by tools\UpdateFromBlizzard.ps1 from Blizzard's
 -- own API. Do not edit by hand: rerun the script to refresh.
 --
--- Region tbc-eu, season 3, cutoffs last changed 2026-12-23 09:16 PM, last checked 2026-12-24 08:58 PM.
+-- Region tbc-eu, season 3, cutoffs last changed 2026-12-24 09:15 PM, last checked 2026-12-24 09:59 PM.
 ns.CUTOFFS_BY_REGION = ns.CUTOFFS_BY_REGION or {}
 
 ns.CUTOFFS_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	updated = "2026-12-23 09:16 PM",
-	checked = "2026-12-24 08:58 PM",
-	checkedEpoch = 1798163938,
+	updated = "2026-12-24 09:15 PM",
+	checked = "2026-12-24 09:59 PM",
+	checkedEpoch = 1798167540,
 
-	[1] = { r1=2584, gladiator=2370, duelist=2005, rival=1700, challenger=1474 }, -- 2v2
+	[1] = { r1=2584, gladiator=2370, duelist=2005, rival=1699, challenger=1474 }, -- 2v2
 	[2] = { r1=2402, gladiator=2204, duelist=1925, rival=1702, challenger=1495 }, -- 3v3
 	[3] = { r1=2397, gladiator=2190, duelist=1902, rival=1700, challenger=1478 }, -- 5v5
 }

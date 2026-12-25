@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-24 08:58 PM.
+-- Region tbc-us, season 3, read 2026-12-24 09:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-24 08:58 PM",
-	checkedEpoch = 1798163895,
+	checked = "2026-12-24 09:58 PM",
+	checkedEpoch = 1798167495,
 	snapshot = "2026-12-25 00:20",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -348,11 +348,11 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=305, name="Yanolja", realm="nightslayer", rating=2211, won=55, lost=38, faction="ALLIANCE", dr=0, dk=-2 },
 		{ rank=310, name="Fiinduilas", realm="nightslayer", rating=2210, won=379, lost=315, faction="ALLIANCE", dr=0, dk=-2 },
 		{ rank=310, name="Icyfrésh", realm="nightslayer", rating=2210, won=47, lost=28, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=312, name="Vibed", realm="nightslayer", rating=2209, won=65, lost=43, faction="HORDE", mr=2322, dr=0, dk=-2 },
-		{ rank=313, name="Mhmhm", realm="nightslayer", rating=2208, won=151, lost=129, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=313, name="Nvh", realm="nightslayer", rating=2208, won=200, lost=145, faction="HORDE", mr=2269, dr=0, dk=-2 },
-		{ rank=313, name="Rokkd", realm="nightslayer", rating=2208, won=44, lost=33, faction="ALLIANCE", dr=0, dk=-2 },
-		{ rank=313, name="Vcufratlead", realm="nightslayer", rating=2208, won=104, lost=69, faction="ALLIANCE", dr=6, dk=-16 },
+		{ rank=310, name="Vcufratlead", realm="nightslayer", rating=2210, won=105, lost=69, faction="ALLIANCE", dr=8, dk=-19 },
+		{ rank=313, name="Vibed", realm="nightslayer", rating=2209, won=65, lost=43, faction="HORDE", mr=2322, dr=0, dk=-1 },
+		{ rank=314, name="Mhmhm", realm="nightslayer", rating=2208, won=151, lost=129, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=314, name="Nvh", realm="nightslayer", rating=2208, won=200, lost=145, faction="HORDE", mr=2269, dr=0, dk=-1 },
+		{ rank=314, name="Rokkd", realm="nightslayer", rating=2208, won=44, lost=33, faction="ALLIANCE", dr=0, dk=-1 },
 		{ rank=317, name="Sizarc", realm="nightslayer", rating=2207, won=151, lost=92, faction="ALLIANCE", mr=2236, dr=0, dk=-1 },
 		{ rank=317, name="Torhs", realm="nightslayer", rating=2207, won=183, lost=144, faction="HORDE", mr=2342, dr=0, dk=-1 },
 		{ rank=319, name="Fartingbuttx", realm="nightslayer", rating=2206, won=141, lost=81, faction="ALLIANCE", dr=0, dk=-1 },
@@ -1279,25 +1279,25 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=1236, name="Sopehj", realm="nightslayer", rating=1978, won=42, lost=23, faction="HORDE", dr=0, dk=-3 },
 		{ rank=1236, name="Stormytbc", realm="nightslayer", rating=1978, won=140, lost=127, faction="HORDE", mr=2019, dr=0, dk=-3 },
 		{ rank=1236, name="Surgeon", realm="nightslayer", rating=1978, won=237, lost=212, faction="ALLIANCE", mr=2017, dr=0, dk=-3 },
-		{ rank=1243, name="Looshgoyslop", realm="nightslayer", rating=1977, won=58, lost=45, faction="ALLIANCE", dr=0, dk=-3 },
-		{ rank=1243, name="Tacoshaman", realm="nightslayer", rating=1977, won=157, lost=110, faction="HORDE", mr=2050, dr=0, dk=-3 },
-		{ rank=1245, name="Bajamode", realm="nightslayer", rating=1976, won=192, lost=170, faction="HORDE", mr=2066, dr=0, dk=-3 },
-		{ rank=1245, name="Camber", realm="nightslayer", rating=1976, won=180, lost=156, faction="HORDE", mr=2075, dr=0, dk=-3 },
-		{ rank=1245, name="Chopduelist", realm="nightslayer", rating=1976, won=52, lost=41, faction="HORDE", dr=0, dk=-3 },
-		{ rank=1245, name="Gooberjones", realm="nightslayer", rating=1976, won=106, lost=82, faction="ALLIANCE", mr=2016, dr=0, dk=-3 },
-		{ rank=1245, name="Menosat", realm="nightslayer", rating=1976, won=52, lost=41, faction="HORDE", dr=0, dk=-3 },
-		{ rank=1245, name="Toplobster", realm="nightslayer", rating=1976, won=56, lost=49, faction="ALLIANCE", mr=2002, dr=0, dk=-3 },
-		{ rank=1251, name="Dinnathx", realm="dreamscythe", rating=1975, won=208, lost=182, faction="HORDE", dr=0, dk=-3 },
-		{ rank=1251, name="Ellajiayi", realm="nightslayer", rating=1975, won=30, lost=15, faction="HORDE", dr=0, dk=-3 },
-		{ rank=1251, name="Nxzo", realm="nightslayer", rating=1975, won=99, lost=78, faction="HORDE", mr=2005, dr=0, dk=-3 },
-		{ rank=1251, name="Pastself", realm="nightslayer", rating=1975, won=24, lost=9, faction="ALLIANCE", dr=0, dk=-3 },
-		{ rank=1251, name="Xtruper", realm="nightslayer", rating=1975, won=359, lost=319, faction="ALLIANCE", mr=2075, dr=0, dk=-3 },
-		{ rank=1256, name="Chancesp", realm="nightslayer", rating=1974, won=70, lost=48, faction="ALLIANCE", mr=1996, dr=0, dk=-3 },
-		{ rank=1256, name="Iaglord", realm="nightslayer", rating=1974, won=56, lost=40, faction="ALLIANCE", dr=0, dk=-3 },
-		{ rank=1256, name="Wmx", realm="nightslayer", rating=1974, won=55, lost=30, faction="HORDE", mr=1979, dr=0, dk=-3 },
-		{ rank=1259, name="Mainbeam", realm="nightslayer", rating=1973, won=300, lost=232, faction="HORDE", mr=1980, dr=0, dk=-3 },
-		{ rank=1259, name="Swåcked", realm="nightslayer", rating=1973, won=48, lost=8, faction="ALLIANCE", dr=19, dk=-111 },
-		{ rank=1259, name="Synergyqt", realm="nightslayer", rating=1973, won=74, lost=66, faction="HORDE", mr=2020, dr=0, dk=-3 },
+		{ rank=1236, name="Swåcked", realm="nightslayer", rating=1978, won=49, lost=8, faction="ALLIANCE", dr=24, dk=-134 },
+		{ rank=1244, name="Looshgoyslop", realm="nightslayer", rating=1977, won=58, lost=45, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=1244, name="Tacoshaman", realm="nightslayer", rating=1977, won=157, lost=110, faction="HORDE", mr=2050, dr=0, dk=-2 },
+		{ rank=1246, name="Bajamode", realm="nightslayer", rating=1976, won=192, lost=170, faction="HORDE", mr=2066, dr=0, dk=-2 },
+		{ rank=1246, name="Camber", realm="nightslayer", rating=1976, won=180, lost=156, faction="HORDE", mr=2075, dr=0, dk=-2 },
+		{ rank=1246, name="Chopduelist", realm="nightslayer", rating=1976, won=52, lost=41, faction="HORDE", dr=0, dk=-2 },
+		{ rank=1246, name="Gooberjones", realm="nightslayer", rating=1976, won=106, lost=82, faction="ALLIANCE", mr=2016, dr=0, dk=-2 },
+		{ rank=1246, name="Menosat", realm="nightslayer", rating=1976, won=52, lost=41, faction="HORDE", dr=0, dk=-2 },
+		{ rank=1246, name="Toplobster", realm="nightslayer", rating=1976, won=56, lost=49, faction="ALLIANCE", mr=2002, dr=0, dk=-2 },
+		{ rank=1252, name="Dinnathx", realm="dreamscythe", rating=1975, won=208, lost=182, faction="HORDE", dr=0, dk=-2 },
+		{ rank=1252, name="Ellajiayi", realm="nightslayer", rating=1975, won=30, lost=15, faction="HORDE", dr=0, dk=-2 },
+		{ rank=1252, name="Nxzo", realm="nightslayer", rating=1975, won=99, lost=78, faction="HORDE", mr=2005, dr=0, dk=-2 },
+		{ rank=1252, name="Pastself", realm="nightslayer", rating=1975, won=24, lost=9, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=1252, name="Xtruper", realm="nightslayer", rating=1975, won=359, lost=319, faction="ALLIANCE", mr=2075, dr=0, dk=-2 },
+		{ rank=1257, name="Chancesp", realm="nightslayer", rating=1974, won=70, lost=48, faction="ALLIANCE", mr=1996, dr=0, dk=-2 },
+		{ rank=1257, name="Iaglord", realm="nightslayer", rating=1974, won=56, lost=40, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=1257, name="Wmx", realm="nightslayer", rating=1974, won=55, lost=30, faction="HORDE", mr=1979, dr=0, dk=-2 },
+		{ rank=1260, name="Mainbeam", realm="nightslayer", rating=1973, won=300, lost=232, faction="HORDE", mr=1980, dr=0, dk=-2 },
+		{ rank=1260, name="Synergyqt", realm="nightslayer", rating=1973, won=74, lost=66, faction="HORDE", mr=2020, dr=0, dk=-2 },
 		{ rank=1262, name="Dinnalive", realm="dreamscythe", rating=1972, won=182, lost=183, faction="ALLIANCE", mr=2109, dr=0, dk=-2 },
 		{ rank=1262, name="Eurostepx", realm="nightslayer", rating=1972, won=50, lost=40, faction="ALLIANCE", mr=1978, dr=0, dk=-2 },
 		{ rank=1262, name="Furgtv", realm="nightslayer", rating=1972, won=135, lost=104, faction="ALLIANCE", mr=1981, dr=0, dk=-2 },
