@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9619 characters, read 2026-12-25 02:59 PM.
+-- Region tbc-eu, 9618 characters, read 2026-12-25 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7550,7 +7550,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=21,
 	["skufessa-spineshatter"]=31,
 	["skuggnäbben-spineshatter"]=50,
-	["skullords-spineshatter"]=50,
 	["skúm-spineshatter"]=50,
 	["skurki-spineshatter"]=70,
 	["skurkish-spineshatter"]=111,
@@ -17148,7 +17147,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["skrylax-spineshatter"]=5,
 	["skufessa-spineshatter"]=2,
 	["skuggnäbben-spineshatter"]=3,
-	["skullords-spineshatter"]=3,
 	["skúm-spineshatter"]=2,
 	["skurki-spineshatter"]=4,
 	["skurkish-spineshatter"]=11,
@@ -17685,7 +17683,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["swob-spineshatter"]=8,
 	["swoggheal-spineshatter"]=17,
 	["swordpunk-thunderstrike"]=5,
-	["swordrage-thunderstrike"]=15,
+	["swordrage-thunderstrike"]=5,
 	["swørds-thunderstrike"]=5,
 	["swsirideyou-spineshatter"]=23,
 	["sxk-spineshatter"]=17,
