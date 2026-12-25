@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-12-25 03:59 PM.
+-- Region us, 5207 characters, read 2026-12-25 04:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1838,6 +1838,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["gúrú-pagle"]=21,
 	["gutennacht-pagle"]=11,
 	["guthee-pagle"]=41,
+	["guttaww-raden"]=11,
 	["gwendolyn-raden"]=11,
 	["gwuapo-raden"]=10,
 	["gyez-pagle"]=10,
@@ -5032,7 +5033,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["abruaz-raden"]=1,
 	["absofoo-pagle"]=4,
 	["absolutelyx-pagle"]=29,
-	["absolutzero-nazgrim"]=1,
+	["absolutzero-nazgrim"]=11,
 	["absopally-pagle"]=2,
 	["abusivekitty-galakras"]=12,
 	["academics-raden"]=15,
@@ -6869,6 +6870,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["gúrú-pagle"]=11,
 	["gutennacht-pagle"]=9,
 	["guthee-pagle"]=7,
+	["guttaww-raden"]=4,
 	["gwendolyn-raden"]=1,
 	["gwuapo-raden"]=7,
 	["gyez-pagle"]=6,
@@ -9971,6 +9973,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["wïntërwîtch-pagle"]=26,
 	["winterzface-nazgrim"]=25,
 	["wiseoleman-pagle"]=22,
+	["wispér-raden"]=0,
 	["wìz-raden"]=21,
 	["wîzärdøføzz-raden"]=15,
 	["wkndxo-raden"]=1,
@@ -10086,7 +10089,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["yekcoh-pagle"]=29,
 	["yellowspwn-raden"]=21,
 	["yelly-pagle"]=20,
-	["yerbastian-nazgrim"]=26,
+	["yerbastian-nazgrim"]=6,
 	["yermum-raden"]=7,
 	["yesindeedee-pagle"]=1,
 	["yesue-pagle"]=4,
