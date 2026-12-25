@@ -20,38 +20,54 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1798189110,
-	builtText = "2026-12-25 03:58 AM",
+	built = 1798192709,
+	builtText = "2026-12-25 04:58 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Couchman|dreamscythe"] = { 4, 2, 7, 58 },
+			["Gzlol|dreamscythe"] = { 2, 4, -23, 38 },
+			["Cakæter|dreamscythe"] = { 0, 1, -12, 38 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Möxie|dreamscythe"] = { 1, 4, -30, 71 },
+			["Couchman|dreamscythe"] = { 4, 2, 7, 58 },
+			["Gzlol|dreamscythe"] = { 2, 4, -23, 38 },
+			["Ryanin|dreamscythe"] = { 5, 1, 27, 102 },
+			["Möxie|dreamscythe"] = { 1, 4, -30, 131 },
+			["Cakæter|dreamscythe"] = { 0, 1, -12, 38 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Möxie|dreamscythe"] = { 1, 5, -33, 71 },
-			["Gzlol|dreamscythe"] = { 0, 1, -4, 338 },
+			["Couchman|dreamscythe"] = { 4, 2, 7, 58 },
+			["Gzlol|dreamscythe"] = { 2, 4, -23, 38 },
+			["Ryanin|dreamscythe"] = { 5, 1, 27, 102 },
+			["Möxie|dreamscythe"] = { 1, 4, -30, 131 },
+			["Cakæter|dreamscythe"] = { 0, 1, -12, 38 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Möxie|dreamscythe"] = { 9, 9, 0, 71 },
-			["Gzlol|dreamscythe"] = { 8, 5, 13, 338 },
-			["Swåcked|nightslayer"] = { 5, 0, 24, 371 },
-			["Vcufratlead|nightslayer"] = { 5, 0, 8, 371 },
+			["Gzlol|dreamscythe"] = { 10, 9, -10, 38 },
+			["Möxie|dreamscythe"] = { 9, 9, 0, 131 },
+			["Couchman|dreamscythe"] = { 4, 2, 7, 58 },
+			["Ryanin|dreamscythe"] = { 5, 1, 27, 102 },
+			["Swåcked|nightslayer"] = { 5, 0, 24, 431 },
+			["Vcufratlead|nightslayer"] = { 5, 0, 8, 431 },
+			["Cakæter|dreamscythe"] = { 0, 1, -12, 38 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 12, 9, 8, 338 },
-			["Couchman|dreamscythe"] = { 12, 6, 19, 1384 },
-			["Möxie|dreamscythe"] = { 9, 9, 0, 71 },
-			["Cakæter|dreamscythe"] = { 10, 6, 24, 1358 },
-			["Swåcked|nightslayer"] = { 5, 0, 24, 371 },
-			["Vcufratlead|nightslayer"] = { 5, 0, 8, 371 },
+			["Gzlol|dreamscythe"] = { 10, 9, -10, 38 },
+			["Möxie|dreamscythe"] = { 9, 9, 0, 131 },
+			["Couchman|dreamscythe"] = { 4, 2, 7, 58 },
+			["Ryanin|dreamscythe"] = { 5, 1, 27, 102 },
+			["Swåcked|nightslayer"] = { 5, 0, 24, 431 },
+			["Vcufratlead|nightslayer"] = { 5, 0, 8, 431 },
+			["Cakæter|dreamscythe"] = { 2, 1, -8, 38 },
 		},
 	},
 }

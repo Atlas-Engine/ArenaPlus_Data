@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798189154,
-	builtText = "2026-12-25 03:59 AM",
+	built = 1798192754,
+	builtText = "2026-12-25 04:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,24 +31,24 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 448 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 584 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 619 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 584 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 618 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 508 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 644 },
+			["Quernx|spineshatter"] = { 1, 0, 12, 679 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 644 },
+			["Stupidänimal|spineshatter"] = { 1, 0, 12, 678 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 448 },
-			["Hanmeimei|spineshatter"] = { 4, 0, 16, 887 },
-			["Trongodx|spineshatter"] = { 4, 0, 16, 889 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 584 },
-			["Kugellblitz|spineshatter"] = { 1, 0, 6, 972 },
-			["Nutcracky|spineshatter"] = { 1, 0, 4, 973 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 619 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 584 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 618 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 508 },
+			["Hanmeimei|spineshatter"] = { 4, 0, 16, 947 },
+			["Trongodx|spineshatter"] = { 4, 0, 16, 949 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 644 },
+			["Kugellblitz|spineshatter"] = { 1, 0, 6, 1032 },
+			["Nutcracky|spineshatter"] = { 1, 0, 4, 1033 },
+			["Quernx|spineshatter"] = { 1, 0, 12, 679 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 644 },
+			["Stupidänimal|spineshatter"] = { 1, 0, 12, 678 },
 		},
 	},
 }

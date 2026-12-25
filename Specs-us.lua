@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5205 characters, read 2026-12-25 03:59 AM.
+-- Region us, 5205 characters, read 2026-12-25 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -484,6 +484,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["bipbipbapbap-raden"]=80,
 	["bipples-arugal-au"]=90,
 	["bishopbrown-lei-shen"]=10,
+	["bisskin-raden"]=41,
 	["bisßro-pagle"]=20,
 	["bisü-pagle"]=20,
 	["bitsuu-raden"]=101,
@@ -3403,7 +3404,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["plaguesqt-raden"]=11,
 	["plañetfonexi-pagle"]=51,
 	["playerdktkdl-pagle"]=11,
-	["playervwhywb-raden"]=41,
 	["playerwlkjlw-galakras"]=30,
 	["playziyam-raden"]=41,
 	["plinkoitup-galakras"]=50,
@@ -5447,6 +5447,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["bipbipbapbap-raden"]=17,
 	["bipples-arugal-au"]=3,
 	["bishopbrown-lei-shen"]=13,
+	["bisskin-raden"]=5,
 	["bisßro-pagle"]=20,
 	["bistu-sulfuras"]=0,
 	["bistwo-pagle"]=0,
@@ -7140,7 +7141,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ihealufeelz-pagle"]=2,
 	["ihuntyourmum-arugal-au"]=3,
 	["iightz-raden"]=9,
-	["iimahyadiloh-pagle"]=2,
+	["iimahyadiloh-pagle"]=32,
 	["ikillondc-raden"]=4,
 	["ikillufeel-pagle"]=24,
 	["ikillufeelz-pagle"]=20,
@@ -8516,7 +8517,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["plaguesqt-raden"]=28,
 	["plañetfonexi-pagle"]=13,
 	["playerdktkdl-pagle"]=7,
-	["playervwhywb-raden"]=5,
 	["playerwlkjlw-galakras"]=22,
 	["playziyam-raden"]=1,
 	["plinkoitup-galakras"]=4,
@@ -9651,7 +9651,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["totemhub-galakras"]=15,
 	["totemicoo-nazgrim"]=19,
 	["totemposter-pagle"]=15,
-	["totemzz-immerseus"]=19,
+	["totemzz-immerseus"]=22,
 	["touchmywañd-nazgrim"]=1,
 	["toughstuff-raden"]=7,
 	["tøxic-nazgrim"]=29,
