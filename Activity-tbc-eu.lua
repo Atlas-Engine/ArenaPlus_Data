@@ -20,26 +20,54 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798217955,
-	builtText = "2026-12-25 11:59 AM",
+	built = 1798221556,
+	builtText = "2026-12-25 12:59 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Clivv|spineshatter"] = { 2, 1, 7, 44 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 44 },
+			["Dapqueue|spineshatter"] = { 1, 2, 0, 44 },
+			["Dominus|spineshatter"] = { 1, 2, 0, 44 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Clivv|spineshatter"] = { 2, 1, 7, 44 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 44 },
+			["Dapqueue|spineshatter"] = { 1, 2, 0, 44 },
+			["Dominus|spineshatter"] = { 1, 2, 0, 44 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
+		[1] = {
+			["Clivv|spineshatter"] = { 2, 1, 7, 44 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 44 },
+			["Dapqueue|spineshatter"] = { 1, 2, 0, 44 },
+			["Dominus|spineshatter"] = { 1, 2, 0, 44 },
+		},
 	},
 	[12] = {  -- the last 12 hour(s)
+		[1] = {
+			["Clivv|spineshatter"] = { 2, 1, 7, 44 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 44 },
+			["Dapqueue|spineshatter"] = { 1, 2, 0, 44 },
+			["Dominus|spineshatter"] = { 1, 2, 0, 44 },
+		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 928 },
-			["Hanmeimei|spineshatter"] = { 4, 0, 16, 1367 },
-			["Trongodx|spineshatter"] = { 4, 0, 16, 1370 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 1064 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 1099 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 1064 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 1098 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 988 },
+			["Hanmeimei|spineshatter"] = { 4, 0, 16, 1427 },
+			["Trongodx|spineshatter"] = { 4, 0, 16, 1430 },
+			["Clivv|spineshatter"] = { 2, 1, 7, 44 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 44 },
+			["Dapqueue|spineshatter"] = { 1, 2, 0, 44 },
+			["Dominus|spineshatter"] = { 1, 2, 0, 44 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 1124 },
+			["Quernx|spineshatter"] = { 1, 0, 12, 1159 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 1124 },
+			["Stupidänimal|spineshatter"] = { 1, 0, 12, 1158 },
 		},
 	},
 }
