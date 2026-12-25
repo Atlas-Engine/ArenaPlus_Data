@@ -4898,6 +4898,7 @@ ns.TITLES_BY_REGION["us"] = {
 	["sanadora-pagle"] = "399,1174",
 	["armedknight-pagle"] = "399,1174,2090",
 	["astraea-arugal-au"] = "1159,1160,1174,2090,2092,2093",
+	["crossottar-pagle"] = "399,1174",
 	["freddykrueg-pagle"] = "399,1174,2090",
 	["goblynndez-galakras"] = "400,1174,2090",
 	["jesy-lei-shen"] = "400,1174",

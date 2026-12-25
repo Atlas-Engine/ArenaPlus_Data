@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798214418,
-	builtText = "2026-12-25 11:00 AM",
+	built = 1798218021,
+	builtText = "2026-12-25 12:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -29,37 +29,34 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 13, 18, 143, 350 },
-			["Shoe|shekzeer"] = { 13, 18, 143, 350 },
-			["Tail|razorfen"] = { 17, 13, 216, 350 },
-			["Schaefchen|shekzeer"] = { 2, 0, 10, 286 },
+			["Schaefchen|shekzeer"] = { 2, 0, 10, 346 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 13, 18, 143, 350 },
-			["Shoe|shekzeer"] = { 13, 18, 143, 350 },
-			["Tail|razorfen"] = { 18, 13, 236, 350 },
-			["Azn|shekzeer"] = { 16, 13, 213, 363 },
-			["Schaefchen|shekzeer"] = { 2, 0, 10, 286 },
+			["Dmforboost|garalon"] = { 13, 18, 143, 410 },
+			["Shoe|shekzeer"] = { 13, 18, 143, 410 },
+			["Tail|razorfen"] = { 18, 13, 236, 410 },
+			["Azn|shekzeer"] = { 16, 13, 213, 423 },
+			["Schaefchen|shekzeer"] = { 2, 0, 10, 346 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 13, 18, 143, 350 },
-			["Shoe|shekzeer"] = { 13, 18, 143, 350 },
-			["Tail|razorfen"] = { 18, 13, 236, 350 },
-			["Azn|shekzeer"] = { 16, 13, 213, 363 },
-			["Dorbluchees|shekzeer"] = { 1, 11, -31, 1006 },
-			["Srtx|shekzeer"] = { 1, 11, -34, 1066 },
-			["Gavno|shekzeer"] = { 8, 0, 28, 1063 },
-			["ßonnießlue|shekzeer"] = { 8, 0, 28, 1063 },
-			["Brazqrx|shekzeer"] = { 3, 1, 22, 1130 },
-			["Алыйсокол|flamegor"] = { 3, 1, 18, 1129 },
-			["Biggestegoeu|shekzeer"] = { 2, 0, 2, 1006 },
-			["Nightstream|hoptallus"] = { 0, 2, 0, 826 },
-			["Schaefchen|shekzeer"] = { 2, 0, 10, 286 },
-			["Вялыйхантер|flamegor"] = { 0, 2, 0, 1031 },
+			["Dmforboost|garalon"] = { 13, 18, 143, 410 },
+			["Shoe|shekzeer"] = { 13, 18, 143, 410 },
+			["Tail|razorfen"] = { 18, 13, 236, 410 },
+			["Azn|shekzeer"] = { 16, 13, 213, 423 },
+			["Dorbluchees|shekzeer"] = { 1, 11, -31, 1066 },
+			["Srtx|shekzeer"] = { 1, 11, -34, 1126 },
+			["Gavno|shekzeer"] = { 8, 0, 28, 1123 },
+			["ßonnießlue|shekzeer"] = { 8, 0, 28, 1123 },
+			["Brazqrx|shekzeer"] = { 3, 1, 22, 1190 },
+			["Алыйсокол|flamegor"] = { 3, 1, 18, 1189 },
+			["Biggestegoeu|shekzeer"] = { 2, 0, 2, 1066 },
+			["Nightstream|hoptallus"] = { 0, 2, 0, 886 },
+			["Schaefchen|shekzeer"] = { 2, 0, 10, 346 },
+			["Вялыйхантер|flamegor"] = { 0, 2, 0, 1091 },
 		},
 	},
 }

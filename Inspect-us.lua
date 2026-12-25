@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 450 characters, 395 glyph names, read 2026-12-25 05:20 AM.
+-- Region us, 450 characters, 395 glyph names, read 2026-12-25 11:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -449,46 +449,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[99]="Disorienting Roar",
-	[1463]="Incanter's Ward",
-	[6789]="Mortal Coil",
-	[11426]="Ice Barrier",
-	[11958]="Cold Snap",
-	[12043]="Presence of Mind",
-	[30283]="Shadowfury",
-	[44457]="Living Bomb",
-	[85804]="Selfless Healer",
-	[86949]="Cauterize",
-	[87172]="Long Arm of the Law",
-	[102280]="Displacer Beast",
-	[102351]="Cenarion Ward",
-	[105593]="Fist of Justice",
-	[105622]="Clemency",
-	[105809]="Holy Avenger",
-	[106737]="Force of Nature",
-	[108288]="Heart of the Wild",
-	[108359]="Dark Regeneration",
-	[108415]="Soul Link",
-	[108482]="Unbound Will",
-	[108499]="Grimoire of Supremacy",
-	[108503]="Grimoire of Sacrifice",
-	[108505]="Archimonde's Darkness",
-	[108839]="Ice Floes",
 	[109212]="Spirit Bond",
 	[109248]="Binding Shot",
 	[109306]="Thrill of the Hunt",
-	[113724]="Ring of Frost",
-	[114154]="Unbreakable Spirit",
-	[114157]="Execution Sentence",
-	[114158]="Light's Hammer",
-	[114163]="Eternal Flame",
-	[115610]="Temporal Shield",
-	[116011]="Rune of Power",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
 	[120679]="Dire Beast",
 	[131894]="A Murder of Crows",
-	[132469]="Typhoon",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
