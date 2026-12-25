@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-25 05:00 PM.
+-- Region eu, season 14, read 2026-12-25 06:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,8 +34,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-25 05:00 PM",
-	checkedEpoch = 1798236008,
+	checked = "2026-12-25 06:00 PM",
+	checkedEpoch = 1798239609,
 	snapshot = "2026-12-25 20:14",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1047 -- the API stops here, short of the cutoff
@@ -61,11 +61,11 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=20, name="Satåna", realm="garalon", rating=2806, won=110, lost=1, faction="HORDE", dr=0, dk=1 },
 		{ rank=20, name="Vrctx", realm="shekzeer", rating=2806, won=110, lost=1, faction="HORDE", dr=0, dk=1 },
 		{ rank=22, name="Sixtyzen", realm="everlook", rating=2804, won=136, lost=38, faction="HORDE", dr=0, dk=1 },
-		{ rank=23, name="ßonnießlue", realm="shekzeer", rating=2802, won=601, lost=268, faction="ALLIANCE", mr=2816, dr=122, dk=-34 },
-		{ rank=24, name="Gavno", realm="shekzeer", rating=2800, won=240, lost=87, faction="ALLIANCE", dr=104, dk=-28 },
-		{ rank=24, name="Ydé", realm="shekzeer", rating=2800, won=198, lost=109, faction="ALLIANCE", dr=0, dk=2 },
-		{ rank=26, name="Juicedog", realm="shekzeer", rating=2799, won=140, lost=33, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=27, name="Aereus", realm="shekzeer", rating=2794, won=184, lost=100, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=23, name="Gavno", realm="shekzeer", rating=2800, won=240, lost=87, faction="ALLIANCE", dr=104, dk=-29 },
+		{ rank=23, name="Ydé", realm="shekzeer", rating=2800, won=198, lost=109, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=25, name="Juicedog", realm="shekzeer", rating=2799, won=140, lost=33, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=26, name="Aereus", realm="shekzeer", rating=2794, won=184, lost=100, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=27, name="ßonnießlue", realm="shekzeer", rating=2791, won=602, lost=269, faction="ALLIANCE", mr=2816, dr=111, dk=-30 },
 		{ rank=28, name="Királyfickó", realm="shekzeer", rating=2787, won=383, lost=204, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=29, name="Yhwatch", realm="shekzeer", rating=2779, won=373, lost=152, faction="ALLIANCE", dr=6, dk=-2 },
 		{ rank=30, name="Madaurpapa", realm="shekzeer", rating=2777, won=164, lost=43, faction="ALLIANCE", dr=0, dk=1 },
