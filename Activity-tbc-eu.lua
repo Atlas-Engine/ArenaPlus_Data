@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798178355,
-	builtText = "2026-12-25 12:59 AM",
+	built = 1798181954,
+	builtText = "2026-12-25 01:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -29,31 +29,29 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 268 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 328 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 268 },
-			["Hanmeimei|spineshatter"] = { 4, 0, 16, 707 },
-			["Trongodx|spineshatter"] = { 4, 0, 16, 710 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 404 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 439 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 404 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 438 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 328 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 464 },
+			["Quernx|spineshatter"] = { 1, 0, 12, 499 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 464 },
+			["Stupidänimal|spineshatter"] = { 1, 0, 12, 498 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 268 },
-			["Hanmeimei|spineshatter"] = { 4, 0, 16, 707 },
-			["Trongodx|spineshatter"] = { 4, 0, 16, 710 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 404 },
-			["Kugellblitz|spineshatter"] = { 1, 0, 6, 792 },
-			["Nutcracky|spineshatter"] = { 1, 0, 4, 793 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 439 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 404 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 438 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 328 },
+			["Hanmeimei|spineshatter"] = { 4, 0, 16, 767 },
+			["Trongodx|spineshatter"] = { 4, 0, 16, 769 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 464 },
+			["Kugellblitz|spineshatter"] = { 1, 0, 6, 852 },
+			["Nutcracky|spineshatter"] = { 1, 0, 4, 853 },
+			["Quernx|spineshatter"] = { 1, 0, 12, 499 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 464 },
+			["Stupidänimal|spineshatter"] = { 1, 0, 12, 498 },
 		},
 	},
 }
