@@ -20,49 +20,42 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798171162,
-	builtText = "2026-12-24 10:59 PM",
+	built = 1798174759,
+	builtText = "2026-12-24 11:59 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
-		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 148 },
-		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 148 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 284 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 319 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 284 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 318 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 208 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 344 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 344 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 148 },
-			["Hanmeimei|spineshatter"] = { 4, 0, 16, 587 },
-			["Trongodx|spineshatter"] = { 4, 0, 16, 590 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 284 },
-			["Kugellblitz|spineshatter"] = { 1, 0, 6, 672 },
-			["Nutcracky|spineshatter"] = { 1, 0, 4, 673 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 319 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 284 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 318 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 208 },
+			["Hanmeimei|spineshatter"] = { 4, 0, 16, 647 },
+			["Trongodx|spineshatter"] = { 4, 0, 16, 650 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 344 },
+			["Quernx|spineshatter"] = { 1, 0, 12, 379 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 344 },
+			["Stupidänimal|spineshatter"] = { 1, 0, 12, 378 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 8, 0, 24, 148 },
-			["Hanmeimei|spineshatter"] = { 4, 0, 16, 587 },
-			["Trongodx|spineshatter"] = { 4, 0, 16, 590 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 284 },
-			["Kugellblitz|spineshatter"] = { 1, 0, 6, 672 },
-			["Nutcracky|spineshatter"] = { 1, 0, 4, 673 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 319 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 284 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 318 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 208 },
+			["Hanmeimei|spineshatter"] = { 4, 0, 16, 647 },
+			["Trongodx|spineshatter"] = { 4, 0, 16, 650 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 344 },
+			["Kugellblitz|spineshatter"] = { 1, 0, 6, 732 },
+			["Nutcracky|spineshatter"] = { 1, 0, 4, 733 },
+			["Quernx|spineshatter"] = { 1, 0, 12, 379 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 344 },
+			["Stupidänimal|spineshatter"] = { 1, 0, 12, 378 },
 		},
 	},
 }
