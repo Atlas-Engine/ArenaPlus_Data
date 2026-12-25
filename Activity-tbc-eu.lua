@@ -20,50 +20,53 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798225160,
-	builtText = "2026-12-25 01:59 PM",
+	built = 1798228762,
+	builtText = "2026-12-25 02:59 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 		[1] = {
-			["Clivv|spineshatter"] = { 5, 4, -2, 42 },
-			["Dominus|spineshatter"] = { 4, 3, 39, 56 },
+			["Skullords|spineshatter"] = { 0, 3, -32, 22 },
 		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Clivv|spineshatter"] = { 7, 5, 5, 42 },
-			["Dapqueue|spineshatter"] = { 5, 5, 37, 60 },
-			["Dominus|spineshatter"] = { 5, 5, 39, 56 },
-			["Daisyqt|spineshatter"] = { 2, 1, 7, 104 },
+			["Clivv|spineshatter"] = { 7, 5, 5, 102 },
+			["Dapqueue|spineshatter"] = { 5, 5, 37, 120 },
+			["Dominus|spineshatter"] = { 5, 5, 39, 116 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 164 },
+			["Skullords|spineshatter"] = { 0, 3, -32, 22 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Clivv|spineshatter"] = { 7, 5, 5, 42 },
-			["Dapqueue|spineshatter"] = { 5, 5, 37, 60 },
-			["Dominus|spineshatter"] = { 5, 5, 39, 56 },
-			["Daisyqt|spineshatter"] = { 2, 1, 7, 104 },
+			["Clivv|spineshatter"] = { 7, 5, 5, 102 },
+			["Dapqueue|spineshatter"] = { 5, 5, 37, 120 },
+			["Dominus|spineshatter"] = { 5, 5, 39, 116 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 164 },
+			["Skullords|spineshatter"] = { 0, 3, -32, 22 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Clivv|spineshatter"] = { 7, 5, 5, 42 },
-			["Dapqueue|spineshatter"] = { 5, 5, 37, 60 },
-			["Dominus|spineshatter"] = { 5, 5, 39, 56 },
-			["Daisyqt|spineshatter"] = { 2, 1, 7, 104 },
+			["Clivv|spineshatter"] = { 7, 5, 5, 102 },
+			["Dapqueue|spineshatter"] = { 5, 5, 37, 120 },
+			["Dominus|spineshatter"] = { 5, 5, 39, 116 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 164 },
+			["Skullords|spineshatter"] = { 0, 3, -32, 22 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Clivv|spineshatter"] = { 7, 5, 5, 42 },
-			["Dapqueue|spineshatter"] = { 5, 5, 37, 60 },
-			["Dominus|spineshatter"] = { 5, 5, 39, 56 },
-			["Mblol|spineshatter"] = { 8, 0, 24, 1048 },
-			["Daisyqt|spineshatter"] = { 2, 1, 7, 104 },
-			["Alisanne|spineshatter"] = { 0, 1, -13, 1184 },
-			["Quernx|spineshatter"] = { 1, 0, 12, 1219 },
-			["Sheezlong|spineshatter"] = { 0, 1, -13, 1184 },
-			["Stupidänimal|spineshatter"] = { 1, 0, 12, 1218 },
+			["Clivv|spineshatter"] = { 7, 5, 5, 102 },
+			["Dapqueue|spineshatter"] = { 5, 5, 37, 120 },
+			["Dominus|spineshatter"] = { 5, 5, 39, 116 },
+			["Mblol|spineshatter"] = { 8, 0, 24, 1108 },
+			["Daisyqt|spineshatter"] = { 2, 1, 7, 164 },
+			["Skullords|spineshatter"] = { 0, 3, -32, 22 },
+			["Alisanne|spineshatter"] = { 0, 1, -13, 1244 },
+			["Quernx|spineshatter"] = { 1, 0, 12, 1279 },
+			["Sheezlong|spineshatter"] = { 0, 1, -13, 1244 },
+			["Stupidänimal|spineshatter"] = { 1, 0, 12, 1278 },
 		},
 	},
 }
