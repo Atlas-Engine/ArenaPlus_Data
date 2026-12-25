@@ -3798,7 +3798,6 @@ ns.TITLES_BY_REGION["us"] = {
 	["jerodox-pagle"] = "400,1174,2090",
 	["katrideen-pagle"] = "399,1174",
 	["mukhuro-nazgrim"] = "399,1174,2090",
-	["unequaled-lei-shen"] = "1159,1174,2090,2092,2093",
 	["zolve-lei-shen"] = "400,1174,2090",
 	["appleteenee-raden"] = "399,404,405,1174,2090",
 	["bestmonkus-raden"] = "1159,1160,1174,2090,2092,2093",
