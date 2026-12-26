@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-26 04:58 AM.
+-- Region tbc-us, 9349 characters, read 2026-12-26 05:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -10528,7 +10528,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["carltonmon-dreamscythe"]=1,
 	["carpainter-nightslayer"]=4,
 	["carpetwalker-nightslayer"]=19,
-	["carrotopp-nightslayer"]=6,
+	["carrotopp-nightslayer"]=26,
 	["carrp-nightslayer"]=1,
 	["carrymebaby-nightslayer"]=7,
 	["carupanito-dreamscythe"]=15,
@@ -11558,7 +11558,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["dtachxd-nightslayer"]=7,
 	["dtn-nightslayer"]=1,
 	["dtrn-nightslayer"]=5,
-	["duaa-nightslayer"]=6,
+	["duaa-nightslayer"]=26,
 	["dubplate-dreamscythe"]=2,
 	["duckduckdots-dreamscythe"]=13,
 	["duckhead-nightslayer"]=1,
@@ -15307,7 +15307,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["pdog-nightslayer"]=6,
 	["pdxx-nightslayer"]=1,
 	["peäce-nightslayer"]=7,
-	["peaceman-nightslayer"]=6,
+	["peaceman-nightslayer"]=4,
 	["peacemanlol-nightslayer"]=6,
 	["peacemanx-nightslayer"]=4,
 	["peacesignz-nightslayer"]=24,
