@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-26 03:59 AM.
+-- Region us, 5202 characters, read 2026-12-26 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1354,7 +1354,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["elania-pagle"]=41,
 	["elchjager-pagle"]=20,
 	["electabuzz-raden"]=11,
-	["electrikal-lei-shen"]=30,
 	["electroxx-galakras"]=20,
 	["elementoos-lei-shen"]=110,
 	["eletricshock-pagle"]=111,
@@ -6362,7 +6361,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["elania-pagle"]=9,
 	["elchjager-pagle"]=20,
 	["electabuzz-raden"]=3,
-	["electrikal-lei-shen"]=15,
+	["electrikal-lei-shen"]=0,
 	["electroxx-galakras"]=27,
 	["elementoos-lei-shen"]=19,
 	["eletricshock-pagle"]=7,
