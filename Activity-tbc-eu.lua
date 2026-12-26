@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798282757,
-	builtText = "2026-12-26 05:59 AM",
+	built = 1798286355,
+	builtText = "2026-12-26 06:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,31 +30,27 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Clivv|spineshatter"] = { 3, 6, -32, 704 },
-			["Daisyqt|spineshatter"] = { 3, 6, -32, 704 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Clivv|spineshatter"] = { 22, 15, 22, 704 },
-			["Daisyqt|spineshatter"] = { 22, 15, 22, 704 },
-			["Corness|thunderstrike"] = { 13, 17, -54, 784 },
-			["Grimroll|thunderstrike"] = { 13, 17, -29, 783 },
-			["Mblol|spineshatter"] = { 14, 1, 82, 752 },
-			["Dapqueue|spineshatter"] = { 5, 5, 37, 1020 },
-			["Dominus|spineshatter"] = { 5, 5, 39, 1016 },
-			["Takbirlol|spineshatter"] = { 3, 3, -14, 884 },
-			["Darkmid|spineshatter"] = { 2, 3, -25, 846 },
-			["Ilovejade|spineshatter"] = { 2, 3, -46, 827 },
-			["Invinciblexx|spineshatter"] = { 2, 3, -46, 826 },
-			["Palabola|spineshatter"] = { 2, 3, -17, 856 },
-			["Doctór|thunderstrike"] = { 3, 1, 10, 884 },
-			["Getgladplx|thunderstrike"] = { 3, 1, 10, 884 },
-			["Crúyff|spineshatter"] = { 0, 1, -17, 880 },
-			["Qusy|spineshatter"] = { 0, 1, -12, 802 },
-			["Swordrage|thunderstrike"] = { 1, 0, 14, 884 },
-			["Wdhero|thunderstrike"] = { 1, 0, 14, 884 },
+			["Clivv|spineshatter"] = { 22, 15, 22, 764 },
+			["Daisyqt|spineshatter"] = { 22, 15, 22, 764 },
+			["Corness|thunderstrike"] = { 13, 17, -54, 844 },
+			["Grimroll|thunderstrike"] = { 13, 17, -29, 843 },
+			["Mblol|spineshatter"] = { 14, 1, 82, 812 },
+			["Dapqueue|spineshatter"] = { 5, 5, 37, 1080 },
+			["Dominus|spineshatter"] = { 5, 5, 39, 1076 },
+			["Takbirlol|spineshatter"] = { 3, 3, -14, 944 },
+			["Darkmid|spineshatter"] = { 2, 3, -25, 905 },
+			["Ilovejade|spineshatter"] = { 2, 3, -46, 887 },
+			["Invinciblexx|spineshatter"] = { 2, 3, -46, 886 },
+			["Palabola|spineshatter"] = { 2, 3, -17, 916 },
+			["Doctór|thunderstrike"] = { 3, 1, 10, 944 },
+			["Getgladplx|thunderstrike"] = { 3, 1, 10, 944 },
+			["Crúyff|spineshatter"] = { 0, 1, -17, 940 },
+			["Qusy|spineshatter"] = { 0, 1, -12, 862 },
+			["Swordrage|thunderstrike"] = { 1, 0, 14, 944 },
+			["Wdhero|thunderstrike"] = { 1, 0, 14, 944 },
 		},
 	},
 }
