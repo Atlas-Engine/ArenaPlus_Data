@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-25 09:58 PM.
+-- Region tbc-us, 9349 characters, read 2026-12-25 10:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -14630,7 +14630,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["moorehead-dreamscythe"]=18,
 	["móose-nightslayer"]=3,
 	["möösë-nightslayer"]=10,
-	["moosedeuce-dreamscythe"]=8,
+	["moosedeuce-dreamscythe"]=5,
 	["moosheisty-nightslayer"]=3,
 	["mopc-nightslayer"]=6,
 	["mopz-nightslayer"]=1,
@@ -15168,7 +15168,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["oppspotta-nightslayer"]=2,
 	["oraciondr-nightslayer"]=3,
 	["orack-nightslayer"]=5,
-	["oracklol-dreamscythe"]=14,
+	["oracklol-dreamscythe"]=1,
 	["orangeaxe-nightslayer"]=25,
 	["orangeded-nightslayer"]=5,
 	["orangespy-nightslayer"]=7,
@@ -15575,7 +15575,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["previe-nightslayer"]=1,
 	["priaa-nightslayer"]=1,
 	["pridicelol-nightslayer"]=14,
-	["pridiceqt-nightslayer"]=14,
+	["pridiceqt-nightslayer"]=1,
 	["priestak-nightslayer"]=12,
 	["priestão-nightslayer"]=12,
 	["priestdont-nightslayer"]=1,
@@ -17942,7 +17942,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["vircari-nightslayer"]=18,
 	["virso-nightslayer"]=19,
 	["virtualself-nightslayer"]=0,
-	["visernx-nightslayer"]=8,
+	["visernx-nightslayer"]=5,
 	["vishz-dreamscythe"]=8,
 	["vism-nightslayer"]=4,
 	["vit-dreamscythe"]=10,

@@ -20,24 +20,62 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1798253914,
-	builtText = "2026-12-25 09:58 PM",
+	built = 1798257513,
+	builtText = "2026-12-25 10:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Doobmaxtwo|nightslayer"] = { 2, 0, 16, 39 },
+			["Triylz|nightslayer"] = { 2, 0, 16, 39 },
+			["Moosedeuce|dreamscythe"] = { 0, 1, -4, 39 },
+			["Oracklol|dreamscythe"] = { 0, 1, -7, 39 },
+			["Pridiceqt|nightslayer"] = { 0, 1, -5, 39 },
+			["Visernx|nightslayer"] = { 0, 1, -5, 39 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Doobmaxtwo|nightslayer"] = { 2, 0, 16, 39 },
+			["Triylz|nightslayer"] = { 2, 0, 16, 39 },
+			["Moosedeuce|dreamscythe"] = { 0, 1, -4, 39 },
+			["Oracklol|dreamscythe"] = { 0, 1, -7, 39 },
+			["Pridiceqt|nightslayer"] = { 0, 1, -5, 39 },
+			["Visernx|nightslayer"] = { 0, 1, -5, 39 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
+		[1] = {
+			["Doobmaxtwo|nightslayer"] = { 2, 0, 16, 39 },
+			["Triylz|nightslayer"] = { 2, 0, 16, 39 },
+			["Moosedeuce|dreamscythe"] = { 0, 1, -4, 39 },
+			["Oracklol|dreamscythe"] = { 0, 1, -7, 39 },
+			["Pridiceqt|nightslayer"] = { 0, 1, -5, 39 },
+			["Visernx|nightslayer"] = { 0, 1, -5, 39 },
+		},
 	},
 	[12] = {  -- the last 12 hour(s)
+		[1] = {
+			["Doobmaxtwo|nightslayer"] = { 2, 0, 16, 39 },
+			["Triylz|nightslayer"] = { 2, 0, 16, 39 },
+			["Moosedeuce|dreamscythe"] = { 0, 1, -4, 39 },
+			["Oracklol|dreamscythe"] = { 0, 1, -7, 39 },
+			["Pridiceqt|nightslayer"] = { 0, 1, -5, 39 },
+			["Visernx|nightslayer"] = { 0, 1, -5, 39 },
+		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 2, 5, -27, 1059 },
-			["Couchman|dreamscythe"] = { 4, 2, 7, 1078 },
-			["Möxie|dreamscythe"] = { 1, 5, -33, 1151 },
-			["Ryanin|dreamscythe"] = { 5, 1, 27, 1122 },
-			["Cakæter|dreamscythe"] = { 0, 1, -12, 1059 },
+			["Couchman|dreamscythe"] = { 4, 2, 7, 1138 },
+			["Gzlol|dreamscythe"] = { 2, 4, -23, 1119 },
+			["Ryanin|dreamscythe"] = { 5, 1, 27, 1182 },
+			["Möxie|dreamscythe"] = { 1, 4, -30, 1211 },
+			["Doobmaxtwo|nightslayer"] = { 2, 0, 16, 39 },
+			["Triylz|nightslayer"] = { 2, 0, 16, 39 },
+			["Cakæter|dreamscythe"] = { 0, 1, -12, 1119 },
+			["Moosedeuce|dreamscythe"] = { 0, 1, -4, 39 },
+			["Oracklol|dreamscythe"] = { 0, 1, -7, 39 },
+			["Pridiceqt|nightslayer"] = { 0, 1, -5, 39 },
+			["Visernx|nightslayer"] = { 0, 1, -5, 39 },
 		},
 	},
 }
