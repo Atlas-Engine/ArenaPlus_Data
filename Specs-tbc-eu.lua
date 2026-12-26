@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9619 characters, read 2026-12-26 08:59 AM.
+-- Region tbc-eu, 9619 characters, read 2026-12-26 09:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3762,6 +3762,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["jae-spineshatter"]=111,
 	["jaeerrys-spineshatter"]=11,
 	["jaegersfrau-spineshatter"]=21,
+	["jaeho-spineshatter"]=31,
 	["jagjocke-spineshatter"]=80,
 	["jagtarden-spineshatter"]=20,
 	["jaguár-spineshatter"]=11,
@@ -11324,7 +11325,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["deetarded-spineshatter"]=3,
 	["deeznootss-spineshatter"]=10,
 	["defaith-spineshatter"]=2,
-	["defaulto-spineshatter"]=3,
+	["defaulto-spineshatter"]=19,
 	["deftonebrr-spineshatter"]=12,
 	["deia-spineshatter"]=18,
 	["deiligdudu-spineshatter"]=1,
@@ -13319,7 +13320,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["jae-spineshatter"]=11,
 	["jaeerrys-spineshatter"]=5,
 	["jaegersfrau-spineshatter"]=25,
-	["jaeho-spineshatter"]=0,
+	["jaeho-spineshatter"]=17,
 	["jagjocke-spineshatter"]=12,
 	["jagtarden-spineshatter"]=13,
 	["jaguár-spineshatter"]=9,
