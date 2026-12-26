@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1798304311,
-	builtText = "2026-12-26 11:58 AM",
+	built = 1798307910,
+	builtText = "2026-12-26 12:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,28 +31,26 @@ ns.ACTIVITY_BY_REGION["tbc-us"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 7, 8, 27, 639 },
-			["Ryanin|dreamscythe"] = { 7, 8, -4, 639 },
-			["Peacemanx|nightslayer"] = { 5, 0, 12, 694 },
-			["Rmbrain|nightslayer"] = { 5, 0, 15, 672 },
-			["Shigekazu|nightslayer"] = { 1, 0, 5, 646 },
-			["Wílleh|nightslayer"] = { 1, 0, 5, 648 },
+			["Gzlol|dreamscythe"] = { 7, 8, 27, 698 },
+			["Ryanin|dreamscythe"] = { 7, 8, -4, 698 },
+			["Shigekazu|nightslayer"] = { 1, 0, 5, 706 },
+			["Wílleh|nightslayer"] = { 1, 0, 5, 708 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Gzlol|dreamscythe"] = { 7, 8, 27, 639 },
-			["Ryanin|dreamscythe"] = { 7, 8, -4, 639 },
-			["Peacemanx|nightslayer"] = { 5, 0, 12, 694 },
-			["Rmbrain|nightslayer"] = { 5, 0, 15, 672 },
-			["Shigekazu|nightslayer"] = { 3, 0, 13, 646 },
-			["Wílleh|nightslayer"] = { 3, 0, 13, 648 },
-			["Doobmaxtwo|nightslayer"] = { 2, 0, 16, 819 },
-			["Triylz|nightslayer"] = { 2, 0, 16, 819 },
-			["Moosedeuce|dreamscythe"] = { 0, 1, -4, 819 },
-			["Oracklol|dreamscythe"] = { 0, 1, -7, 819 },
-			["Pridiceqt|nightslayer"] = { 0, 1, -5, 819 },
-			["Visernx|nightslayer"] = { 0, 1, -5, 819 },
+			["Gzlol|dreamscythe"] = { 7, 8, 27, 698 },
+			["Ryanin|dreamscythe"] = { 7, 8, -4, 698 },
+			["Peacemanx|nightslayer"] = { 5, 0, 12, 753 },
+			["Rmbrain|nightslayer"] = { 5, 0, 15, 732 },
+			["Shigekazu|nightslayer"] = { 3, 0, 13, 706 },
+			["Wílleh|nightslayer"] = { 3, 0, 13, 708 },
+			["Doobmaxtwo|nightslayer"] = { 2, 0, 16, 878 },
+			["Triylz|nightslayer"] = { 2, 0, 16, 878 },
+			["Moosedeuce|dreamscythe"] = { 0, 1, -4, 878 },
+			["Oracklol|dreamscythe"] = { 0, 1, -7, 878 },
+			["Pridiceqt|nightslayer"] = { 0, 1, -5, 878 },
+			["Visernx|nightslayer"] = { 0, 1, -5, 878 },
 		},
 	},
 }
