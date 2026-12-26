@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9618 characters, read 2026-12-25 05:59 PM.
+-- Region tbc-eu, 9619 characters, read 2026-12-25 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2611,6 +2611,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["faxefax-spineshatter"]=111,
 	["fäyde-spineshatter"]=11,
 	["fayu-spineshatter"]=101,
+	["fbiopenop-spineshatter"]=31,
 	["fcdallas-spineshatter"]=50,
 	["fdpdejeu-spineshatter"]=80,
 	["fearburn-spineshatter"]=50,
@@ -10735,7 +10736,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["castbunny-spineshatter"]=7,
 	["castelnuovo-spineshatter"]=19,
 	["casu-spineshatter"]=1,
-	["catflop-spineshatter"]=6,
+	["catflop-spineshatter"]=1,
 	["cathalijne-spineshatter"]=22,
 	["catherob-spineshatter"]=10,
 	["cathope-spineshatter"]=2,
@@ -12149,6 +12150,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["faxefax-spineshatter"]=12,
 	["fäyde-spineshatter"]=10,
 	["fayu-spineshatter"]=7,
+	["fbiopenop-spineshatter"]=2,
 	["fcdallas-spineshatter"]=3,
 	["fdpdejeu-spineshatter"]=2,
 	["fearburn-spineshatter"]=2,
