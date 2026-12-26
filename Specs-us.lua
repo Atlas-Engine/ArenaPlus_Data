@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5203 characters, read 2026-12-26 01:59 PM.
+-- Region us, 5203 characters, read 2026-12-26 02:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -224,6 +224,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["anobi-pagle"]=101,
 	["ansou-raden"]=111,
 	["anthiel-pagle"]=220,
+	["anthrex-nazgrim"]=51,
 	["antics-pagle"]=11,
 	["anticxltxre-pagle"]=41,
 	["antisnowcial-galakras"]=20,
@@ -2231,7 +2232,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["jellierolls-pagle"]=11,
 	["jellybeans-raden"]=41,
 	["jellytugger-raden"]=10,
-	["jerodox-pagle"]=10,
+	["jerodox-pagle"]=11,
 	["jerryjuve-lei-shen"]=41,
 	["jesse-raden"]=10,
 	["jestymar-raden"]=11,
@@ -5166,7 +5167,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ansou-raden"]=15,
 	["antartik-lei-shen"]=0,
 	["anthiel-pagle"]=33,
-	["anthrex-nazgrim"]=0,
+	["anthrex-nazgrim"]=4,
 	["antics-pagle"]=10,
 	["anticxltxre-pagle"]=17,
 	["antisnowcial-galakras"]=11,
@@ -5934,7 +5935,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["cwpaslock-raden"]=24,
 	["cwpasx-raden"]=7,
 	["cybella-pagle"]=7,
-	["cybrooke-lei-shen"]=20,
+	["cybrooke-lei-shen"]=18,
 	["cyclicc-pagle"]=0,
 	["cyclonebot-lei-shen"]=5,
 	["cyndi-nazgrim"]=30,
