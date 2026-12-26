@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-26 09:59 AM.
+-- Region us, season 14, read 2026-12-26 10:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,11 +35,11 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-26 09:59 AM",
-	checkedEpoch = 1798297168,
+	checked = "2026-12-26 10:59 AM",
+	checkedEpoch = 1798300769,
 	snapshot = "2026-12-26 13:39",
 
-	[1] = {  -- 2v2, 5003 places, down to rating 1133 -- the API stops here, short of the cutoff
+	[1] = {  -- 2v2, 5003 places, down to rating 1134 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=2, name="Reckington", realm="raden", rating=2809, won=633, lost=194, faction="ALLIANCE", mr=2811, dr=0, dk=0 },
 		{ rank=3, name="Nurfme", realm="raden", rating=2803, won=158, lost=30, faction="ALLIANCE", dr=0, dk=0 },
@@ -4764,7 +4764,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=4719, name="Donarnds", realm="nazgrim", rating=1596, won=39, lost=50, faction="HORDE", dr=0, dk=3 },
 		{ rank=4719, name="Fatfistsal", realm="lei-shen", rating=1596, won=31, lost=14, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=4719, name="Jayhughunks", realm="galakras", rating=1596, won=23, lost=33, faction="HORDE", dr=0, dk=3 },
-		{ rank=4719, name="Katterinna", realm="raden", rating=1596, won=21, lost=35, faction="ALLIANCE" },
+		{ rank=4719, name="Katterinna", realm="raden", rating=1596, won=21, lost=36, faction="ALLIANCE" },
 		{ rank=4719, name="Mmonk", realm="nazgrim", rating=1596, won=39, lost=53, faction="HORDE", dr=0, dk=3 },
 		{ rank=4719, name="Nimíx", realm="pagle", rating=1596, won=41, lost=45, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=4719, name="Quesø", realm="pagle", rating=1596, won=41, lost=41, faction="ALLIANCE", dr=0, dk=3 },
