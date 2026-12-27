@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-27 09:59 AM.
+-- Region us, 5202 characters, read 2026-12-27 10:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3668,7 +3668,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["riitzx-pagle"]=11,
 	["rikersbeard-galakras"]=80,
 	["riko-pagle"]=11,
-	["rikugan-raden"]=41,
 	["rillaroo-galakras"]=101,
 	["rimewitch-pagle"]=11,
 	["rinki-lei-shen"]=90,
@@ -6253,7 +6252,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["Ðressrøsa-immerseus"]=27,
 	["drewdipsy-pagle"]=7,
 	["drewleon-pagle"]=5,
-	["drewwd-nazgrim"]=5,
+	["drewwd-nazgrim"]=17,
 	["dreyad-pagle"]=5,
 	["dreyas-pagle"]=7,
 	["drfault-immerseus"]=5,
@@ -8792,7 +8791,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["riitzx-pagle"]=1,
 	["rikersbeard-galakras"]=1,
 	["riko-pagle"]=3,
-	["rikugan-raden"]=5,
+	["rikugan-raden"]=0,
 	["rillaroo-galakras"]=18,
 	["rimewitch-pagle"]=1,
 	["rinki-lei-shen"]=19,

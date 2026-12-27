@@ -12,18 +12,18 @@ local ns = ArenaPlusData
 -- Arena title cutoffs, written by tools\UpdateFromBlizzard.ps1 from Blizzard's
 -- own API. Do not edit by hand: rerun the script to refresh.
 --
--- Region tbc-us, season 3, cutoffs last changed 2026-12-24 10:18 AM, last checked 2026-12-27 09:58 AM.
+-- Region tbc-us, season 3, cutoffs last changed 2026-12-27 10:18 AM, last checked 2026-12-27 10:58 AM.
 ns.CUTOFFS_BY_REGION = ns.CUTOFFS_BY_REGION or {}
 
 ns.CUTOFFS_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	updated = "2026-12-24 10:18 AM",
-	checked = "2026-12-27 09:58 AM",
-	checkedEpoch = 1798383495,
+	updated = "2026-12-27 10:18 AM",
+	checked = "2026-12-27 10:58 AM",
+	checkedEpoch = 1798387095,
 
 	[1] = { r1=2452, gladiator=2250, duelist=1949, rival=1671, challenger=1486 }, -- 2v2
-	[2] = { r1=2290, gladiator=2163, duelist=1920, rival=1689, challenger=1498 }, -- 3v3
-	[3] = { r1=2362, gladiator=2152, duelist=1875, rival=1689, challenger=1486 }, -- 5v5
+	[2] = { r1=2290, gladiator=2161, duelist=1919, rival=1689, challenger=1498 }, -- 3v3
+	[3] = { r1=2361, gladiator=2152, duelist=1874, rival=1689, challenger=1486 }, -- 5v5
 }
 
 -- How many places each fixed-count title is worth. Blizzard does not publish
@@ -32,6 +32,6 @@ ns.CUTOFF_SLOTS_BY_REGION = ns.CUTOFF_SLOTS_BY_REGION or {}
 
 ns.CUTOFF_SLOTS_BY_REGION["tbc-us"] = {
 	[1] = { r1=34, gladiator=231, duelist=1415 }, -- 2v2
-	[2] = { r1=25, gladiator=159, duelist=1031, rival=4066 }, -- 3v3
-	[3] = { r1=70, gladiator=458, duelist=2931 }, -- 5v5
+	[2] = { r1=25, gladiator=159, duelist=1038, rival=4066 }, -- 3v3
+	[3] = { r1=70, gladiator=458, duelist=2951 }, -- 5v5
 }
