@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-27 07:59 AM.
+-- Region us, 5202 characters, read 2026-12-27 08:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6423,7 +6423,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["estebonlol-pagle"]=14,
 	["eternalslave-pagle"]=7,
 	["eucerin-raden"]=6,
-	["euspy-raden"]=1,
+	["euspy-raden"]=31,
 	["eustaquio-raden"]=7,
 	["evasif-arugal-au"]=3,
 	["everannaqt-pagle"]=25,
@@ -7075,6 +7075,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["hustlehard-pagle"]=16,
 	["huun-pagle"]=4,
 	["hxsanginare-raden"]=16,
+	["hybridz-galakras"]=0,
 	["hydrastunt-pagle"]=28,
 	["hydrogenhary-pagle"]=7,
 	["hydromanz-pagle"]=18,
@@ -8035,7 +8036,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["moonspellol-galakras"]=14,
 	["møønstár-arugal-au"]=17,
 	["møonxz-raden"]=0,
-	["møønzx-galakras"]=0,
 	["mootski-pagle"]=18,
 	["mopdruid-pagle"]=0,
 	["mopples-arugal-au"]=4,
@@ -8523,7 +8523,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["pohtato-immerseus"]=4,
 	["poinge-pagle"]=5,
 	["poixon-pagle"]=18,
-	["poizøønzx-galakras"]=0,
 	["pokehunter-galakras"]=3,
 	["pokekek-raden"]=34,
 	["pokemonk-galakras"]=10,
@@ -9382,6 +9381,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["stinkpeen-arugal-au"]=18,
 	["stinkubizzle-nazgrim"]=30,
 	["stinkybuthol-pagle"]=2,
+	["stitchesx-galakras"]=0,
 	["stoicjasey-raden"]=1,
 	["stonêd-raden"]=16,
 	["stooter-nazgrim"]=5,
