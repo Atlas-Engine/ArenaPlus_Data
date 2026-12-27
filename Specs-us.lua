@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-27 12:59 AM.
+-- Region us, 5202 characters, read 2026-12-27 01:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3769,6 +3769,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["sadzilla-nazgrim"]=20,
 	["sagomage-pagle"]=11,
 	["sailbone-immerseus"]=61,
+	["sailing-immerseus"]=80,
 	["saintarmor-pagle"]=101,
 	["saintblack-raden"]=10,
 	["saintdrinks-pagle"]=11,
@@ -7278,7 +7279,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["jellierolls-pagle"]=4,
 	["jellybeans-raden"]=3,
 	["jellytugger-raden"]=24,
-	["jerodox-pagle"]=29,
+	["jerodox-pagle"]=34,
 	["jerryjuve-lei-shen"]=5,
 	["jerryyer-raden"]=0,
 	["jerth-raden"]=0,
@@ -8627,7 +8628,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["quartêrmain-pagle"]=3,
 	["quelss-pagle"]=2,
 	["quesø-pagle"]=29,
-	["questopresto-nazgrim"]=10,
+	["questopresto-nazgrim"]=4,
 	["quickscopex-pagle"]=3,
 	["quickvanish-pagle"]=34,
 	["quinton-lei-shen"]=1,
@@ -8899,7 +8900,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["sadzilla-nazgrim"]=7,
 	["sagomage-pagle"]=31,
 	["sailbone-immerseus"]=6,
-	["sailing-immerseus"]=0,
+	["sailing-immerseus"]=13,
 	["saintarmor-pagle"]=2,
 	["saintblack-raden"]=10,
 	["saintdrinks-pagle"]=9,
