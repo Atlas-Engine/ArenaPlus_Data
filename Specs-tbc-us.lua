@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-26 06:58 PM.
+-- Region tbc-us, 9349 characters, read 2026-12-26 07:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3442,6 +3442,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["healbepsi-nightslayer"]=31,
 	["healbotting-dreamscythe"]=10,
 	["healbroo-nightslayer"]=51,
+	["healdyf-nightslayer"]=30,
 	["healingmeat-dreamscythe"]=60,
 	["healini-nightslayer"]=50,
 	["healiona-dreamscythe"]=51,
@@ -12241,7 +12242,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["futzeh-nightslayer"]=3,
 	["futzo-nightslayer"]=2,
 	["fuugers-dreamscythe"]=15,
-	["fuziionz-nightslayer"]=6,
+	["fuziionz-nightslayer"]=4,
 	["fuzzykilla-nightslayer"]=2,
 	["fvo-nightslayer"]=19,
 	["fvtvre-nightslayer"]=3,
@@ -12723,7 +12724,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["healbepsi-nightslayer"]=12,
 	["healbotting-dreamscythe"]=1,
 	["healbroo-nightslayer"]=1,
-	["healdyf-nightslayer"]=0,
+	["healdyf-nightslayer"]=1,
 	["healingmeat-dreamscythe"]=7,
 	["healini-nightslayer"]=1,
 	["healiona-dreamscythe"]=1,

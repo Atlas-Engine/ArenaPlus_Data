@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9620 characters, read 2026-12-26 06:59 PM.
+-- Region tbc-eu, 9620 characters, read 2026-12-26 07:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -10715,7 +10715,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["carakal-spineshatter"]=18,
 	["carapaz-spineshatter"]=12,
 	["carapíls-spineshatter"]=13,
-	["carapìls-spineshatter"]=13,
+	["carapìls-spineshatter"]=14,
 	["carbs-spineshatter"]=9,
 	["carkend-spineshatter"]=3,
 	["carldrogo-thunderstrike"]=2,
@@ -12888,7 +12888,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["herboss-spineshatter"]=6,
 	["heretobangxx-spineshatter"]=11,
 	["herine-spineshatter"]=9,
-	["hermandinho-spineshatter"]=13,
+	["hermandinho-spineshatter"]=14,
 	["herrkrank-spineshatter"]=13,
 	["hessuownaa-spineshatter"]=12,
 	["hest-thunderstrike"]=9,
@@ -14098,7 +14098,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["leaptomoon-spineshatter"]=1,
 	["leaxt-thunderstrike"]=6,
 	["lebabs-spineshatter"]=23,
-	["leberkás-spineshatter"]=13,
+	["leberkás-spineshatter"]=14,
 	["lebof-spineshatter"]=0,
 	["lebofeton-spineshatter"]=26,
 	["lebofetón-spineshatter"]=7,
@@ -15953,7 +15953,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["pøsipaka-spineshatter"]=3,
 	["posledniÿraz-spineshatter"]=3,
 	["poslédniyraz-spineshatter"]=3,
-	["postarinke-spineshatter"]=13,
+	["postarinke-spineshatter"]=14,
 	["postarinké-spineshatter"]=13,
 	["postarinkeqt-spineshatter"]=17,
 	["postmaclone-spineshatter"]=1,
@@ -17215,7 +17215,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["slivovitz-spineshatter"]=4,
 	["slobs-spineshatter"]=11,
 	["slofia-spineshatter"]=0,
-	["slopbucket-spineshatter"]=13,
+	["slopbucket-spineshatter"]=18,
 	["slothlord-spineshatter"]=5,
 	["slyce-spineshatter"]=3,
 	["slythstorm-spineshatter"]=5,
@@ -18212,7 +18212,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["twogcds-spineshatter"]=7,
 	["twohornandy-spineshatter"]=1,
 	["twohotforyou-spineshatter"]=20,
-	["twoshotbaby-spineshatter"]=4,
+	["twoshotbaby-spineshatter"]=9,
 	["twoslayz-spineshatter"]=15,
 	["twtvlolsly-spineshatter"]=13,
 	["txó-spineshatter"]=1,
@@ -18750,7 +18750,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["wuxiaoyelòl-spineshatter"]=3,
 	["wwaily-spineshatter"]=23,
 	["wwqqx-spineshatter"]=9,
-	["wx-spineshatter"]=13,
+	["wx-spineshatter"]=18,
 	["wÿmz-spineshatter"]=6,
 	["wypersh-spineshatter"]=12,
 	["wyrmhide-spineshatter"]=9,
@@ -19182,7 +19182,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["zygorex-spineshatter"]=3,
 	["zynexwl-spineshatter"]=14,
 	["zynnix-thunderstrike"]=25,
-	["zýph-spineshatter"]=13,
+	["zýph-spineshatter"]=14,
 	["zyxolina-spineshatter"]=2,
 	["zyxzoftw-spineshatter"]=11,
 	["zztlock-spineshatter"]=13,
