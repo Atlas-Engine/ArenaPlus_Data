@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-27 02:59 AM.
+-- Region us, 5202 characters, read 2026-12-27 03:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7091,7 +7091,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ibituã-nazgrim"]=17,
 	["iboptanks-nazgrim"]=2,
 	["ibuildwalls-pagle"]=24,
-	["icarryhim-galakras"]=3,
+	["icarryhim-galakras"]=20,
 	["icaru-raden"]=10,
 	["icarú-raden"]=10,
 	["iceblight-nazgrim"]=0,
@@ -7702,7 +7702,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["lobezzno-pagle"]=5,
 	["lockholidays-pagle"]=28,
 	["lockholidayz-pagle"]=28,
-	["lockiecan-pagle"]=24,
+	["lockiecan-pagle"]=28,
 	["lockinfuhnga-galakras"]=24,
 	["lockinseason-pagle"]=28,
 	["lockitingary-galakras"]=18,
@@ -7760,7 +7760,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["lusts-raden"]=10,
 	["lüz-pagle"]=16,
 	["luzey-raden"]=1,
-	["lvl-raden"]=3,
+	["lvl-raden"]=20,
 	["lvllup-raden"]=6,
 	["lvupp-raden"]=1,
 	["lycah-raden"]=3,
@@ -9645,7 +9645,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["totemhub-galakras"]=15,
 	["totemicoo-nazgrim"]=19,
 	["totemposter-pagle"]=15,
-	["totemzz-immerseus"]=19,
+	["totemzz-immerseus"]=22,
 	["touchmywañd-nazgrim"]=1,
 	["toughstuff-raden"]=7,
 	["tøxic-nazgrim"]=29,
