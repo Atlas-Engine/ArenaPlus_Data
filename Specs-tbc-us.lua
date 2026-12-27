@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9348 characters, read 2026-12-27 01:58 PM.
+-- Region tbc-us, 9348 characters, read 2026-12-27 02:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -10539,7 +10539,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["caseycage-nightslayer"]=17,
 	["cassiex-dreamscythe"]=11,
 	["castel-nightslayer"]=5,
-	["castercorner-nightslayer"]=23,
+	["castercorner-nightslayer"]=13,
 	["casterwellan-nightslayer"]=4,
 	["catarah-nightslayer"]=3,
 	["catazod-nightslayer"]=0,
@@ -11529,7 +11529,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["drpounders-nightslayer"]=11,
 	["drppa-nightslayer"]=7,
 	["drresy-nightslayer"]=19,
-	["drshades-nightslayer"]=23,
+	["drshades-nightslayer"]=13,
 	["drsplash-nightslayer"]=13,
 	["drspongebob-nightslayer"]=10,
 	["drspunchbob-nightslayer"]=10,
@@ -13829,7 +13829,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["larsmars-dreamscythe"]=16,
 	["lastchancè-nightslayer"]=5,
 	["lastow-dreamscythe"]=18,
-	["lastruler-nightslayer"]=23,
+	["lastruler-nightslayer"]=13,
 	["läte-nightslayer"]=24,
 	["lätë-nightslayer"]=2,
 	["latepak-dreamscythe"]=10,
@@ -14254,7 +14254,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["manouski-nightslayer"]=7,
 	["mantanshamy-nightslayer"]=19,
 	["manthony-dreamscythe"]=5,
-	["manuel-nightslayer"]=23,
+	["manuel-nightslayer"]=13,
 	["mânuel-nightslayer"]=16,
 	["mapa-nightslayer"]=18,
 	["maradeth-nightslayer"]=11,
@@ -15430,7 +15430,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["pinkierr-nightslayer"]=10,
 	["pinkrangerz-nightslayer"]=7,
 	["pinkypal-nightslayer"]=9,
-	["pinkzz-nightslayer"]=23,
+	["pinkzz-nightslayer"]=13,
 	["pinoh-nightslayer"]=21,
 	["pipestrange-nightslayer"]=7,
 	["pipidd-dreamscythe"]=7,
@@ -17850,7 +17850,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["vbe-nightslayer"]=12,
 	["vcdka-nightslayer"]=3,
 	["vcufratlead-nightslayer"]=4,
-	["vdm-nightslayer"]=23,
+	["vdm-nightslayer"]=13,
 	["vdmagus-nightslayer"]=4,
 	["vdn-nightslayer"]=1,
 	["vector-nightslayer"]=1,
