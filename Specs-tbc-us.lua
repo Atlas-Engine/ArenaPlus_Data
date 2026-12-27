@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9348 characters, read 2026-12-27 06:58 AM.
+-- Region tbc-us, 9348 characters, read 2026-12-27 07:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -639,6 +639,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["bckshotbobby-nightslayer"]=70,
 	["bcrog-nightslayer"]=51,
 	["bcupx-nightslayer"]=81,
+	["bcupz-nightslayer"]=31,
 	["bcupzy-nightslayer"]=111,
 	["bcw-nightslayer"]=71,
 	["bdbdbd-nightslayer"]=70,
@@ -9880,7 +9881,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["bckshotbobby-nightslayer"]=4,
 	["bcrog-nightslayer"]=8,
 	["bcupx-nightslayer"]=1,
-	["bcupz-nightslayer"]=0,
+	["bcupz-nightslayer"]=1,
 	["bcupzy-nightslayer"]=10,
 	["bcw-nightslayer"]=2,
 	["bdbdbd-nightslayer"]=4,
@@ -11300,7 +11301,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["dirtysoda-nightslayer"]=19,
 	["dirtysouf-nightslayer"]=8,
 	["discdaddy-nightslayer"]=1,
-	["discdrive-nightslayer"]=14,
+	["discdrive-nightslayer"]=1,
 	["discenjoyer-nightslayer"]=12,
 	["disciplinemë-dreamscythe"]=1,
 	["discky-nightslayer"]=1,
