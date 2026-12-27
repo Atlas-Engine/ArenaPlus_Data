@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798369221,
-	builtText = "2026-12-27 06:00 AM",
+	built = 1798372822,
+	builtText = "2026-12-27 07:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -30,32 +30,29 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	[6] = {  -- the last 6 hour(s)
 	},
 	[12] = {  -- the last 12 hour(s)
-		[1] = {
-			["Ayleenah|mirage-raceway"] = { 0, 1, -6, 706 },
-		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Jallakebab|shekzeer"] = { 11, 1, 52, 791 },
-			["Smashbangz|shekzeer"] = { 10, 1, 63, 784 },
-			["Straviouse|hoptallus"] = { 3, 6, 21, 812 },
-			["Ayleenah|mirage-raceway"] = { 2, 5, 22, 706 },
-			["Ñqqa|shekzeer"] = { 6, 1, 82, 796 },
-			["Shockpowé|shekzeer"] = { 3, 4, 23, 829 },
-			["Numanuxna|shekzeer"] = { 2, 3, -38, 822 },
-			["Commitment|shekzeer"] = { 0, 3, -18, 761 },
-			["Injurieux|shekzeer"] = { 1, 2, 6, 917 },
-			["Mnm|shekzeer"] = { 0, 3, 0, 844 },
-			["Shizophrenia|everlook"] = { 0, 3, -18, 795 },
-			["Alesant|shekzeer"] = { 0, 2, -22, 951 },
-			["Bikethiefx|shekzeer"] = { 2, 0, 33, 886 },
-			["Stopsheep|shekzeer"] = { 0, 2, -8, 812 },
-			["Xdkale|shekzeer"] = { 0, 2, 0, 898 },
-			["Exotiques|shekzeer"] = { 1, 0, 11, 886 },
-			["Qopsz|shekzeer"] = { 1, 0, 15, 766 },
-			["Røvklásker|garalon"] = { 0, 1, 0, 775 },
-			["Yrsk|shekzeer"] = { 1, 0, 14, 766 },
-			["Zabir|everlook"] = { 1, 0, 6, 944 },
+			["Jallakebab|shekzeer"] = { 11, 1, 52, 851 },
+			["Smashbangz|shekzeer"] = { 10, 1, 63, 844 },
+			["Straviouse|hoptallus"] = { 3, 6, 21, 872 },
+			["Ayleenah|mirage-raceway"] = { 2, 5, 22, 766 },
+			["Ñqqa|shekzeer"] = { 6, 1, 82, 856 },
+			["Shockpowé|shekzeer"] = { 3, 4, 23, 889 },
+			["Numanuxna|shekzeer"] = { 2, 3, -38, 882 },
+			["Commitment|shekzeer"] = { 0, 3, -18, 821 },
+			["Injurieux|shekzeer"] = { 1, 2, 6, 977 },
+			["Mnm|shekzeer"] = { 0, 3, 0, 904 },
+			["Shizophrenia|everlook"] = { 0, 3, -18, 855 },
+			["Alesant|shekzeer"] = { 0, 2, -22, 1011 },
+			["Bikethiefx|shekzeer"] = { 2, 0, 33, 946 },
+			["Stopsheep|shekzeer"] = { 0, 2, -8, 872 },
+			["Xdkale|shekzeer"] = { 0, 2, 0, 958 },
+			["Exotiques|shekzeer"] = { 1, 0, 11, 946 },
+			["Qopsz|shekzeer"] = { 1, 0, 15, 826 },
+			["Røvklásker|garalon"] = { 0, 1, 0, 835 },
+			["Yrsk|shekzeer"] = { 1, 0, 14, 826 },
+			["Zabir|everlook"] = { 1, 0, 6, 1004 },
 		},
 	},
 }
