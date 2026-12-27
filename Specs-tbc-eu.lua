@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9619 characters, read 2026-12-26 05:59 PM.
+-- Region tbc-eu, 9620 characters, read 2026-12-26 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5046,6 +5046,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["maxråger-spineshatter"]=20,
 	["maxtilolz-spineshatter"]=21,
 	["maybeyo-spineshatter"]=20,
+	["maydiie-spineshatter"]=11,
 	["mayxkek-spineshatter"]=21,
 	["mayxlol-spineshatter"]=50,
 	["mayxlol-thunderstrike"]=30,
@@ -11181,7 +11182,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["daîsho-spineshatter"]=5,
 	["daisycow-spineshatter"]=1,
 	["daisydor-spineshatter"]=1,
-	["daisyqt-spineshatter"]=8,
+	["daisyqt-spineshatter"]=2,
 	["dajmont-spineshatter"]=1,
 	["dakaa-spineshatter"]=4,
 	["dakeria-spineshatter"]=2,
@@ -14616,6 +14617,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["maxråger-spineshatter"]=12,
 	["maxtilolz-spineshatter"]=13,
 	["maybeyo-spineshatter"]=12,
+	["maydiie-spineshatter"]=5,
 	["mayxkek-spineshatter"]=24,
 	["mayxlol-spineshatter"]=4,
 	["mayxlol-thunderstrike"]=24,
