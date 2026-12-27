@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-27 04:59 AM.
+-- Region us, 5202 characters, read 2026-12-27 05:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7181,6 +7181,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["infurryator-raden"]=12,
 	["injury-pagle"]=7,
 	["inkárri-arugal-au"]=10,
+	["inmate-galakras"]=0,
 	["inmortalwar-raden"]=7,
 	["innoofirgize-raden"]=5,
 	["inorie-raden"]=4,
@@ -9135,7 +9136,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["skated-raden"]=5,
 	["skatta-raden"]=0,
 	["skèézix-nazgrim"]=23,
-	["skeletonzx-galakras"]=0,
 	["skeptabeatz-raden"]=0,
 	["skésh-raden"]=17,
 	["skg-galakras"]=16,
