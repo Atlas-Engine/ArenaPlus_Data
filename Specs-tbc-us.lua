@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-26 09:58 PM.
+-- Region tbc-us, 9348 characters, read 2026-12-26 10:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1582,6 +1582,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["coolec-dreamscythe"]=40,
 	["coolmendude-nightslayer"]=30,
 	["coolpapa-nightslayer"]=50,
+	["cooperdog-dreamscythe"]=50,
 	["coopes-nightslayer"]=50,
 	["cooruru-nightslayer"]=11,
 	["coosw-nightslayer"]=21,
@@ -7996,7 +7997,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["temperton-nightslayer"]=50,
 	["tempestnatsu-nightslayer"]=11,
 	["tempoxo-nightslayer"]=50,
-	["temptx-nightslayer"]=30,
 	["tempurasushi-nightslayer"]=70,
 	["tenderpokes-nightslayer"]=40,
 	["tenetd-dreamscythe"]=40,
@@ -10307,7 +10307,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["brangst-nightslayer"]=10,
 	["brawls-nightslayer"]=5,
 	["brdr-dreamscythe"]=5,
-	["break-nightslayer"]=18,
+	["break-nightslayer"]=2,
 	["breakin-nightslayer"]=24,
 	["breakthemeta-nightslayer"]=9,
 	["breathë-nightslayer"]=18,
@@ -10843,7 +10843,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["coolec-dreamscythe"]=3,
 	["coolmendude-nightslayer"]=2,
 	["coolpapa-nightslayer"]=5,
-	["cooperdog-dreamscythe"]=0,
+	["cooperdog-dreamscythe"]=5,
 	["coopes-nightslayer"]=5,
 	["cooruru-nightslayer"]=11,
 	["coosw-nightslayer"]=2,
@@ -12930,7 +12930,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["hsuanolz-nightslayer"]=11,
 	["hsuanuau-nightslayer"]=16,
 	["httr-nightslayer"]=3,
-	["huangchen-nightslayer"]=25,
+	["huangchen-nightslayer"]=9,
 	["huangyu-nightslayer"]=8,
 	["hudsun-nightslayer"]=2,
 	["hugemantys-nightslayer"]=2,
@@ -17327,7 +17327,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["temperton-nightslayer"]=4,
 	["tempestnatsu-nightslayer"]=8,
 	["tempoxo-nightslayer"]=5,
-	["temptx-nightslayer"]=1,
 	["tempurasushi-nightslayer"]=4,
 	["tenderpokes-nightslayer"]=8,
 	["tenetd-dreamscythe"]=7,
