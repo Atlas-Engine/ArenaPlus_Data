@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-27 10:59 PM.
+-- Region us, 5201 characters, read 2026-12-27 11:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1507,7 +1507,6 @@ ns.LOOKS_BY_REGION["us"] = {
 	["fendrekron-pagle"]=20,
 	["fenfoo-pagle"]=11,
 	["fentamonk-pagle"]=10,
-	["feraldruidd-arugal-au"]=40,
 	["fernandes-nazgrim"]=100,
 	["fernandita-galakras"]=101,
 	["fhisiod-raden"]=41,
@@ -6524,7 +6523,6 @@ ns.SPECS_BY_REGION["us"] = {
 	["fenfoo-pagle"]=10,
 	["fenrís-grobbulus"]=0,
 	["fentamonk-pagle"]=10,
-	["feraldruidd-arugal-au"]=5,
 	["feråltyger-pagle"]=0,
 	["fernandes-nazgrim"]=16,
 	["fernandita-galakras"]=21,
@@ -9644,7 +9642,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["totemhub-galakras"]=15,
 	["totemicoo-nazgrim"]=19,
 	["totemposter-pagle"]=15,
-	["totemzz-immerseus"]=22,
+	["totemzz-immerseus"]=19,
 	["touchmywañd-nazgrim"]=1,
 	["toughstuff-raden"]=7,
 	["tøxic-nazgrim"]=29,
