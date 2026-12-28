@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-27 08:58 PM.
+-- Region tbc-us, season 3, read 2026-12-27 09:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-27 08:58 PM",
-	checkedEpoch = 1798423095,
+	checked = "2026-12-27 09:58 PM",
+	checkedEpoch = 1798426696,
 	snapshot = "2026-12-28 00:20",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -3326,22 +3326,22 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=3281, name="Shivkebabs", realm="nightslayer", rating=1753, won=28, lost=18, faction="HORDE", dr=0, dk=-1 },
 		{ rank=3281, name="Slowbolt", realm="nightslayer", rating=1753, won=53, lost=57, faction="ALLIANCE", mr=1765, dr=0, dk=-1 },
 		{ rank=3281, name="Tigertails", realm="nightslayer", rating=1753, won=16, lost=3, faction="HORDE", dr=0, dk=-1 },
-		{ rank=3281, name="Willinek", realm="nightslayer", rating=1753, won=124, lost=94, faction="HORDE", dr=0, dk=-1 },
 		{ rank=3281, name="Za", realm="nightslayer", rating=1753, won=22, lost=12, faction="HORDE", dr=0, dk=-1 },
-		{ rank=3292, name="Droppin", realm="nightslayer", rating=1752, won=35, lost=31, faction="ALLIANCE", mr=1753, dr=0, dk=-1 },
-		{ rank=3292, name="Greenrangër", realm="nightslayer", rating=1752, won=208, lost=213, faction="HORDE", mr=1853, dr=0, dk=-1 },
-		{ rank=3292, name="Hakunamatatá", realm="nightslayer", rating=1752, won=131, lost=114, faction="HORDE", mr=1835, dr=0, dk=-1 },
-		{ rank=3292, name="Himora", realm="nightslayer", rating=1752, won=69, lost=58, faction="HORDE", mr=1829, dr=0, dk=-1 },
-		{ rank=3292, name="Hotpeggy", realm="nightslayer", rating=1752, won=21, lost=14, faction="HORDE", dr=0, dk=-1 },
-		{ rank=3292, name="Idragon", realm="dreamscythe", rating=1752, won=46, lost=35, faction="HORDE", dr=0, dk=-1 },
-		{ rank=3292, name="Indììca", realm="nightslayer", rating=1752, won=24, lost=8, faction="HORDE", dr=0, dk=-1 },
-		{ rank=3292, name="Mizraelka", realm="dreamscythe", rating=1752, won=179, lost=167, faction="ALLIANCE", mr=1805, dr=0, dk=-1 },
-		{ rank=3292, name="Pandastabby", realm="nightslayer", rating=1752, won=229, lost=226, faction="HORDE", mr=1856, dr=0, dk=-1 },
-		{ rank=3292, name="Peremi", realm="nightslayer", rating=1752, won=24, lost=18, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=3292, name="Scottyyscott", realm="nightslayer", rating=1752, won=43, lost=40, faction="ALLIANCE", mr=1801, dr=0, dk=-1 },
-		{ rank=3292, name="Shreqt", realm="nightslayer", rating=1752, won=160, lost=154, faction="HORDE", mr=1772, dr=0, dk=-1 },
-		{ rank=3292, name="Sourpatchx", realm="nightslayer", rating=1752, won=28, lost=12, faction="ALLIANCE", dr=0, dk=-1 },
-		{ rank=3292, name="Vinnypushka", realm="dreamscythe", rating=1752, won=179, lost=167, faction="ALLIANCE", mr=1805, dr=0, dk=-1 },
+		{ rank=3291, name="Droppin", realm="nightslayer", rating=1752, won=35, lost=31, faction="ALLIANCE", mr=1753, dr=0, dk=-2 },
+		{ rank=3291, name="Greenrangër", realm="nightslayer", rating=1752, won=208, lost=213, faction="HORDE", mr=1853, dr=0, dk=-2 },
+		{ rank=3291, name="Hakunamatatá", realm="nightslayer", rating=1752, won=131, lost=114, faction="HORDE", mr=1835, dr=0, dk=-2 },
+		{ rank=3291, name="Himora", realm="nightslayer", rating=1752, won=69, lost=58, faction="HORDE", mr=1829, dr=0, dk=-2 },
+		{ rank=3291, name="Hotpeggy", realm="nightslayer", rating=1752, won=21, lost=14, faction="HORDE", dr=0, dk=-2 },
+		{ rank=3291, name="Idragon", realm="dreamscythe", rating=1752, won=46, lost=35, faction="HORDE", dr=0, dk=-2 },
+		{ rank=3291, name="Indììca", realm="nightslayer", rating=1752, won=24, lost=8, faction="HORDE", dr=0, dk=-2 },
+		{ rank=3291, name="Mizraelka", realm="dreamscythe", rating=1752, won=179, lost=167, faction="ALLIANCE", mr=1805, dr=0, dk=-2 },
+		{ rank=3291, name="Pandastabby", realm="nightslayer", rating=1752, won=229, lost=226, faction="HORDE", mr=1856, dr=0, dk=-2 },
+		{ rank=3291, name="Peremi", realm="nightslayer", rating=1752, won=24, lost=18, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=3291, name="Scottyyscott", realm="nightslayer", rating=1752, won=43, lost=40, faction="ALLIANCE", mr=1801, dr=0, dk=-2 },
+		{ rank=3291, name="Shreqt", realm="nightslayer", rating=1752, won=160, lost=154, faction="HORDE", mr=1772, dr=0, dk=-2 },
+		{ rank=3291, name="Sourpatchx", realm="nightslayer", rating=1752, won=28, lost=12, faction="ALLIANCE", dr=0, dk=-2 },
+		{ rank=3291, name="Vinnypushka", realm="dreamscythe", rating=1752, won=179, lost=167, faction="ALLIANCE", mr=1805, dr=0, dk=-2 },
+		{ rank=3291, name="Willinek", realm="nightslayer", rating=1752, won=129, lost=99, faction="HORDE", mr=1753, dr=-1, dk=9 },
 		{ rank=3306, name="Barov", realm="nightslayer", rating=1751, won=31, lost=27, faction="HORDE", mr=1778, dr=0, dk=-1 },
 		{ rank=3306, name="Bellindaa", realm="nightslayer", rating=1751, won=276, lost=266, faction="HORDE", mr=1855, dr=0, dk=-1 },
 		{ rank=3306, name="Chumpz", realm="nightslayer", rating=1751, won=28, lost=19, faction="HORDE", dr=0, dk=-1 },
