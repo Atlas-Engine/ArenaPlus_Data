@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798452022,
-	builtText = "2026-12-28 05:00 AM",
+	built = 1798455627,
+	builtText = "2026-12-28 06:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,28 +31,26 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Kream|shekzeer"] = { 2, 2, 21, 587 },
-			["Biggestegoeu|shekzeer"] = { 2, 0, 4, 571 },
-			["Icantrap|shekzeer"] = { 2, 0, 25, 646 },
-			["Ròèls|shekzeer"] = { 2, 0, 10, 715 },
-			["Talbyfirst|shekzeer"] = { 2, 0, 15, 699 },
-			["Цианидвектор|flamegor"] = { 0, 2, -4, 587 },
+			["Kream|shekzeer"] = { 2, 2, 21, 647 },
+			["Biggestegoeu|shekzeer"] = { 2, 0, 4, 631 },
+			["Icantrap|shekzeer"] = { 2, 0, 25, 706 },
+			["Цианидвектор|flamegor"] = { 0, 2, -4, 647 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Kream|shekzeer"] = { 2, 6, 7, 587 },
-			["Brazqrx|shekzeer"] = { 3, 3, 5, 828 },
-			["Icantrap|shekzeer"] = { 2, 4, 11, 646 },
-			["Karnex|shekzeer"] = { 3, 3, -3, 826 },
-			["Keyoo|shekzeer"] = { 3, 3, 14, 826 },
-			["Алыйсокол|flamegor"] = { 3, 3, -1, 828 },
-			["Biggestegoeu|shekzeer"] = { 2, 0, 4, 571 },
-			["Critlølxy|everlook"] = { 2, 0, 4, 739 },
-			["Ròèls|shekzeer"] = { 2, 0, 10, 715 },
-			["Talbyfirst|shekzeer"] = { 2, 0, 15, 699 },
-			["Zipzipzapzap|shekzeer"] = { 2, 0, 4, 736 },
-			["Цианидвектор|flamegor"] = { 0, 2, -4, 587 },
+			["Kream|shekzeer"] = { 2, 6, 7, 647 },
+			["Brazqrx|shekzeer"] = { 3, 3, 5, 888 },
+			["Icantrap|shekzeer"] = { 2, 4, 11, 706 },
+			["Karnex|shekzeer"] = { 3, 3, -3, 886 },
+			["Keyoo|shekzeer"] = { 3, 3, 14, 886 },
+			["Алыйсокол|flamegor"] = { 3, 3, -1, 888 },
+			["Biggestegoeu|shekzeer"] = { 2, 0, 4, 631 },
+			["Critlølxy|everlook"] = { 2, 0, 4, 799 },
+			["Ròèls|shekzeer"] = { 2, 0, 10, 775 },
+			["Talbyfirst|shekzeer"] = { 2, 0, 15, 759 },
+			["Zipzipzapzap|shekzeer"] = { 2, 0, 4, 796 },
+			["Цианидвектор|flamegor"] = { 0, 2, -4, 647 },
 		},
 	},
 }
