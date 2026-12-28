@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798477228,
-	builtText = "2026-12-28 12:00 PM",
+	built = 1798480828,
+	builtText = "2026-12-28 01:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -33,18 +33,18 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Kream|shekzeer"] = { 2, 6, 7, 1007 },
-			["Brazqrx|shekzeer"] = { 3, 3, 5, 1248 },
-			["Icantrap|shekzeer"] = { 2, 4, 11, 1066 },
-			["Karnex|shekzeer"] = { 3, 3, -3, 1246 },
-			["Keyoo|shekzeer"] = { 3, 3, 14, 1246 },
-			["Алыйсокол|flamegor"] = { 3, 3, -1, 1248 },
-			["Biggestegoeu|shekzeer"] = { 2, 0, 4, 991 },
-			["Critlølxy|everlook"] = { 2, 0, 4, 1159 },
-			["Ròèls|shekzeer"] = { 2, 0, 10, 1135 },
-			["Talbyfirst|shekzeer"] = { 2, 0, 15, 1119 },
-			["Zipzipzapzap|shekzeer"] = { 2, 0, 4, 1156 },
-			["Цианидвектор|flamegor"] = { 0, 2, -4, 1007 },
+			["Kream|shekzeer"] = { 2, 6, 7, 1067 },
+			["Brazqrx|shekzeer"] = { 3, 3, 5, 1308 },
+			["Icantrap|shekzeer"] = { 2, 4, 11, 1126 },
+			["Karnex|shekzeer"] = { 3, 3, -3, 1306 },
+			["Keyoo|shekzeer"] = { 3, 3, 14, 1306 },
+			["Алыйсокол|flamegor"] = { 3, 3, -1, 1308 },
+			["Biggestegoeu|shekzeer"] = { 2, 0, 4, 1051 },
+			["Critlølxy|everlook"] = { 2, 0, 4, 1219 },
+			["Ròèls|shekzeer"] = { 2, 0, 10, 1195 },
+			["Talbyfirst|shekzeer"] = { 2, 0, 15, 1179 },
+			["Zipzipzapzap|shekzeer"] = { 2, 0, 4, 1216 },
+			["Цианидвектор|flamegor"] = { 0, 2, -4, 1067 },
 		},
 	},
 }
