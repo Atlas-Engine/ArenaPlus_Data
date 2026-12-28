@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-28 01:59 AM.
+-- Region us, 5201 characters, read 2026-12-28 02:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3182,6 +3182,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["nurfme-raden"]=41,
 	["nurfmedk-raden"]=11,
 	["nurfthemonk-pagle"]=10,
+	["nurfthemonk-raden"]=41,
 	["nurfwarr-raden"]=10,
 	["nusubito-pagle"]=11,
 	["nutgrabber-pagle"]=50,
@@ -3391,6 +3392,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["pinkponyboy-raden"]=10,
 	["pinkspwn-raden"]=10,
 	["pipotin-pagle"]=11,
+	["piratepete-raden"]=40,
 	["pisch-arugal-au"]=10,
 	["pisscannon-nazgrim"]=51,
 	["pissmend-nazgrim"]=51,
@@ -6526,7 +6528,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["feråltyger-pagle"]=0,
 	["fernandes-nazgrim"]=16,
 	["fernandita-galakras"]=21,
-	["fhisiod-raden"]=17,
+	["fhisiod-raden"]=5,
 	["fhiziod-raden"]=5,
 	["fhiziom-raden"]=10,
 	["fhizios-raden"]=15,
@@ -8277,7 +8279,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nurfme-raden"]=5,
 	["nurfmedk-raden"]=6,
 	["nurfthemonk-pagle"]=10,
-	["nurfthemonk-raden"]=0,
+	["nurfthemonk-raden"]=4,
 	["nurfwarr-raden"]=7,
 	["nusubito-pagle"]=29,
 	["nutgrabber-pagle"]=34,
@@ -8499,7 +8501,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["pinkspwn-raden"]=2,
 	["pinzas-pagle"]=0,
 	["pipotin-pagle"]=11,
-	["piratepete-raden"]=0,
+	["piratepete-raden"]=9,
 	["pisch-arugal-au"]=9,
 	["pisscannon-nazgrim"]=1,
 	["pissmend-nazgrim"]=9,
@@ -9642,7 +9644,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["totemhub-galakras"]=15,
 	["totemicoo-nazgrim"]=19,
 	["totemposter-pagle"]=15,
-	["totemzz-immerseus"]=19,
+	["totemzz-immerseus"]=22,
 	["touchmywañd-nazgrim"]=1,
 	["toughstuff-raden"]=7,
 	["tøxic-nazgrim"]=29,
