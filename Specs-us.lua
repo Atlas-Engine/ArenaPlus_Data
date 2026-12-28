@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-28 06:59 AM.
+-- Region us, 5201 characters, read 2026-12-28 07:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3112,6 +3112,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["nightshaded-bloodsail-buccaneers"]=111,
 	["nihaoxp-pagle"]=51,
 	["nihcnims-pagle"]=11,
+	["nik-galakras"]=20,
 	["nikkah-lei-shen"]=11,
 	["nikotina-galakras"]=11,
 	["nili-pagle"]=11,
@@ -4285,6 +4286,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["switchizz-pagle"]=30,
 	["switchtucked-pagle"]=11,
 	["swk-raden"]=11,
+	["swlfty-raden"]=10,
 	["swoledemort-raden"]=51,
 	["swoopxmvp-raden"]=11,
 	["swordmaiden-nazgrim"]=81,
@@ -6885,7 +6887,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["haileyy-raden"]=16,
 	["hairarmpit-benediction"]=4,
 	["haircheck-raden"]=10,
-	["hairyarms-raden"]=5,
+	["hairyarms-raden"]=12,
 	["hajjah-pagle"]=6,
 	["hallowground-immerseus"]=21,
 	["halvon-raden"]=28,
@@ -8207,7 +8209,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nightshaded-bloodsail-buccaneers"]=21,
 	["nihaoxp-pagle"]=9,
 	["nihcnims-pagle"]=29,
-	["nik-galakras"]=0,
+	["nik-galakras"]=23,
 	["nikkah-lei-shen"]=13,
 	["nikotina-galakras"]=29,
 	["nili-pagle"]=28,
@@ -9455,7 +9457,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["switchizz-pagle"]=15,
 	["switchtucked-pagle"]=2,
 	["swk-raden"]=14,
-	["swlfty-raden"]=0,
+	["swlfty-raden"]=7,
 	["swoledemort-raden"]=1,
 	["swoopxmvp-raden"]=10,
 	["swordmaiden-nazgrim"]=21,
