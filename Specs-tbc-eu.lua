@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9624 characters, read 2026-12-29 02:59 PM.
+-- Region tbc-eu, 9628 characters, read 2026-12-29 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1071,6 +1071,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["brucebannerr-spineshatter"]=20,
 	["brucebuffer-spineshatter"]=30,
 	["bruceleeffs-spineshatter"]=110,
+	["brucilla-spineshatter"]=20,
 	["brufi-spineshatter"]=41,
 	["brukka-spineshatter"]=11,
 	["bruleurpure-spineshatter"]=70,
@@ -4168,6 +4169,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["kenndyman-spineshatter"]=11,
 	["kennimonii-spineshatter"]=111,
 	["kennylu-spineshatter"]=40,
+	["kenopka-spineshatter"]=31,
 	["kenshim-spineshatter"]=31,
 	["kenshim-thunderstrike"]=51,
 	["kentucka-spineshatter"]=70,
@@ -4487,6 +4489,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["lambibear-spineshatter"]=61,
 	["lamecoil-spineshatter"]=11,
 	["lamecoiler-spineshatter"]=10,
+	["lamx-spineshatter"]=41,
 	["lanadelrend-thunderstrike"]=20,
 	["lancein-spineshatter"]=50,
 	["lancelordx-spineshatter"]=50,
@@ -7441,6 +7444,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["shqiptarr-spineshatter"]=40,
 	["shreddah-spineshatter"]=51,
 	["shrekkyy-spineshatter"]=20,
+	["shrektful-spineshatter"]=21,
 	["shrewbself-spineshatter"]=41,
 	["shrewbz-spineshatter"]=30,
 	["shrimpguy-spineshatter"]=71,
@@ -10601,6 +10605,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["brucebannerr-spineshatter"]=12,
 	["brucebuffer-spineshatter"]=8,
 	["bruceleeffs-spineshatter"]=11,
+	["brucilla-spineshatter"]=5,
 	["brufi-spineshatter"]=1,
 	["brukka-spineshatter"]=15,
 	["bruleurpure-spineshatter"]=5,
@@ -11223,7 +11228,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["dapqueue-spineshatter"]=2,
 	["darâ-spineshatter"]=1,
 	["darckness-spineshatter"]=1,
-	["darcula-thunderstrike"]=2,
+	["darcula-thunderstrike"]=17,
 	["daregii-spineshatter"]=5,
 	["darffle-spineshatter"]=12,
 	["dargonsalyer-spineshatter"]=3,
@@ -13734,6 +13739,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["kenndyman-spineshatter"]=3,
 	["kennimonii-spineshatter"]=4,
 	["kennylu-spineshatter"]=1,
+	["kenopka-spineshatter"]=2,
 	["kenshim-spineshatter"]=2,
 	["kenshim-thunderstrike"]=2,
 	["kentucka-spineshatter"]=5,
@@ -14055,6 +14061,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["lambibear-spineshatter"]=1,
 	["lamecoil-spineshatter"]=3,
 	["lamecoiler-spineshatter"]=13,
+	["lamx-spineshatter"]=24,
 	["lanadelrend-thunderstrike"]=5,
 	["lancein-spineshatter"]=4,
 	["lancelordx-spineshatter"]=4,
@@ -17040,6 +17047,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["shqiptarr-spineshatter"]=2,
 	["shreddah-spineshatter"]=2,
 	["shrekkyy-spineshatter"]=13,
+	["shrektful-spineshatter"]=23,
 	["shrewbself-spineshatter"]=1,
 	["shrewbz-spineshatter"]=17,
 	["shrigan-spineshatter"]=0,
