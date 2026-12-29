@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9622 characters, read 2026-12-29 04:59 AM.
+-- Region tbc-eu, 9622 characters, read 2026-12-29 05:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -19071,7 +19071,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["zezimasama-thunderstrike"]=13,
 	["zfn-spineshatter"]=9,
 	["zgegzer-spineshatter"]=5,
-	["zhakar-spineshatter"]=19,
+	["zhakar-spineshatter"]=3,
 	["zhakara-spineshatter"]=3,
 	["zhetonator-spineshatter"]=12,
 	["zhevyy-thunderstrike"]=2,
