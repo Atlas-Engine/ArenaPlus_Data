@@ -20,38 +20,53 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-us"] = {
-	built = 1798509511,
-	builtText = "2026-12-28 08:58 PM",
+	built = 1798513112,
+	builtText = "2026-12-28 09:58 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Hillarybankz|nightslayer"] = { 5, 1, 44, 27 },
+			["Inyokid|nightslayer"] = { 5, 1, 44, 26 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Hillarybankz|nightslayer"] = { 5, 1, 44, 27 },
+			["Inyokid|nightslayer"] = { 5, 1, 44, 26 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
+		[1] = {
+			["Hillarybankz|nightslayer"] = { 5, 1, 44, 27 },
+			["Inyokid|nightslayer"] = { 5, 1, 44, 26 },
+		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Sparqr|nightslayer"] = { 5, 1, 21, 598 },
+			["Hillarybankz|nightslayer"] = { 5, 1, 44, 27 },
+			["Inyokid|nightslayer"] = { 5, 1, 44, 26 },
+			["Sparqr|nightslayer"] = { 5, 1, 21, 658 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Grazmelkan|dreamscythe"] = { 24, 18, 54, 1146 },
-			["Quirkydomes|dreamscythe"] = { 24, 18, 57, 1129 },
-			["Gzlol|dreamscythe"] = { 11, 5, 39, 1179 },
-			["Ptp|nightslayer"] = { 11, 5, 9, 1321 },
-			["Ryanin|dreamscythe"] = { 11, 5, 19, 1344 },
-			["Sllan|nightslayer"] = { 11, 5, 33, 1316 },
-			["Jarvilber|nightslayer"] = { 10, 3, -16, 1164 },
-			["Doobmaxtwo|nightslayer"] = { 6, 6, -2, 1355 },
-			["Triylz|nightslayer"] = { 6, 6, -3, 1356 },
-			["Shigekazu|nightslayer"] = { 9, 2, 48, 1154 },
-			["Wílleh|nightslayer"] = { 9, 2, 48, 1154 },
-			["Piecezz|nightslayer"] = { 5, 5, 5, 1359 },
-			["Willinek|nightslayer"] = { 5, 5, -1, 1432 },
-			["Henra|nightslayer"] = { 5, 3, -23, 1297 },
-			["Sparqr|nightslayer"] = { 5, 1, 21, 598 },
-			["Palapapa|nightslayer"] = { 0, 1, -11, 1339 },
+			["Grazmelkan|dreamscythe"] = { 24, 18, 54, 1206 },
+			["Quirkydomes|dreamscythe"] = { 24, 18, 57, 1189 },
+			["Gzlol|dreamscythe"] = { 11, 5, 39, 1239 },
+			["Ptp|nightslayer"] = { 11, 5, 9, 1381 },
+			["Ryanin|dreamscythe"] = { 11, 5, 19, 1404 },
+			["Sllan|nightslayer"] = { 11, 5, 33, 1376 },
+			["Jarvilber|nightslayer"] = { 10, 3, -16, 1224 },
+			["Doobmaxtwo|nightslayer"] = { 6, 6, -2, 1415 },
+			["Triylz|nightslayer"] = { 6, 6, -3, 1416 },
+			["Shigekazu|nightslayer"] = { 9, 2, 48, 1215 },
+			["Wílleh|nightslayer"] = { 9, 2, 48, 1214 },
+			["Piecezz|nightslayer"] = { 5, 5, 5, 1419 },
+			["Henra|nightslayer"] = { 5, 3, -23, 1357 },
+			["Hillarybankz|nightslayer"] = { 5, 1, 44, 27 },
+			["Inyokid|nightslayer"] = { 5, 1, 44, 26 },
+			["Sparqr|nightslayer"] = { 5, 1, 21, 658 },
+			["Palapapa|nightslayer"] = { 0, 1, -11, 1399 },
 		},
 	},
 }
