@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-29 12:59 AM.
+-- Region us, season 14, read 2026-12-29 01:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-29 12:59 AM",
-	checkedEpoch = 1798523969,
+	checked = "2026-12-29 01:59 AM",
+	checkedEpoch = 1798527569,
 	snapshot = "2026-12-29 04:39",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1133 -- the API stops here, short of the cutoff
@@ -121,24 +121,24 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=79, name="Bipbipbapbap", realm="raden", rating=2600, won=74, lost=7, faction="HORDE", dr=0, dk=0 },
 		{ rank=79, name="Zipzipzapzap", realm="raden", rating=2600, won=74, lost=7, faction="HORDE", dr=0, dk=0 },
 		{ rank=81, name="Nodisponíble", realm="raden", rating=2599, won=300, lost=107, faction="ALLIANCE", mr=2611, dr=0, dk=0 },
-		{ rank=82, name="Äñtòñçhígûrh", realm="raden", rating=2595, won=353, lost=255, faction="ALLIANCE", mr=2596, dr=51, dk=-25 },
 		{ rank=82, name="Boofed", realm="raden", rating=2595, won=187, lost=87, faction="ALLIANCE", mr=2599, dr=0, dk=0 },
 		{ rank=82, name="Soapstorm", realm="raden", rating=2595, won=82, lost=24, faction="HORDE", dr=0, dk=0 },
-		{ rank=82, name="Virtuoso", realm="raden", rating=2595, won=353, lost=255, faction="ALLIANCE", mr=2610, dr=51, dk=-25 },
-		{ rank=86, name="Boxxerx", realm="raden", rating=2594, won=213, lost=141, faction="ALLIANCE", mr=2647, dr=0, dk=2 },
-		{ rank=87, name="Kratøs", realm="galakras", rating=2590, won=149, lost=50, faction="HORDE", dr=0, dk=2 },
-		{ rank=88, name="Nurfmedk", realm="raden", rating=2581, won=217, lost=110, faction="ALLIANCE", mr=2589, dr=0, dk=2 },
-		{ rank=89, name="Noneedrdruid", realm="raden", rating=2580, won=88, lost=14, faction="ALLIANCE", mr=2592, dr=0, dk=2 },
-		{ rank=89, name="Qwes", realm="raden", rating=2580, won=118, lost=61, faction="ALLIANCE", mr=2639, dr=0, dk=2 },
-		{ rank=89, name="Windstorm", realm="raden", rating=2580, won=286, lost=206, faction="ALLIANCE", dr=89, dk=-85 },
-		{ rank=92, name="Technique", realm="raden", rating=2578, won=536, lost=438, faction="ALLIANCE", dr=19, dk=-4 },
-		{ rank=93, name="Imwogginhere", realm="pagle", rating=2577, won=239, lost=149, faction="ALLIANCE", mr=2622, dr=0, dk=4 },
-		{ rank=94, name="Spongeboby", realm="pagle", rating=2575, won=202, lost=124, faction="ALLIANCE", dr=13, dk=-1 },
-		{ rank=95, name="Altmw", realm="pagle", rating=2574, won=147, lost=53, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=96, name="Letmetrapx", realm="raden", rating=2573, won=156, lost=51, faction="ALLIANCE", dr=0, dk=5 },
-		{ rank=96, name="Xntrixxs", realm="arugal-au", rating=2573, won=297, lost=164, faction="ALLIANCE", mr=2669, dr=0, dk=5 },
-		{ rank=98, name="Stoicjasey", realm="raden", rating=2569, won=275, lost=138, faction="ALLIANCE", mr=2589, dr=0, dk=5 },
-		{ rank=99, name="Bdx", realm="raden", rating=2568, won=129, lost=48, faction="ALLIANCE", dr=0, dk=5 },
+		{ rank=84, name="Boxxerx", realm="raden", rating=2594, won=213, lost=141, faction="ALLIANCE", mr=2647, dr=0, dk=0 },
+		{ rank=85, name="Kratøs", realm="galakras", rating=2590, won=149, lost=50, faction="HORDE", dr=0, dk=0 },
+		{ rank=86, name="Nurfmedk", realm="raden", rating=2581, won=217, lost=110, faction="ALLIANCE", mr=2589, dr=0, dk=0 },
+		{ rank=87, name="Noneedrdruid", realm="raden", rating=2580, won=88, lost=14, faction="ALLIANCE", mr=2592, dr=0, dk=0 },
+		{ rank=87, name="Qwes", realm="raden", rating=2580, won=118, lost=61, faction="ALLIANCE", mr=2639, dr=0, dk=0 },
+		{ rank=87, name="Windstorm", realm="raden", rating=2580, won=286, lost=206, faction="ALLIANCE", dr=89, dk=-87 },
+		{ rank=90, name="Technique", realm="raden", rating=2578, won=536, lost=438, faction="ALLIANCE", dr=19, dk=-6 },
+		{ rank=91, name="Imwogginhere", realm="pagle", rating=2577, won=239, lost=149, faction="ALLIANCE", mr=2622, dr=0, dk=2 },
+		{ rank=92, name="Spongeboby", realm="pagle", rating=2575, won=202, lost=124, faction="ALLIANCE", dr=13, dk=-3 },
+		{ rank=93, name="Altmw", realm="pagle", rating=2574, won=147, lost=53, faction="ALLIANCE", dr=0, dk=3 },
+		{ rank=94, name="Letmetrapx", realm="raden", rating=2573, won=156, lost=51, faction="ALLIANCE", dr=0, dk=3 },
+		{ rank=94, name="Xntrixxs", realm="arugal-au", rating=2573, won=297, lost=164, faction="ALLIANCE", mr=2669, dr=0, dk=3 },
+		{ rank=96, name="Stoicjasey", realm="raden", rating=2569, won=275, lost=138, faction="ALLIANCE", mr=2589, dr=0, dk=3 },
+		{ rank=97, name="Bdx", realm="raden", rating=2568, won=129, lost=48, faction="ALLIANCE", dr=0, dk=3 },
+		{ rank=98, name="Äñtòñçhígûrh", realm="raden", rating=2566, won=360, lost=259, faction="ALLIANCE", mr=2596, dr=22, dk=-9 },
+		{ rank=98, name="Virtuoso", realm="raden", rating=2566, won=360, lost=259, faction="ALLIANCE", mr=2610, dr=22, dk=-9 },
 		{ rank=100, name="Theweave", realm="raden", rating=2565, won=130, lost=79, faction="ALLIANCE", mr=2602, dr=20, dk=-6 },
 		{ rank=101, name="Lebenn", realm="pagle", rating=2564, won=150, lost=84, faction="ALLIANCE", dr=6, dk=4 },
 		{ rank=102, name="Firecano", realm="raden", rating=2557, won=179, lost=19, faction="ALLIANCE", mr=2618, dr=0, dk=4 },
