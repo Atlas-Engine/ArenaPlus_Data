@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-29 05:58 AM.
+-- Region tbc-us, 9349 characters, read 2026-12-29 06:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -8158,7 +8158,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["tkgirl-nightslayer"]=60,
 	["tmach-nightslayer"]=111,
 	["tmbte-nightslayer"]=51,
-	["tnb-nightslayer"]=11,
 	["tns-nightslayer"]=30,
 	["toad-nightslayer"]=11,
 	["toadfoot-nightslayer"]=70,
@@ -9443,7 +9442,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["alienlike-nightslayer"]=23,
 	["alienmagic-nightslayer"]=1,
 	["alinara-nightslayer"]=1,
-	["alisz-nightslayer"]=8,
+	["alisz-nightslayer"]=5,
 	["alkalind-dreamscythe"]=7,
 	["alkalins-dreamscythe"]=19,
 	["alkaraz-dreamscythe"]=18,
@@ -17493,7 +17492,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["tkgirl-nightslayer"]=3,
 	["tmach-nightslayer"]=10,
 	["tmbte-nightslayer"]=1,
-	["tnb-nightslayer"]=5,
+	["tnb-nightslayer"]=0,
 	["tns-nightslayer"]=14,
 	["toad-nightslayer"]=8,
 	["toadfoot-nightslayer"]=8,

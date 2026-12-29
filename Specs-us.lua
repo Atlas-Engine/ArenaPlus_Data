@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5203 characters, read 2026-12-29 05:59 AM.
+-- Region us, 5203 characters, read 2026-12-29 06:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1037,6 +1037,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["deadpoolwins-pagle"]=20,
 	["deadshottz-galakras"]=20,
 	["deanslist-raden"]=11,
+	["deathbreaker-raden"]=111,
 	["deathbringer-lei-shen"]=10,
 	["deathgrips-raden"]=11,
 	["deathmoves-galakras"]=20,
@@ -2518,6 +2519,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["lapanchita-pagle"]=41,
 	["laporemeta-raden"]=40,
 	["laraçroft-raden"]=11,
+	["laranja-raden"]=41,
 	["largecoq-pagle"]=20,
 	["largecoqx-pagle"]=20,
 	["larissa-nazgrim"]=11,
@@ -6033,7 +6035,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["deadpoolwins-pagle"]=6,
 	["deadshottz-galakras"]=3,
 	["deanslist-raden"]=21,
-	["deathbreaker-raden"]=0,
+	["deathbreaker-raden"]=25,
 	["deathbringer-lei-shen"]=6,
 	["deathgrips-raden"]=6,
 	["deathmoves-galakras"]=7,
@@ -7585,7 +7587,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["lapanchita-pagle"]=12,
 	["laporemeta-raden"]=5,
 	["laraçroft-raden"]=10,
-	["laranja-raden"]=0,
+	["laranja-raden"]=17,
 	["largecoq-pagle"]=7,
 	["largecoqx-pagle"]=4,
 	["larissa-nazgrim"]=18,
@@ -9652,7 +9654,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["totemhub-galakras"]=15,
 	["totemicoo-nazgrim"]=19,
 	["totemposter-pagle"]=15,
-	["totemzz-immerseus"]=22,
+	["totemzz-immerseus"]=19,
 	["touchmywañd-nazgrim"]=1,
 	["toughstuff-raden"]=7,
 	["tøxic-nazgrim"]=29,

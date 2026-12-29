@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-29 05:59 AM.
+-- Region us, season 14, read 2026-12-29 06:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-29 05:59 AM",
-	checkedEpoch = 1798541969,
+	checked = "2026-12-29 06:59 AM",
+	checkedEpoch = 1798545569,
 	snapshot = "2026-12-29 10:39",
 
 	[1] = {  -- 2v2, 5004 places, down to rating 1133 -- the API stops here, short of the cutoff
@@ -954,7 +954,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=911, name="Nyctrius", realm="raden", rating=2148, won=125, lost=106, faction="ALLIANCE", dr=0, dk=6 },
 		{ rank=911, name="Xzww", realm="pagle", rating=2148, won=65, lost=60, faction="ALLIANCE", dr=0, dk=6 },
 		{ rank=914, name="Pullouts", realm="raden", rating=2147, won=77, lost=69, faction="ALLIANCE", dr=0, dk=7 },
-		{ rank=914, name="Zuragoo", realm="pagle", rating=2147, won=622, lost=628, faction="HORDE", mr=2200, dr=41, dk=-116 },
+		{ rank=914, name="Zuragoo", realm="pagle", rating=2147, won=622, lost=630, faction="HORDE", mr=2200, dr=41, dk=-116 },
 		{ rank=916, name="Jivara", realm="pagle", rating=2146, won=109, lost=101, faction="ALLIANCE", mr=2164, dr=-15, dk=51 },
 		{ rank=916, name="Merkon", realm="lei-shen", rating=2146, won=118, lost=106, faction="ALLIANCE", mr=2155, dr=0, dk=8 },
 		{ rank=918, name="Ezfist", realm="immerseus", rating=2144, won=536, lost=506, faction="HORDE", mr=2244, dr=0, dk=9 },
@@ -2371,7 +2371,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=2325, name="Manyanited", realm="pagle", rating=1865, won=35, lost=27, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=2325, name="Rico", realm="raden", rating=1865, won=63, lost=60, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=2331, name="Chíhírø", realm="raden", rating=1864, won=102, lost=92, faction="ALLIANCE", dr=0, dk=9 },
-		{ rank=2331, name="Ggegorg", realm="pagle", rating=1864, won=1387, lost=2416, faction="HORDE", mr=1894 },
+		{ rank=2331, name="Ggegorg", realm="pagle", rating=1864, won=1387, lost=2418, faction="HORDE", mr=1894 },
 		{ rank=2331, name="Healbolarama", realm="galakras", rating=1864, won=61, lost=52, faction="HORDE", mr=1882, dr=0, dk=9 },
 		{ rank=2331, name="Legendaryqt", realm="raden", rating=1864, won=150, lost=134, faction="ALLIANCE", mr=1873, dr=0, dk=9 },
 		{ rank=2331, name="Nb", realm="galakras", rating=1864, won=128, lost=104, faction="HORDE", dr=0, dk=9 },
