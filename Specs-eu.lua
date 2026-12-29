@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5373 characters, read 2026-12-29 04:00 PM.
+-- Region eu, 5373 characters, read 2026-12-29 05:00 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2936,7 +2936,6 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["noxylol-everlook"]=11,
 	["nøxylol-everlook"]=30,
 	["npbd-shekzeer"]=40,
-	["Ñqqa-shekzeer"]=11,
 	["nrg-shekzeer"]=11,
 	["nsé-garalon"]=11,
 	["ntbf-shekzeer"]=11,
@@ -6985,7 +6984,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ibiza-mirage-raceway"]=1,
 	["icanfly-everlook"]=1,
 	["icantplay-shekzeer"]=1,
-	["icantrap-shekzeer"]=20,
+	["icantrap-shekzeer"]=4,
 	["ice-hoptallus"]=5,
 	["iceagentx-shekzeer"]=26,
 	["iceclown-shekzeer"]=8,
@@ -8201,7 +8200,6 @@ ns.SPECS_BY_REGION["eu"] = {
 	["noxylol-everlook"]=9,
 	["nøxylol-everlook"]=13,
 	["npbd-shekzeer"]=11,
-	["Ñqqa-shekzeer"]=1,
 	["nrg-shekzeer"]=24,
 	["nsé-garalon"]=15,
 	["ntbf-shekzeer"]=24,
@@ -8441,6 +8439,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["plåýböt-shekzeer"]=2,
 	["plåýbøt-shekzeer"]=7,
 	["plâybøybûnny-shekzeer"]=4,
+	["playerlqlfdw-shekzeer"]=0,
 	["playmop-shekzeer"]=17,
 	["plåýßøt-shekzeer"]=7,
 	["plmbeachpete-shekzeer"]=7,

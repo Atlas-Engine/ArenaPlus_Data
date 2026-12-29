@@ -20,38 +20,60 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798578023,
-	builtText = "2026-12-29 04:00 PM",
+	built = 1798581627,
+	builtText = "2026-12-29 05:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 		[1] = {
-			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 31 },
+			["Icantrap|shekzeer"] = { 3, 5, 8, 22 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 30 },
+			["Тюбик|flamegor"] = { 2, 3, -12, 54 },
+			["Kream|shekzeer"] = { 0, 3, -21, 54 },
+			["Biggestegoeu|shekzeer"] = { 1, 0, 1, 54 },
 		},
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 31 },
+			["Icantrap|shekzeer"] = { 3, 5, 8, 22 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 30 },
+			["Тюбик|flamegor"] = { 2, 3, -12, 54 },
+			["Kream|shekzeer"] = { 0, 3, -21, 54 },
+			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 91 },
+			["Biggestegoeu|shekzeer"] = { 1, 0, 1, 54 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 31 },
+			["Icantrap|shekzeer"] = { 3, 5, 8, 22 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 30 },
+			["Тюбик|flamegor"] = { 2, 3, -12, 54 },
+			["Kream|shekzeer"] = { 0, 3, -21, 54 },
+			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 91 },
+			["Biggestegoeu|shekzeer"] = { 1, 0, 1, 54 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 31 },
+			["Icantrap|shekzeer"] = { 3, 5, 8, 22 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 30 },
+			["Тюбик|flamegor"] = { 2, 3, -12, 54 },
+			["Kream|shekzeer"] = { 0, 3, -21, 54 },
+			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 91 },
+			["Biggestegoeu|shekzeer"] = { 1, 0, 1, 54 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Doublecheese|shekzeer"] = { 15, 1, 60, 1334 },
-			["Srtx|shekzeer"] = { 15, 1, 66, 1325 },
-			["Listerine|shekzeer"] = { 1, 9, -13, 1332 },
-			["Toxicelitist|shekzeer"] = { 1, 9, -13, 1334 },
-			["Challedge|garalon"] = { 0, 6, -27, 1432 },
-			["Elimia|garalon"] = { 0, 6, -27, 1433 },
-			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 31 },
+			["Doublecheese|shekzeer"] = { 15, 1, 60, 1394 },
+			["Srtx|shekzeer"] = { 15, 1, 66, 1385 },
+			["Listerine|shekzeer"] = { 1, 9, -13, 1392 },
+			["Toxicelitist|shekzeer"] = { 1, 9, -13, 1394 },
+			["Icantrap|shekzeer"] = { 3, 5, 8, 22 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 30 },
+			["Тюбик|flamegor"] = { 2, 3, -12, 54 },
+			["Kream|shekzeer"] = { 0, 3, -21, 54 },
+			["Пивнаяшлёндр|flamegor"] = { 0, 2, -25, 91 },
+			["Biggestegoeu|shekzeer"] = { 1, 0, 1, 54 },
 		},
 	},
 }
