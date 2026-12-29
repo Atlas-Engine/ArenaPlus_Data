@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-28 10:59 PM.
+-- Region us, 5203 characters, read 2026-12-28 11:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1211,6 +1211,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["dorris-raden"]=41,
 	["dorrsil-galakras"]=60,
 	["dorsil-galakras"]=11,
+	["dorsïl-galakras"]=50,
 	["dörsil-pagle"]=11,
 	["dorsildk-galakras"]=21,
 	["dorsill-galakras"]=21,
@@ -6218,6 +6219,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["dorris-raden"]=17,
 	["dorrsil-galakras"]=12,
 	["dorsil-galakras"]=1,
+	["dorsïl-galakras"]=10,
 	["dörsil-pagle"]=7,
 	["dorsildk-galakras"]=6,
 	["dorsill-galakras"]=22,
@@ -6691,6 +6693,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["gangalee-raden"]=22,
 	["ganggangg-immerseus"]=1,
 	["gangstir-pagle"]=6,
+	["gangzter-lei-shen"]=0,
 	["gänjiegoblin-immerseus"]=26,
 	["gankem-immerseus"]=3,
 	["gankgangg-nazgrim"]=34,
