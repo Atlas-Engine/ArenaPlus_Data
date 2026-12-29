@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2026-12-28 05:59 PM.
+-- Region us, 5201 characters, read 2026-12-28 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -545,6 +545,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["bobal-galakras"]=51,
 	["bobalx-galakras"]=41,
 	["bobdabull-pagle"]=60,
+	["bobertx-raden"]=11,
 	["bobsapp-pagle"]=10,
 	["bobthebuild-pagle"]=10,
 	["bobylight-pagle"]=11,
@@ -610,6 +611,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["bragmek-raden"]=10,
 	["brainlag-raden"]=11,
 	["bramanmanman-grobbulus"]=80,
+	["branco-raden"]=41,
 	["brandoncle-galakras"]=101,
 	["brandopanda-galakras"]=250,
 	["brazzeal-pagle"]=100,
@@ -5514,7 +5516,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["bobal-galakras"]=4,
 	["bobalx-galakras"]=4,
 	["bobdabull-pagle"]=22,
-	["bobertx-raden"]=0,
+	["bobertx-raden"]=1,
 	["bobsapp-pagle"]=14,
 	["bobthebuild-pagle"]=16,
 	["bobylight-pagle"]=20,
@@ -5585,7 +5587,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["brainlag-raden"]=3,
 	["brainsurgeon-raden"]=0,
 	["bramanmanman-grobbulus"]=15,
-	["branco-raden"]=0,
+	["branco-raden"]=9,
 	["brandoncle-galakras"]=2,
 	["brandopanda-galakras"]=10,
 	["brazzeal-pagle"]=16,

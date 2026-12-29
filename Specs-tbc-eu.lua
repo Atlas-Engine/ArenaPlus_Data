@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9621 characters, read 2026-12-28 05:59 PM.
+-- Region tbc-eu, 9622 characters, read 2026-12-28 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1311,6 +1311,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["chiliesauce-spineshatter"]=50,
 	["chilliam-thunderstrike"]=50,
 	["chillpapi-spineshatter"]=111,
+	["chimas-spineshatter"]=11,
 	["chinchila-spineshatter"]=61,
 	["chingwing-thunderstrike"]=31,
 	["chipzx-spineshatter"]=50,
@@ -10841,6 +10842,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["chiliesauce-spineshatter"]=19,
 	["chilliam-thunderstrike"]=9,
 	["chillpapi-spineshatter"]=23,
+	["chimas-spineshatter"]=9,
 	["chinchila-spineshatter"]=1,
 	["chingwing-thunderstrike"]=2,
 	["chipzx-spineshatter"]=4,
@@ -11184,7 +11186,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["daîsho-spineshatter"]=5,
 	["daisycow-spineshatter"]=1,
 	["daisydor-spineshatter"]=1,
-	["daisyqt-spineshatter"]=8,
+	["daisyqt-spineshatter"]=2,
 	["dajmont-spineshatter"]=1,
 	["dakaa-spineshatter"]=4,
 	["dakeria-spineshatter"]=2,
@@ -15085,7 +15087,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["nachalix-thunderstrike"]=12,
 	["nachø-spineshatter"]=9,
 	["nåcktschneck-spineshatter"]=9,
-	["nadiaoffbach-spineshatter"]=17,
+	["nadiaoffbach-spineshatter"]=2,
 	["nadrampb-thunderstrike"]=2,
 	["naeryia-spineshatter"]=14,
 	["naetti-spineshatter"]=2,
