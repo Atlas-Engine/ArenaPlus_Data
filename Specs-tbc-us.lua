@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9350 characters, read 2026-12-29 03:58 AM.
+-- Region tbc-us, 9349 characters, read 2026-12-29 04:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -867,7 +867,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["blakball-dreamscythe"]=70,
 	["blakeatron-nightslayer"]=61,
 	["blakecallow-nightslayer"]=30,
-	["blaku-dreamscythe"]=10,
 	["blapz-nightslayer"]=31,
 	["blaquetrans-nightslayer"]=81,
 	["blargan-nightslayer"]=11,
@@ -10116,7 +10115,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["blakball-dreamscythe"]=2,
 	["blakeatron-nightslayer"]=7,
 	["blakecallow-nightslayer"]=2,
-	["blaku-dreamscythe"]=8,
 	["blapz-nightslayer"]=14,
 	["blaquetrans-nightslayer"]=1,
 	["blargan-nightslayer"]=4,
@@ -14673,7 +14671,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["moutai-nightslayer"]=24,
 	["movejoe-nightslayer"]=22,
 	["mowald-dreamscythe"]=1,
-	["möxie-dreamscythe"]=4,
+	["möxie-dreamscythe"]=6,
 	["mozartz-nightslayer"]=6,
 	["mpbaldness-dreamscythe"]=18,
 	["mprst-dreamscythe"]=1,
