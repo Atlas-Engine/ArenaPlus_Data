@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9622 characters, read 2026-12-29 11:59 AM.
+-- Region tbc-eu, 9624 characters, read 2026-12-29 12:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1896,6 +1896,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["dilir-spineshatter"]=60,
 	["dìlír-spineshatter"]=50,
 	["dim-spineshatter"]=21,
+	["dîm-spineshatter"]=50,
 	["dìmaria-spineshatter"]=61,
 	["dímbar-thunderstrike"]=70,
 	["Ðimitrov-spineshatter"]=10,
@@ -4584,6 +4585,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["lepurìneur-spineshatter"]=20,
 	["lerios-spineshatter"]=50,
 	["lessars-spineshatter"]=111,
+	["lëssmercy-spineshatter"]=10,
 	["lessu-spineshatter"]=51,
 	["lestribution-spineshatter"]=10,
 	["letmetlusmth-spineshatter"]=20,
@@ -11430,6 +11432,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["dilir-spineshatter"]=1,
 	["dìlír-spineshatter"]=9,
 	["dim-spineshatter"]=12,
+	["dîm-spineshatter"]=2,
 	["dìmaria-spineshatter"]=1,
 	["dímbar-thunderstrike"]=5,
 	["Ðimitrov-spineshatter"]=5,
@@ -12658,7 +12661,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["gøzhuñt-spineshatter"]=24,
 	["gozor-spineshatter"]=0,
 	["gozxprime-spineshatter"]=3,
-	["gøzzie-spineshatter"]=12,
+	["gøzzie-spineshatter"]=11,
 	["gqdance-thunderstrike"]=3,
 	["grandmasterp-spineshatter"]=13,
 	["granimafia-spineshatter"]=16,
@@ -14153,6 +14156,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["lepurìneur-spineshatter"]=5,
 	["lerios-spineshatter"]=8,
 	["lessars-spineshatter"]=12,
+	["lëssmercy-spineshatter"]=15,
 	["lessu-spineshatter"]=4,
 	["lestribution-spineshatter"]=7,
 	["letmetlusmth-spineshatter"]=11,
