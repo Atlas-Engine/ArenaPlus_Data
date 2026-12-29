@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798531224,
-	builtText = "2026-12-29 03:00 AM",
+	built = 1798534824,
+	builtText = "2026-12-29 04:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,22 +31,22 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Doublecheese|shekzeer"] = { 15, 1, 60, 554 },
-			["Srtx|shekzeer"] = { 15, 1, 66, 545 },
-			["Listerine|shekzeer"] = { 1, 9, -13, 552 },
-			["Toxicelitist|shekzeer"] = { 1, 9, -13, 554 },
-			["Challedge|garalon"] = { 0, 6, -27, 652 },
-			["Elimia|garalon"] = { 0, 6, -27, 653 },
+			["Doublecheese|shekzeer"] = { 15, 1, 60, 614 },
+			["Srtx|shekzeer"] = { 15, 1, 66, 605 },
+			["Listerine|shekzeer"] = { 1, 9, -13, 612 },
+			["Toxicelitist|shekzeer"] = { 1, 9, -13, 614 },
+			["Challedge|garalon"] = { 0, 6, -27, 712 },
+			["Elimia|garalon"] = { 0, 6, -27, 713 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Doublecheese|shekzeer"] = { 15, 1, 60, 554 },
-			["Srtx|shekzeer"] = { 15, 1, 66, 545 },
-			["Listerine|shekzeer"] = { 1, 9, -13, 552 },
-			["Toxicelitist|shekzeer"] = { 1, 9, -13, 554 },
-			["Challedge|garalon"] = { 0, 6, -27, 652 },
-			["Elimia|garalon"] = { 0, 6, -27, 653 },
+			["Doublecheese|shekzeer"] = { 15, 1, 60, 614 },
+			["Srtx|shekzeer"] = { 15, 1, 66, 605 },
+			["Listerine|shekzeer"] = { 1, 9, -13, 612 },
+			["Toxicelitist|shekzeer"] = { 1, 9, -13, 614 },
+			["Challedge|garalon"] = { 0, 6, -27, 712 },
+			["Elimia|garalon"] = { 0, 6, -27, 713 },
 		},
 	},
 }
