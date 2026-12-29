@@ -20,47 +20,41 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798506021,
-	builtText = "2026-12-28 08:00 PM",
+	built = 1798509621,
+	builtText = "2026-12-28 09:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
-		[1] = {
-			["Doublecheese|shekzeer"] = { 15, 1, 60, 134 },
-			["Srtx|shekzeer"] = { 15, 1, 66, 125 },
-			["Listerine|shekzeer"] = { 1, 9, -13, 131 },
-			["Toxicelitist|shekzeer"] = { 1, 9, -13, 134 },
-		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Doublecheese|shekzeer"] = { 15, 1, 60, 134 },
-			["Srtx|shekzeer"] = { 15, 1, 66, 125 },
-			["Listerine|shekzeer"] = { 1, 9, -13, 131 },
-			["Toxicelitist|shekzeer"] = { 1, 9, -13, 134 },
-			["Challedge|garalon"] = { 0, 6, -27, 231 },
-			["Elimia|garalon"] = { 0, 6, -27, 233 },
+			["Doublecheese|shekzeer"] = { 15, 1, 60, 194 },
+			["Srtx|shekzeer"] = { 15, 1, 66, 185 },
+			["Listerine|shekzeer"] = { 1, 9, -13, 191 },
+			["Toxicelitist|shekzeer"] = { 1, 9, -13, 194 },
+			["Challedge|garalon"] = { 0, 6, -27, 291 },
+			["Elimia|garalon"] = { 0, 6, -27, 293 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Doublecheese|shekzeer"] = { 15, 1, 60, 134 },
-			["Srtx|shekzeer"] = { 15, 1, 66, 125 },
-			["Listerine|shekzeer"] = { 1, 9, -13, 131 },
-			["Toxicelitist|shekzeer"] = { 1, 9, -13, 134 },
-			["Challedge|garalon"] = { 0, 6, -27, 231 },
-			["Elimia|garalon"] = { 0, 6, -27, 233 },
+			["Doublecheese|shekzeer"] = { 15, 1, 60, 194 },
+			["Srtx|shekzeer"] = { 15, 1, 66, 185 },
+			["Listerine|shekzeer"] = { 1, 9, -13, 191 },
+			["Toxicelitist|shekzeer"] = { 1, 9, -13, 194 },
+			["Challedge|garalon"] = { 0, 6, -27, 291 },
+			["Elimia|garalon"] = { 0, 6, -27, 293 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Doublecheese|shekzeer"] = { 15, 1, 60, 134 },
-			["Srtx|shekzeer"] = { 15, 1, 66, 125 },
-			["Listerine|shekzeer"] = { 1, 9, -13, 131 },
-			["Toxicelitist|shekzeer"] = { 1, 9, -13, 134 },
-			["Challedge|garalon"] = { 0, 6, -27, 231 },
-			["Elimia|garalon"] = { 0, 6, -27, 233 },
+			["Doublecheese|shekzeer"] = { 15, 1, 60, 194 },
+			["Srtx|shekzeer"] = { 15, 1, 66, 185 },
+			["Listerine|shekzeer"] = { 1, 9, -13, 191 },
+			["Toxicelitist|shekzeer"] = { 1, 9, -13, 194 },
+			["Challedge|garalon"] = { 0, 6, -27, 291 },
+			["Elimia|garalon"] = { 0, 6, -27, 293 },
 		},
 	},
 }
