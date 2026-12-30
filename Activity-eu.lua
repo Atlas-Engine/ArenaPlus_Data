@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798646422,
-	builtText = "2026-12-30 11:00 AM",
+	built = 1798650029,
+	builtText = "2026-12-30 12:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,27 +31,27 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Azn|shekzeer"] = { 10, 10, -60, 406 },
-			["Dmforboost|garalon"] = { 10, 10, 60, 405 },
-			["Shoe|shekzeer"] = { 10, 10, 50, 405 },
-			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 406 },
-			["Tail|razorfen"] = { 3, 2, 29, 461 },
+			["Azn|shekzeer"] = { 10, 10, -60, 466 },
+			["Dmforboost|garalon"] = { 10, 10, 60, 465 },
+			["Shoe|shekzeer"] = { 10, 10, 50, 465 },
+			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 466 },
+			["Tail|razorfen"] = { 3, 2, 29, 521 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Azn|shekzeer"] = { 10, 10, -60, 406 },
-			["Dmforboost|garalon"] = { 10, 10, 60, 405 },
-			["Shoe|shekzeer"] = { 10, 10, 50, 405 },
-			["Icantrap|shekzeer"] = { 4, 11, 3, 1029 },
-			["Kream|shekzeer"] = { 4, 11, 0, 1030 },
-			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 406 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 1078 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 1049 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 1066 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 1110 },
-			["Tail|razorfen"] = { 3, 2, 29, 461 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 1047 },
+			["Azn|shekzeer"] = { 10, 10, -60, 466 },
+			["Dmforboost|garalon"] = { 10, 10, 60, 465 },
+			["Shoe|shekzeer"] = { 10, 10, 50, 465 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 1089 },
+			["Kream|shekzeer"] = { 4, 11, 0, 1090 },
+			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 466 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 1138 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 1109 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 1126 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 1170 },
+			["Tail|razorfen"] = { 3, 2, 29, 521 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 1108 },
 		},
 	},
 }
