@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9630 characters, read 2026-12-30 03:59 PM.
+-- Region tbc-eu, 9630 characters, read 2026-12-30 04:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -9407,6 +9407,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["zaxwlock-spineshatter"]=21,
 	["zaxxs-spineshatter"]=60,
 	["zazazazaa-spineshatter"]=50,
+	["zbire-spineshatter"]=20,
 	["zdxd-spineshatter"]=50,
 	["zeby-spineshatter"]=11,
 	["zéchsy-spineshatter"]=11,
@@ -11061,7 +11062,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["craabzx-spineshatter"]=19,
 	["crabride-spineshatter"]=15,
 	["crabzx-spineshatter"]=3,
-	["crabzxtrapzx-spineshatter"]=25,
+	["crabzxtrapzx-spineshatter"]=24,
 	["cræbxz-spineshatter"]=7,
 	["cranegødx-spineshatter"]=17,
 	["crankié-spineshatter"]=9,
@@ -17161,7 +17162,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["skizowizzard-spineshatter"]=15,
 	["skizzoskills-spineshatter"]=8,
 	["skjelten-spineshatter"]=15,
-	["skolott-spineshatter"]=25,
+	["skolott-spineshatter"]=24,
 	["skrepp-spineshatter"]=23,
 	["skrillêx-spineshatter"]=13,
 	["skritsch-spineshatter"]=9,
@@ -19041,7 +19042,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["zaxwlock-spineshatter"]=13,
 	["zaxxs-spineshatter"]=1,
 	["zazazazaa-spineshatter"]=3,
-	["zbire-spineshatter"]=0,
+	["zbire-spineshatter"]=5,
 	["zdxd-spineshatter"]=3,
 	["zeby-spineshatter"]=3,
 	["zéchsy-spineshatter"]=3,
