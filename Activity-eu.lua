@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798639222,
-	builtText = "2026-12-30 09:00 AM",
+	built = 1798642826,
+	builtText = "2026-12-30 10:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -29,36 +29,35 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Azn|shekzeer"] = { 10, 10, -60, 286 },
-			["Dmforboost|garalon"] = { 10, 10, 60, 285 },
-			["Shoe|shekzeer"] = { 10, 10, 50, 285 },
-			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 286 },
-			["Tail|razorfen"] = { 3, 2, 29, 341 },
+			["Azn|shekzeer"] = { 8, 8, -45, 346 },
+			["Dmforboost|garalon"] = { 8, 8, 45, 345 },
+			["Shoe|shekzeer"] = { 8, 8, 37, 345 },
+			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 346 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Azn|shekzeer"] = { 10, 10, -60, 286 },
-			["Dmforboost|garalon"] = { 10, 10, 60, 285 },
-			["Shoe|shekzeer"] = { 10, 10, 50, 285 },
-			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 286 },
-			["Tail|razorfen"] = { 3, 2, 29, 341 },
+			["Azn|shekzeer"] = { 10, 10, -60, 346 },
+			["Dmforboost|garalon"] = { 10, 10, 60, 345 },
+			["Shoe|shekzeer"] = { 10, 10, 50, 345 },
+			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 346 },
+			["Tail|razorfen"] = { 3, 2, 29, 401 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Azn|shekzeer"] = { 10, 10, -60, 286 },
-			["Dmforboost|garalon"] = { 10, 10, 60, 285 },
-			["Shoe|shekzeer"] = { 10, 10, 50, 285 },
-			["Icantrap|shekzeer"] = { 4, 11, 3, 909 },
-			["Kream|shekzeer"] = { 4, 11, 0, 910 },
-			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 286 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 958 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 929 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 946 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 990 },
-			["Tail|razorfen"] = { 3, 2, 29, 341 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 927 },
+			["Azn|shekzeer"] = { 10, 10, -60, 346 },
+			["Dmforboost|garalon"] = { 10, 10, 60, 345 },
+			["Shoe|shekzeer"] = { 10, 10, 50, 345 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 969 },
+			["Kream|shekzeer"] = { 4, 11, 0, 970 },
+			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 346 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 1018 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 989 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 1006 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 1050 },
+			["Tail|razorfen"] = { 3, 2, 29, 401 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 988 },
 		},
 	},
 }
