@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5203 characters, read 2026-12-29 08:59 PM.
+-- Region us, 5203 characters, read 2026-12-29 09:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -5037,7 +5037,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["abruaz-raden"]=1,
 	["absofoo-pagle"]=4,
 	["absolutelyx-pagle"]=29,
-	["absolutzero-nazgrim"]=1,
+	["absolutzero-nazgrim"]=11,
 	["absopally-pagle"]=2,
 	["abusivekitty-galakras"]=12,
 	["academics-raden"]=15,
@@ -5094,7 +5094,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["akux-pagle"]=17,
 	["alakk-lei-shen"]=7,
 	["alanfury-raden"]=7,
-	["alarayia-raden"]=18,
+	["alarayia-raden"]=3,
 	["alassin-galakras"]=4,
 	["albomane-pagle"]=21,
 	["alchemistmed-galakras"]=17,
@@ -5739,7 +5739,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["chakrabolt-pagle"]=24,
 	["chambeazley-pagle"]=2,
 	["chamboyswag-nazgrim"]=19,
-	["champlock-raden"]=28,
+	["champlock-raden"]=24,
 	["champmage-raden"]=1,
 	["chaoscrittv-pagle"]=2,
 	["chaoscutie-galakras"]=24,
@@ -8637,7 +8637,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["quartêrmain-pagle"]=3,
 	["quelss-pagle"]=2,
 	["quesø-pagle"]=29,
-	["questopresto-nazgrim"]=4,
+	["questopresto-nazgrim"]=10,
 	["quickscopex-pagle"]=3,
 	["quickvanish-pagle"]=34,
 	["quinton-lei-shen"]=1,

@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798596028,
-	builtText = "2026-12-29 09:00 PM",
+	built = 1798599633,
+	builtText = "2026-12-29 10:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -29,35 +29,35 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Icantrap|shekzeer"] = { 4, 11, 3, 189 },
-			["Kream|shekzeer"] = { 4, 11, 0, 190 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 238 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 209 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 226 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 270 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 208 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 249 },
+			["Kream|shekzeer"] = { 4, 11, 0, 250 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 298 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 269 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 286 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 330 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 2, -4, 268 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Icantrap|shekzeer"] = { 4, 11, 3, 189 },
-			["Kream|shekzeer"] = { 4, 11, 0, 190 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 238 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 209 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 226 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 270 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 208 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 249 },
+			["Kream|shekzeer"] = { 4, 11, 0, 250 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 298 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 269 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 286 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 330 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 268 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Icantrap|shekzeer"] = { 4, 11, 3, 189 },
-			["Kream|shekzeer"] = { 4, 11, 0, 190 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 238 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 209 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 226 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 270 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 208 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 249 },
+			["Kream|shekzeer"] = { 4, 11, 0, 250 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 298 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 269 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 286 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 330 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 268 },
 		},
 	},
 }
