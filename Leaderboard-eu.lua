@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2026-12-30 12:00 PM.
+-- Region eu, season 14, read 2026-12-30 01:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2026-12-30 12:00 PM",
-	checkedEpoch = 1798650006,
-	snapshot = "2026-12-30 14:15",
+	checked = "2026-12-30 01:00 PM",
+	checkedEpoch = 1798653606,
+	snapshot = "2026-12-30 17:15",
 
 	[1] = {  -- 2v2, 5000 places, down to rating 1047 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2949, won=192, lost=38, faction="ALLIANCE", dr=0, dk=0 },
@@ -6397,29 +6397,29 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=902, name="Ozirisz", realm="mirage-raceway", rating=576, won=3, lost=23, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=902, name="Potokmkd", realm="mirage-raceway", rating=576, won=3, lost=17, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=902, name="Ветаминка", realm="flamegor", rating=576, won=3, lost=38, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1083, name="Garanas", realm="shekzeer", rating=575, won=3, lost=19, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1083, name="Trustmebro", realm="shekzeer", rating=575, won=3, lost=18, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Aendoril", realm="shekzeer", rating=384, won=2, lost=19, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Angbánd", realm="garalon", rating=384, won=2, lost=18, faction="HORDE", dr=0, dk=0 },
-		{ rank=1119, name="Elgoogle", realm="everlook", rating=384, won=2, lost=20, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Floori", realm="shekzeer", rating=384, won=2, lost=20, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Laylânâ", realm="ook-ook", rating=384, won=2, lost=21, faction="HORDE", dr=0, dk=0 },
-		{ rank=1119, name="Matroxafk", realm="shekzeer", rating=384, won=2, lost=22, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Melomni", realm="shekzeer", rating=384, won=2, lost=60, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Qikka", realm="shekzeer", rating=384, won=2, lost=22, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Snoopydawgs", realm="everlook", rating=384, won=2, lost=25, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Tejbz", realm="everlook", rating=384, won=2, lost=26, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Typeränainen", realm="shekzeer", rating=384, won=2, lost=19, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Wotblud", realm="mirage-raceway", rating=384, won=2, lost=43, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Голмаш", realm="flamegor", rating=384, won=2, lost=29, faction="HORDE", dr=0, dk=0 },
-		{ rank=1119, name="Маминглад", realm="flamegor", rating=384, won=2, lost=24, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1119, name="Чиффа", realm="flamegor", rating=384, won=2, lost=20, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1408, name="Dadsoldmommy", realm="shekzeer", rating=192, won=1, lost=21, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1408, name="Gossenkind", realm="shekzeer", rating=192, won=1, lost=23, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1408, name="Nharil", realm="everlook", rating=192, won=1, lost=21, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1408, name="Sun", realm="shekzeer", rating=192, won=1, lost=32, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1408, name="Ильлич", realm="flamegor", rating=192, won=1, lost=33, faction="HORDE", dr=0, dk=0 },
-		{ rank=1408, name="Твариночка", realm="flamegor", rating=192, won=1, lost=26, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=1408, name="Уикерботтом", realm="flamegor", rating=192, won=1, lost=44, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=1084, name="Garanas", realm="shekzeer", rating=575, won=3, lost=19, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1084, name="Trustmebro", realm="shekzeer", rating=575, won=3, lost=18, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Aendoril", realm="shekzeer", rating=384, won=2, lost=19, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Angbánd", realm="garalon", rating=384, won=2, lost=18, faction="HORDE", dr=0, dk=1 },
+		{ rank=1120, name="Elgoogle", realm="everlook", rating=384, won=2, lost=20, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Floori", realm="shekzeer", rating=384, won=2, lost=20, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Laylânâ", realm="ook-ook", rating=384, won=2, lost=21, faction="HORDE", dr=0, dk=1 },
+		{ rank=1120, name="Matroxafk", realm="shekzeer", rating=384, won=2, lost=22, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Melomni", realm="shekzeer", rating=384, won=2, lost=60, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Qikka", realm="shekzeer", rating=384, won=2, lost=22, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Snoopydawgs", realm="everlook", rating=384, won=2, lost=25, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Tejbz", realm="everlook", rating=384, won=2, lost=26, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Typeränainen", realm="shekzeer", rating=384, won=2, lost=19, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Wotblud", realm="mirage-raceway", rating=384, won=2, lost=43, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Голмаш", realm="flamegor", rating=384, won=2, lost=29, faction="HORDE", dr=0, dk=1 },
+		{ rank=1120, name="Маминглад", realm="flamegor", rating=384, won=2, lost=24, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1120, name="Чиффа", realm="flamegor", rating=384, won=2, lost=20, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1409, name="Dadsoldmommy", realm="shekzeer", rating=192, won=1, lost=21, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1409, name="Gossenkind", realm="shekzeer", rating=192, won=1, lost=23, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1409, name="Nharil", realm="everlook", rating=192, won=1, lost=21, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1409, name="Sun", realm="shekzeer", rating=192, won=1, lost=32, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1409, name="Ильлич", realm="flamegor", rating=192, won=1, lost=33, faction="HORDE", dr=0, dk=1 },
+		{ rank=1409, name="Твариночка", realm="flamegor", rating=192, won=1, lost=26, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=1409, name="Уикерботтом", realm="flamegor", rating=192, won=1, lost=44, faction="ALLIANCE", dr=0, dk=1 },
 	},
 }

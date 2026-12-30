@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9629 characters, read 2026-12-30 11:59 AM.
+-- Region tbc-eu, 9630 characters, read 2026-12-30 12:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1102,6 +1102,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["buffrogues-spineshatter"]=50,
 	["buffspellman-thunderstrike"]=20,
 	["bugado-spineshatter"]=20,
+	["bugatichuron-spineshatter"]=60,
 	["bugdestroyer-spineshatter"]=20,
 	["buggybis-spineshatter"]=50,
 	["bugozaper-thunderstrike"]=20,
@@ -10638,6 +10639,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["buffrogues-spineshatter"]=3,
 	["buffspellman-thunderstrike"]=14,
 	["bugado-spineshatter"]=25,
+	["bugatichuron-spineshatter"]=5,
 	["bugdestroyer-spineshatter"]=5,
 	["buggybis-spineshatter"]=2,
 	["bugozaper-thunderstrike"]=11,
@@ -13585,7 +13587,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["jwmn-spineshatter"]=13,
 	["jwsh-spineshatter"]=9,
 	["jx-spineshatter"]=3,
-	["jxnte-spineshatter"]=25,
+	["jxnte-spineshatter"]=24,
 	["jxs-spineshatter"]=25,
 	["kaaliana-thunderstrike"]=2,
 	["kåb-spineshatter"]=3,
@@ -15494,7 +15496,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["nurfzy-spineshatter"]=1,
 	["nurofen-spineshatter"]=1,
 	["nushak-thunderstrike"]=26,
-	["nutcracky-spineshatter"]=4,
+	["nutcracky-spineshatter"]=9,
 	["nutellaskurk-spineshatter"]=3,
 	["nutlust-spineshatter"]=23,
 	["nuttý-spineshatter"]=15,
