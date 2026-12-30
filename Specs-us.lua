@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5204 characters, read 2026-12-30 02:59 AM.
+-- Region us, 5204 characters, read 2026-12-30 03:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7102,7 +7102,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ibituã-nazgrim"]=17,
 	["iboptanks-nazgrim"]=2,
 	["ibuildwalls-pagle"]=24,
-	["icarryhim-galakras"]=3,
+	["icarryhim-galakras"]=20,
 	["icaru-raden"]=10,
 	["icarú-raden"]=10,
 	["iceblight-nazgrim"]=0,
@@ -7146,7 +7146,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ihealufeelz-pagle"]=2,
 	["ihuntyourmum-arugal-au"]=3,
 	["iightz-raden"]=9,
-	["iimahyadiloh-pagle"]=2,
+	["iimahyadiloh-pagle"]=32,
 	["ikillondc-raden"]=4,
 	["ikillufeel-pagle"]=24,
 	["ikillufeelz-pagle"]=20,
