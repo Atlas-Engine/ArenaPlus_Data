@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region us, 449 characters, 395 glyph names, read 2026-12-30 03:20 PM.
+-- Region us, 449 characters, 395 glyph names, read 2026-12-30 05:20 PM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -449,45 +449,13 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[12323]="Piercing Howl",
-	[16188]="Ancestral Swiftness",
-	[19386]="Wyvern Sting",
-	[29838]="Second Wind",
-	[30884]="Nature's Guardian",
-	[46924]="Bladestorm",
-	[55694]="Enraged Regeneration",
-	[79008]="Elusiveness",
-	[82726]="Fervor",
-	[85804]="Selfless Healer",
-	[87172]="Long Arm of the Law",
-	[102060]="Disrupting Shout",
-	[103826]="Juggernaut",
-	[105593]="Fist of Justice",
-	[105809]="Holy Avenger",
-	[107570]="Storm Bolt",
-	[108208]="Subterfuge",
-	[108210]="Nerve Strike",
-	[108212]="Burst of Speed",
-	[108273]="Windwalk Totem",
-	[108281]="Ancestral Guidance",
-	[108285]="Call of the Elements",
 	[109212]="Spirit Bond",
 	[109248]="Binding Shot",
-	[109298]="Narrow Escape",
 	[109306]="Thrill of the Hunt",
-	[114030]="Vigilance",
-	[114154]="Unbreakable Spirit",
-	[114158]="Light's Hammer",
-	[114163]="Eternal Flame",
-	[114165]="Holy Prism",
-	[117012]="Unleashed Fury",
-	[117014]="Elemental Blast",
 	[117050]="Glaive Toss",
 	[118675]="Crouching Tiger, Hidden Chimera",
 	[120679]="Dire Beast",
-	[131511]="Prey on the Weak",
 	[131894]="A Murder of Crows",
-	[137619]="Marked for Death",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
