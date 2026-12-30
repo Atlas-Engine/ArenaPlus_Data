@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9628 characters, read 2026-12-29 05:59 PM.
+-- Region tbc-eu, 9628 characters, read 2026-12-29 06:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -489,6 +489,7 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["awidius-spineshatter"]=20,
 	["awoll-spineshatter"]=21,
 	["awramz-spineshatter"]=30,
+	["axays-spineshatter"]=111,
 	["axela-thunderstrike"]=31,
 	["Åxeless-spineshatter"]=41,
 	["axelz-spineshatter"]=50,
@@ -7716,7 +7717,6 @@ ns.LOOKS_BY_REGION["tbc-eu"] = {
 	["solomoonz-spineshatter"]=81,
 	["sølvøx-spineshatter"]=51,
 	["somme-spineshatter"]=60,
-	["sonickan-thunderstrike"]=31,
 	["sønnyx-spineshatter"]=21,
 	["sonnyxx-spineshatter"]=41,
 	["sonofkatik-spineshatter"]=71,
@@ -10016,6 +10016,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["awidius-spineshatter"]=12,
 	["awoll-spineshatter"]=5,
 	["awramz-spineshatter"]=2,
+	["axays-spineshatter"]=11,
 	["axela-thunderstrike"]=10,
 	["Åxeless-spineshatter"]=25,
 	["axelz-spineshatter"]=2,
@@ -12132,7 +12133,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["faki-spineshatter"]=15,
 	["fakkerino-spineshatter"]=2,
 	["falador-spineshatter"]=10,
-	["faladrix-spineshatter"]=14,
+	["faladrix-spineshatter"]=13,
 	["falawfel-spineshatter"]=5,
 	["famemonsterx-spineshatter"]=2,
 	["famjam-spineshatter"]=2,
@@ -14008,7 +14009,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["kuzushi-spineshatter"]=2,
 	["kvapik-spineshatter"]=6,
 	["kventiax-spineshatter"]=2,
-	["kvs-spineshatter"]=17,
+	["kvs-spineshatter"]=2,
 	["kwinn-spineshatter"]=5,
 	["kwonz-spineshatter"]=8,
 	["kxlol-spineshatter"]=13,
@@ -15490,7 +15491,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["nurfzy-spineshatter"]=1,
 	["nurofen-spineshatter"]=1,
 	["nushak-thunderstrike"]=26,
-	["nutcracky-spineshatter"]=9,
+	["nutcracky-spineshatter"]=4,
 	["nutellaskurk-spineshatter"]=3,
 	["nutlust-spineshatter"]=23,
 	["nuttý-spineshatter"]=15,
@@ -17325,7 +17326,6 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["solomoonz-spineshatter"]=4,
 	["sølvøx-spineshatter"]=13,
 	["somme-spineshatter"]=1,
-	["sonickan-thunderstrike"]=2,
 	["sønnyx-spineshatter"]=13,
 	["sonnyxx-spineshatter"]=1,
 	["sonofkatik-spineshatter"]=9,
