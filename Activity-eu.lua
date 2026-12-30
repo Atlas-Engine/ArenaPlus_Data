@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798660819,
-	builtText = "2026-12-30 03:00 PM",
+	built = 1798664423,
+	builtText = "2026-12-30 04:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,27 +31,26 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Azn|shekzeer"] = { 10, 10, -60, 646 },
-			["Dmforboost|garalon"] = { 10, 10, 60, 645 },
-			["Shoe|shekzeer"] = { 10, 10, 50, 645 },
-			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 646 },
-			["Tail|razorfen"] = { 3, 2, 29, 701 },
+			["Azn|shekzeer"] = { 8, 8, -45, 706 },
+			["Dmforboost|garalon"] = { 8, 8, 45, 705 },
+			["Shoe|shekzeer"] = { 8, 8, 37, 705 },
+			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 706 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Azn|shekzeer"] = { 10, 10, -60, 646 },
-			["Dmforboost|garalon"] = { 10, 10, 60, 645 },
-			["Shoe|shekzeer"] = { 10, 10, 50, 645 },
-			["Icantrap|shekzeer"] = { 4, 11, 3, 1269 },
-			["Kream|shekzeer"] = { 4, 11, 0, 1270 },
-			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 646 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 1318 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 1289 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 1306 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 1350 },
-			["Tail|razorfen"] = { 3, 2, 29, 701 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 1287 },
+			["Azn|shekzeer"] = { 10, 10, -60, 706 },
+			["Dmforboost|garalon"] = { 10, 10, 60, 705 },
+			["Shoe|shekzeer"] = { 10, 10, 50, 705 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 1329 },
+			["Kream|shekzeer"] = { 4, 11, 0, 1330 },
+			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 706 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 1378 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 1349 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 1366 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 1410 },
+			["Tail|razorfen"] = { 3, 2, 29, 761 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 2, -4, 1347 },
 		},
 	},
 }

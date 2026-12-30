@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5202 characters, read 2026-12-30 02:59 PM.
+-- Region us, 5202 characters, read 2026-12-30 03:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1446,6 +1446,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["eyesaa-pagle"]=101,
 	["ezfist-immerseus"]=21,
 	["eziø-raden"]=11,
+	["ezmode-nazgrim"]=20,
 	["ezmunk-galakras"]=20,
 	["ezybakeoven-benediction"]=11,
 	["fáded-pagle"]=41,
@@ -6462,7 +6463,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["eyesaa-pagle"]=3,
 	["ezfist-immerseus"]=4,
 	["eziø-raden"]=10,
-	["ezmode-nazgrim"]=0,
+	["ezmode-nazgrim"]=7,
 	["ezmunk-galakras"]=27,
 	["ezybakeoven-benediction"]=1,
 	["fabermors-pagle"]=0,
@@ -7711,7 +7712,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["lobezzno-pagle"]=5,
 	["lockholidays-pagle"]=28,
 	["lockholidayz-pagle"]=28,
-	["lockiecan-pagle"]=24,
+	["lockiecan-pagle"]=8,
 	["lockinfuhnga-galakras"]=24,
 	["lockinseason-pagle"]=28,
 	["lockitingary-galakras"]=18,
