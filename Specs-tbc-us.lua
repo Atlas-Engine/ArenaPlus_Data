@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-30 01:58 AM.
+-- Region tbc-us, 9349 characters, read 2026-12-30 02:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -8148,6 +8148,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["timmytornado-nightslayer"]=30,
 	["tinamartina-nightslayer"]=71,
 	["tindergirl-dreamscythe"]=31,
+	["tinydave-nightslayer"]=70,
 	["tinyfearless-nightslayer"]=70,
 	["tinyterror-nightslayer"]=71,
 	["titabitanaya-nightslayer"]=21,
@@ -15721,7 +15722,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["quii-nightslayer"]=11,
 	["quinzee-nightslayer"]=6,
 	["quirkydomes-dreamscythe"]=11,
-	["quirkymoans-dreamscythe"]=14,
+	["quirkymoans-dreamscythe"]=1,
 	["quitter-nightslayer"]=5,
 	["quittinmoo-nightslayer"]=3,
 	["quityapping-nightslayer"]=11,
@@ -17479,7 +17480,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["timmytornado-nightslayer"]=14,
 	["tinamartina-nightslayer"]=2,
 	["tindergirl-dreamscythe"]=14,
-	["tinydave-nightslayer"]=0,
+	["tinydave-nightslayer"]=2,
 	["tinyfearless-nightslayer"]=23,
 	["tinypp-nightslayer"]=0,
 	["tinyterror-nightslayer"]=2,

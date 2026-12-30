@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region eu, 457 characters, 392 glyph names, read 2026-12-30 12:20 AM.
+-- Region eu, 457 characters, 392 glyph names, read 2026-12-30 02:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -446,20 +446,12 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[45529]="Blood Tap",
-	[48743]="Death Pact",
-	[49039]="Lichborne",
-	[50041]="Chilblains",
 	[79008]="Elusiveness",
-	[108170]="Roiling Blood",
-	[108194]="Asphyxiate",
-	[108201]="Desecrated Ground",
 	[108208]="Subterfuge",
 	[108210]="Nerve Strike",
 	[108212]="Burst of Speed",
 	[108215]="Paralytic Poison",
 	[108216]="Dirty Tricks",
-	[119975]="Conversion",
 	[137619]="Marked for Death",
 }) do ns.TALENT_NAMES[id] = name end
 

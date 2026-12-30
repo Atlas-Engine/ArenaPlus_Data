@@ -42,7 +42,7 @@ local ns = ArenaPlusData
 -- source_item, so gems are stored as real item ids the client can draw and only
 -- the enchant text has to ship.
 --
--- Region tbc-us, 326 characters, 0 glyph names, read 2026-12-30 12:20 AM.
+-- Region tbc-us, 326 characters, 0 glyph names, read 2026-12-30 02:20 AM.
 ns.GLYPH_NAMES = ns.GLYPH_NAMES or {}
 
 for id, name in pairs({
@@ -55,7 +55,6 @@ for id, name in pairs({
 ns.TALENT_NAMES = ns.TALENT_NAMES or {}
 
 for id, name in pairs({
-	[5570]="Insect Swarm",
 	[11100]="Flame Throwing",
 	[11129]="Combustion",
 	[11368]="Critical Mass",
@@ -69,39 +68,15 @@ for id, name in pairs({
 	[12873]="Improved Scorch",
 	[12953]="Piercing Ice",
 	[15053]="Ice Shards",
-	[16689]="Nature's Grasp",
 	[16757]="Arctic Reach",
 	[16766]="Improved Frostbolt",
-	[16818]="Starlight Wrath",
-	[16820]="Nature's Reach",
-	[16822]="Improved Moonfire",
-	[16840]="Brambles",
-	[16847]="Moonglow",
-	[16864]="Omen of Clarity",
-	[16880]="Nature's Grace",
-	[16899]="Moonfury",
-	[16911]="Vengeance",
-	[17055]="Improved Mark of the Wild",
-	[17065]="Nature's Focus",
-	[17071]="Naturalist",
-	[17108]="Intensity",
-	[17113]="Improved Rejuvenation",
-	[17116]="Nature's Swiftness",
-	[17118]="Subtlety",
-	[17245]="Improved Nature's Grasp",
 	[18460]="Incineration",
-	[24945]="Gift of Nature",
-	[24969]="Tranquil Spirit",
 	[29075]="Master of Elements",
 	[29440]="Elemental Precision",
 	[31639]="Playing with Fire",
 	[31660]="Empowered Fireball",
 	[31680]="Molten Fury",
-	[33591]="Lunar Guidance",
-	[33602]="Improved Faerie Fire",
-	[33956]="Dreamstate",
 	[34295]="Pyromaniac",
-	[35364]="Focused Starlight",
 }) do ns.TALENT_NAMES[id] = name end
 
 -- Which talent a rank-spell belongs to, and how many ranks that talent has.
@@ -110,7 +85,6 @@ for id, name in pairs({
 ns.TALENT_OF_SPELL = ns.TALENT_OF_SPELL or {}
 
 for spell, talent in pairs({
-	[5570]=788,
 	[11100]=28,
 	[11129]=36,
 	[11368]=33,
@@ -124,39 +98,15 @@ for spell, talent in pairs({
 	[12873]=25,
 	[12953]=61,
 	[15053]=73,
-	[16689]=761,
 	[16757]=741,
 	[16766]=37,
-	[16818]=762,
-	[16820]=764,
-	[16822]=763,
-	[16840]=782,
-	[16847]=783,
-	[16864]=827,
-	[16880]=789,
-	[16899]=790,
-	[16911]=792,
-	[17055]=821,
-	[17065]=823,
-	[17071]=824,
-	[17108]=829,
-	[17113]=830,
-	[17116]=831,
-	[17118]=841,
-	[17245]=921,
 	[18460]=1141,
-	[24945]=828,
-	[24969]=843,
 	[29075]=1639,
 	[29440]=1649,
 	[31639]=1730,
 	[31660]=1734,
 	[31680]=1732,
-	[33591]=1782,
-	[33602]=1785,
-	[33956]=1784,
 	[34295]=1733,
-	[35364]=1822,
 }) do ns.TALENT_OF_SPELL[spell] = talent end
 
 ns.TALENT_MAX_RANK = ns.TALENT_MAX_RANK or {}
@@ -177,27 +127,6 @@ for talent, rank in pairs({
 	[72]=1,
 	[73]=5,
 	[741]=1,
-	[761]=1,
-	[762]=5,
-	[763]=2,
-	[764]=2,
-	[782]=3,
-	[783]=3,
-	[788]=1,
-	[789]=1,
-	[790]=3,
-	[792]=3,
-	[821]=5,
-	[823]=2,
-	[824]=3,
-	[827]=1,
-	[828]=4,
-	[829]=3,
-	[830]=3,
-	[831]=1,
-	[841]=1,
-	[843]=2,
-	[921]=1,
 	[1141]=2,
 	[1639]=2,
 	[1649]=3,
@@ -205,10 +134,6 @@ for talent, rank in pairs({
 	[1732]=2,
 	[1733]=2,
 	[1734]=5,
-	[1782]=3,
-	[1784]=3,
-	[1785]=3,
-	[1822]=2,
 }) do ns.TALENT_MAX_RANK[talent] = rank end
 
 ns.ENCHANT_TEXT = ns.ENCHANT_TEXT or {}
