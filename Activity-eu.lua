@@ -20,43 +20,35 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798603226,
-	builtText = "2026-12-29 11:00 PM",
+	built = 1798606823,
+	builtText = "2026-12-30 12:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
 	},
 	[6] = {  -- the last 6 hour(s)
-		[1] = {
-			["Kream|shekzeer"] = { 4, 8, 21, 310 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 329 },
-			["Icantrap|shekzeer"] = { 1, 6, -5, 309 },
-			["Тюбик|flamegor"] = { 1, 5, -22, 358 },
-			["Biggestegoeu|shekzeer"] = { 4, 1, 4, 346 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 2, -4, 328 },
-		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Icantrap|shekzeer"] = { 4, 11, 3, 309 },
-			["Kream|shekzeer"] = { 4, 11, 0, 310 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 358 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 329 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 346 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 390 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 328 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 369 },
+			["Kream|shekzeer"] = { 4, 11, 0, 370 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 418 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 389 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 406 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 450 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 387 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Icantrap|shekzeer"] = { 4, 11, 3, 309 },
-			["Kream|shekzeer"] = { 4, 11, 0, 310 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 358 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 329 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 346 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 390 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 328 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 369 },
+			["Kream|shekzeer"] = { 4, 11, 0, 370 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 418 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 389 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 406 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 450 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 387 },
 		},
 	},
 }

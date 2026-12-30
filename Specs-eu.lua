@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region eu, 5373 characters, read 2026-12-29 11:00 PM.
+-- Region eu, 5373 characters, read 2026-12-30 12:00 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4661,6 +4661,7 @@ ns.LOOKS_BY_REGION["eu"] = {
 	["ywee-shekzeer"]=111,
 	["yxan-norushen"]=21,
 	["yzagûy-auberdine"]=10,
+	["zabava-shekzeer"]=11,
 	["zabir-everlook"]=10,
 	["zabrinkov-shekzeer"]=11,
 	["zaelita-shekzeer"]=41,
@@ -9072,7 +9073,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["snoopydawgs-everlook"]=17,
 	["snooty-shekzeer"]=5,
 	["snovix-shekzeer"]=13,
-	["snowglobe-garalon"]=12,
+	["snowglobe-garalon"]=9,
 	["snøwy-shekzeer"]=6,
 	["snuglzque-shekzeer"]=21,
 	["snurre-norushen"]=10,
@@ -10015,7 +10016,7 @@ ns.SPECS_BY_REGION["eu"] = {
 	["ywee-shekzeer"]=16,
 	["yxan-norushen"]=25,
 	["yzagûy-auberdine"]=15,
-	["zabava-shekzeer"]=0,
+	["zabava-shekzeer"]=23,
 	["zabir-everlook"]=14,
 	["zabrinkov-shekzeer"]=4,
 	["zaelita-shekzeer"]=3,
