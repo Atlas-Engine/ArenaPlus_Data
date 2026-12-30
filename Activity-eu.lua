@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798610426,
-	builtText = "2026-12-30 01:00 AM",
+	built = 1798614025,
+	builtText = "2026-12-30 02:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,24 +31,24 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Icantrap|shekzeer"] = { 4, 11, 3, 429 },
-			["Kream|shekzeer"] = { 4, 11, 0, 430 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 478 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 449 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 466 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 510 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 448 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 489 },
+			["Kream|shekzeer"] = { 4, 11, 0, 490 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 538 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 509 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 526 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 570 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 507 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Icantrap|shekzeer"] = { 4, 11, 3, 429 },
-			["Kream|shekzeer"] = { 4, 11, 0, 430 },
-			["Тюбик|flamegor"] = { 3, 8, -34, 478 },
-			["Thepríest|mirage-raceway"] = { 6, 2, 35, 449 },
-			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 466 },
-			["Орешкикпивку|flamegor"] = { 2, 4, -25, 510 },
-			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 448 },
+			["Icantrap|shekzeer"] = { 4, 11, 3, 489 },
+			["Kream|shekzeer"] = { 4, 11, 0, 490 },
+			["Тюбик|flamegor"] = { 3, 8, -34, 538 },
+			["Thepríest|mirage-raceway"] = { 6, 2, 35, 509 },
+			["Biggestegoeu|shekzeer"] = { 5, 1, 5, 526 },
+			["Орешкикпивку|flamegor"] = { 2, 4, -25, 570 },
+			["Пивнаяшлёндр|flamegor"] = { 1, 4, -29, 507 },
 		},
 	},
 }
