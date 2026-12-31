@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798722020,
-	builtText = "2026-12-31 08:00 AM",
+	built = 1798725623,
+	builtText = "2026-12-31 09:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -29,32 +29,30 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 269 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 269 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 270 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 270 },
-			["Azn|shekzeer"] = { 0, 6, -65, 312 },
-			["Tail|razorfen"] = { 0, 6, -47, 312 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 329 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 329 },
+			["Mgrllmgrlrr|shekzeer"] = { 8, 0, 86, 330 },
+			["Schaefchen|shekzeer"] = { 8, 0, 54, 330 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 269 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 269 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 270 },
-			["Azn|shekzeer"] = { 11, 17, -94, 312 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 270 },
-			["Tail|razorfen"] = { 0, 6, -47, 312 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 329 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 329 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 330 },
+			["Azn|shekzeer"] = { 11, 17, -94, 372 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 330 },
+			["Tail|razorfen"] = { 0, 6, -47, 372 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 269 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 269 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 270 },
-			["Azn|shekzeer"] = { 11, 17, -94, 312 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 270 },
-			["Tail|razorfen"] = { 0, 6, -47, 312 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 329 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 329 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 330 },
+			["Azn|shekzeer"] = { 11, 17, -94, 372 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 330 },
+			["Tail|razorfen"] = { 0, 6, -47, 372 },
 		},
 	},
 }

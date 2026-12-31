@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-31 07:59 AM.
+-- Region us, season 14, read 2026-12-31 08:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-31 07:59 AM",
-	checkedEpoch = 1798721968,
+	checked = "2026-12-31 08:59 AM",
+	checkedEpoch = 1798725568,
 	snapshot = "2026-12-31 12:14",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1134 -- the API stops here, short of the cutoff
@@ -276,10 +276,10 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=233, name="Trojanbubble", realm="raden", rating=2437, won=202, lost=178, faction="HORDE", mr=2461, dr=0, dk=1 },
 		{ rank=235, name="Fatmanscoop", realm="raden", rating=2436, won=226, lost=134, faction="ALLIANCE", dr=93, dk=-127 },
 		{ rank=236, name="Nuzzles", realm="raden", rating=2435, won=252, lost=218, faction="ALLIANCE", mr=2508, dr=25, dk=-21 },
-		{ rank=237, name="Plumxo", realm="raden", rating=2434, won=88, lost=53, faction="HORDE", dr=0, dk=3 },
-		{ rank=238, name="Qtx", realm="raden", rating=2432, won=140, lost=110, faction="HORDE", dr=0, dk=3 },
-		{ rank=238, name="Weknwdatruth", realm="pagle", rating=2432, won=83, lost=36, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=240, name="Porkchopx", realm="nazgrim", rating=2431, won=196, lost=154, faction="ALLIANCE", dr=113, dk=-163 },
+		{ rank=236, name="Porkchopx", realm="nazgrim", rating=2435, won=197, lost=154, faction="ALLIANCE", dr=117, dk=-167 },
+		{ rank=238, name="Plumxo", realm="raden", rating=2434, won=88, lost=53, faction="HORDE", dr=0, dk=4 },
+		{ rank=239, name="Qtx", realm="raden", rating=2432, won=140, lost=110, faction="HORDE", dr=0, dk=4 },
+		{ rank=239, name="Weknwdatruth", realm="pagle", rating=2432, won=83, lost=36, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=241, name="Demonhome", realm="raden", rating=2430, won=87, lost=18, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=242, name="Icarryhim", realm="galakras", rating=2427, won=247, lost=170, faction="HORDE", mr=2457, dr=-30, dk=33 },
 		{ rank=243, name="Juicedaddy", realm="pagle", rating=2426, won=256, lost=203, faction="ALLIANCE", mr=2482, dr=-3, dk=4 },
@@ -297,13 +297,13 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=253, name="Nhyft", realm="raden", rating=2420, won=63, lost=36, faction="ALLIANCE", dr=0, dk=8 },
 		{ rank=253, name="Tgd", realm="raden", rating=2420, won=154, lost=79, faction="ALLIANCE", dr=0, dk=8 },
 		{ rank=257, name="Critwo", realm="raden", rating=2419, won=133, lost=94, faction="HORDE", dr=0, dk=7 },
+		{ rank=257, name="Lukesmash", realm="raden", rating=2419, won=215, lost=170, faction="ALLIANCE", dr=183, dk=-333 },
 		{ rank=257, name="Serenitylol", realm="raden", rating=2419, won=68, lost=27, faction="ALLIANCE", dr=68, dk=-96 },
-		{ rank=259, name="Dojamonktwo", realm="pagle", rating=2416, won=113, lost=49, faction="HORDE", dr=0, dk=8 },
-		{ rank=260, name="Adamandsteve", realm="immerseus", rating=2415, won=213, lost=134, faction="HORDE", dr=0, dk=8 },
-		{ rank=260, name="Drgewch", realm="raden", rating=2415, won=75, lost=48, faction="HORDE", dr=0, dk=8 },
-		{ rank=260, name="Lukesmash", realm="raden", rating=2415, won=214, lost=170, faction="ALLIANCE", dr=179, dk=-330 },
-		{ rank=260, name="Onlyfatnugz", realm="galakras", rating=2415, won=94, lost=55, faction="HORDE", dr=0, dk=8 },
-		{ rank=260, name="Rockyx", realm="pagle", rating=2415, won=141, lost=76, faction="ALLIANCE", dr=0, dk=8 },
+		{ rank=260, name="Dojamonktwo", realm="pagle", rating=2416, won=113, lost=49, faction="HORDE", dr=0, dk=9 },
+		{ rank=261, name="Adamandsteve", realm="immerseus", rating=2415, won=213, lost=134, faction="HORDE", dr=0, dk=9 },
+		{ rank=261, name="Drgewch", realm="raden", rating=2415, won=75, lost=48, faction="HORDE", dr=0, dk=9 },
+		{ rank=261, name="Onlyfatnugz", realm="galakras", rating=2415, won=94, lost=55, faction="HORDE", dr=0, dk=9 },
+		{ rank=261, name="Rockyx", realm="pagle", rating=2415, won=141, lost=76, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=265, name="Zheani", realm="raden", rating=2413, won=156, lost=134, faction="ALLIANCE", mr=2476, dr=14, dk=-14 },
 		{ rank=266, name="Boltboy", realm="raden", rating=2411, won=227, lost=159, faction="ALLIANCE", mr=2463, dr=0, dk=10 },
 		{ rank=267, name="Sloom", realm="pagle", rating=2410, won=397, lost=359, faction="ALLIANCE", dr=0, dk=10 },
