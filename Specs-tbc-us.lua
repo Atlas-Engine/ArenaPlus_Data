@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-30 09:58 PM.
+-- Region tbc-us, 9350 characters, read 2026-12-30 10:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -2828,7 +2828,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["flooblecrank-nightslayer"]=70,
 	["floobytooby-nightslayer"]=110,
 	["floody-nightslayer"]=60,
-	["floofyz-dreamscythe"]=51,
 	["flooreo-dreamscythe"]=20,
 	["floowqt-nightslayer"]=51,
 	["floppydiscjr-nightslayer"]=61,
@@ -8431,6 +8430,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["ultraw-nightslayer"]=11,
 	["umàdbro-nightslayer"]=21,
 	["umådbro-nightslayer"]=20,
+	["umådbrø-nightslayer"]=70,
 	["umpapa-nightslayer"]=11,
 	["umßra-nightslayer"]=10,
 	["unagijon-nightslayer"]=11,
@@ -12102,7 +12102,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["flooblecrank-nightslayer"]=6,
 	["floobytooby-nightslayer"]=19,
 	["floody-nightslayer"]=3,
-	["floofyz-dreamscythe"]=1,
+	["floofyz-dreamscythe"]=0,
 	["flooreo-dreamscythe"]=2,
 	["floowqt-nightslayer"]=4,
 	["floppydiscjr-nightslayer"]=7,
@@ -17767,6 +17767,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["ultraw-nightslayer"]=5,
 	["umàdbro-nightslayer"]=2,
 	["umådbro-nightslayer"]=2,
+	["umådbrø-nightslayer"]=2,
 	["umpapa-nightslayer"]=12,
 	["umßra-nightslayer"]=8,
 	["unagijon-nightslayer"]=23,
