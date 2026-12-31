@@ -20,49 +20,47 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798711222,
-	builtText = "2026-12-31 05:00 AM",
+	built = 1798714824,
+	builtText = "2026-12-31 06:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 89 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 89 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 90 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 90 },
-			["Azn|shekzeer"] = { 0, 6, -65, 132 },
-			["Tail|razorfen"] = { 0, 6, -47, 132 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 149 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 149 },
+			["Mgrllmgrlrr|shekzeer"] = { 8, 0, 86, 150 },
+			["Schaefchen|shekzeer"] = { 8, 0, 54, 150 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 89 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 89 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 90 },
-			["Azn|shekzeer"] = { 11, 17, -94, 132 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 90 },
-			["Tail|razorfen"] = { 0, 6, -47, 132 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 149 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 149 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 150 },
+			["Azn|shekzeer"] = { 11, 17, -94, 192 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 150 },
+			["Tail|razorfen"] = { 0, 6, -47, 192 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 89 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 89 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 90 },
-			["Azn|shekzeer"] = { 11, 17, -94, 132 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 90 },
-			["Tail|razorfen"] = { 0, 6, -47, 132 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 149 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 149 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 150 },
+			["Azn|shekzeer"] = { 11, 17, -94, 192 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 150 },
+			["Tail|razorfen"] = { 0, 6, -47, 192 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 89 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 89 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 90 },
-			["Azn|shekzeer"] = { 11, 17, -94, 132 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 90 },
-			["Tail|razorfen"] = { 0, 6, -47, 132 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 149 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 149 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 150 },
+			["Azn|shekzeer"] = { 11, 17, -94, 192 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 150 },
+			["Tail|razorfen"] = { 0, 6, -47, 192 },
 		},
 	},
 }
