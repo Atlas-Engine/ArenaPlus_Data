@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-eu, 9630 characters, read 2026-12-31 03:59 AM.
+-- Region tbc-eu, 9630 characters, read 2026-12-31 04:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -9704,7 +9704,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["akuk-spineshatter"]=2,
 	["akumaniac-spineshatter"]=2,
 	["akumiä-spineshatter"]=9,
-	["akuraz-thunderstrike"]=3,
+	["akuraz-thunderstrike"]=19,
 	["akvzø-spineshatter"]=9,
 	["akyda-spineshatter"]=5,
 	["alainsaural-spineshatter"]=3,
@@ -15614,7 +15614,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["opana-spineshatter"]=13,
 	["opaxx-spineshatter"]=23,
 	["openbar-spineshatter"]=9,
-	["opendoom-spineshatter"]=14,
+	["opendoom-spineshatter"]=18,
 	["opid-spineshatter"]=3,
 	["oppyrogche-thunderstrike"]=19,
 	["optionselect-spineshatter"]=21,
@@ -15681,7 +15681,7 @@ ns.SPECS_BY_REGION["tbc-eu"] = {
 	["Øzempic-spineshatter"]=8,
 	["ozey-spineshatter"]=3,
 	["ozèy-spineshatter"]=12,
-	["ozëy-spineshatter"]=15,
+	["ozëy-spineshatter"]=5,
 	["oziach-spineshatter"]=15,
 	["Özlemx-spineshatter"]=3,
 	["Øzlemx-spineshatter"]=9,
