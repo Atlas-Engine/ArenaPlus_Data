@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2026-12-31 09:59 AM.
+-- Region us, season 14, read 2026-12-31 10:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,9 +35,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2026-12-31 09:59 AM",
-	checkedEpoch = 1798729168,
-	snapshot = "2026-12-31 12:14",
+	checked = "2026-12-31 10:59 AM",
+	checkedEpoch = 1798732769,
+	snapshot = "2026-12-31 15:14",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1134 -- the API stops here, short of the cutoff
 		{ rank=1, name="Gånnicus", realm="raden", rating=2859, won=353, lost=98, faction="ALLIANCE", dr=0, dk=0 },
@@ -925,19 +925,19 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=881, name="Westjet", realm="raden", rating=2157, won=50, lost=33, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=884, name="Devzo", realm="pagle", rating=2156, won=138, lost=137, faction="HORDE", mr=2205, dr=0, dk=3 },
 		{ rank=884, name="Flexismx", realm="pagle", rating=2156, won=225, lost=226, faction="HORDE", mr=2171, dr=0, dk=3 },
+		{ rank=884, name="Hybridz", realm="galakras", rating=2156, won=272, lost=217, faction="ALLIANCE", mr=2211 },
 		{ rank=884, name="Keekster", realm="pagle", rating=2156, won=105, lost=83, faction="ALLIANCE", dr=0, dk=3 },
 		{ rank=884, name="Remytwotimes", realm="pagle", rating=2156, won=90, lost=84, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=888, name="Ginnette", realm="raden", rating=2155, won=78, lost=71, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=888, name="Joelrollan", realm="raden", rating=2155, won=131, lost=143, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=888, name="Sonrisa", realm="raden", rating=2155, won=80, lost=55, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=888, name="Spongebobfan", realm="raden", rating=2155, won=67, lost=56, faction="ALLIANCE", dr=17, dk=-43 },
-		{ rank=892, name="Lester", realm="raden", rating=2154, won=114, lost=93, faction="ALLIANCE", mr=2178, dr=0, dk=3 },
-		{ rank=893, name="Garbagedruid", realm="raden", rating=2153, won=52, lost=20, faction="ALLIANCE", dr=0, dk=3 },
-		{ rank=893, name="Moneymay", realm="pagle", rating=2153, won=284, lost=321, faction="HORDE", mr=2210, dr=61, dk=-195 },
-		{ rank=893, name="Thetalk", realm="pagle", rating=2153, won=90, lost=78, faction="ALLIANCE", mr=2167, dr=0, dk=3 },
-		{ rank=893, name="Tommytyphoon", realm="raden", rating=2153, won=76, lost=85, faction="ALLIANCE", mr=2172, dr=0, dk=3 },
-		{ rank=897, name="Cosmopolitin", realm="raden", rating=2152, won=226, lost=203, faction="ALLIANCE", mr=2259, dr=0, dk=4 },
-		{ rank=897, name="Hybridz", realm="galakras", rating=2152, won=271, lost=216, faction="ALLIANCE", mr=2211 },
+		{ rank=889, name="Ginnette", realm="raden", rating=2155, won=78, lost=71, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=889, name="Joelrollan", realm="raden", rating=2155, won=131, lost=143, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=889, name="Sonrisa", realm="raden", rating=2155, won=80, lost=55, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=889, name="Spongebobfan", realm="raden", rating=2155, won=67, lost=56, faction="ALLIANCE", dr=17, dk=-42 },
+		{ rank=893, name="Lester", realm="raden", rating=2154, won=114, lost=93, faction="ALLIANCE", mr=2178, dr=0, dk=4 },
+		{ rank=894, name="Garbagedruid", realm="raden", rating=2153, won=52, lost=20, faction="ALLIANCE", dr=0, dk=4 },
+		{ rank=894, name="Moneymay", realm="pagle", rating=2153, won=284, lost=321, faction="HORDE", mr=2210, dr=61, dk=-194 },
+		{ rank=894, name="Thetalk", realm="pagle", rating=2153, won=90, lost=78, faction="ALLIANCE", mr=2167, dr=0, dk=4 },
+		{ rank=894, name="Tommytyphoon", realm="raden", rating=2153, won=76, lost=85, faction="ALLIANCE", mr=2172, dr=0, dk=4 },
+		{ rank=898, name="Cosmopolitin", realm="raden", rating=2152, won=226, lost=203, faction="ALLIANCE", mr=2259, dr=0, dk=5 },
 		{ rank=899, name="Kanyefan", realm="pagle", rating=2151, won=236, lost=266, faction="ALLIANCE", mr=2213, dr=0, dk=3 },
 		{ rank=900, name="Hashie", realm="pagle", rating=2150, won=226, lost=224, faction="HORDE", mr=2257, dr=0, dk=2 },
 		{ rank=900, name="Jacobspillow", realm="arugal-au", rating=2150, won=169, lost=151, faction="ALLIANCE", mr=2175, dr=0, dk=2 },
