@@ -20,47 +20,41 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798714824,
-	builtText = "2026-12-31 06:00 AM",
+	built = 1798718421,
+	builtText = "2026-12-31 07:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
-		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 149 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 149 },
-			["Mgrllmgrlrr|shekzeer"] = { 8, 0, 86, 150 },
-			["Schaefchen|shekzeer"] = { 8, 0, 54, 150 },
-		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 149 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 149 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 150 },
-			["Azn|shekzeer"] = { 11, 17, -94, 192 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 150 },
-			["Tail|razorfen"] = { 0, 6, -47, 192 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 209 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 209 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 210 },
+			["Azn|shekzeer"] = { 11, 17, -94, 252 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 210 },
+			["Tail|razorfen"] = { 0, 6, -47, 252 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 149 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 149 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 150 },
-			["Azn|shekzeer"] = { 11, 17, -94, 192 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 150 },
-			["Tail|razorfen"] = { 0, 6, -47, 192 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 209 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 209 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 210 },
+			["Azn|shekzeer"] = { 11, 17, -94, 252 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 210 },
+			["Tail|razorfen"] = { 0, 6, -47, 252 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 149 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 149 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 150 },
-			["Azn|shekzeer"] = { 11, 17, -94, 192 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 150 },
-			["Tail|razorfen"] = { 0, 6, -47, 192 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 209 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 209 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 210 },
+			["Azn|shekzeer"] = { 11, 17, -94, 252 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 210 },
+			["Tail|razorfen"] = { 0, 6, -47, 252 },
 		},
 	},
 }
