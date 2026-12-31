@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798732823,
-	builtText = "2026-12-31 11:00 AM",
+	built = 1798736422,
+	builtText = "2026-12-31 12:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,22 +31,22 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 449 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 449 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 450 },
-			["Azn|shekzeer"] = { 11, 17, -94, 492 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 450 },
-			["Tail|razorfen"] = { 0, 6, -47, 492 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 509 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 509 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 510 },
+			["Azn|shekzeer"] = { 11, 17, -94, 552 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 510 },
+			["Tail|razorfen"] = { 0, 6, -47, 552 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 449 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 449 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 450 },
-			["Azn|shekzeer"] = { 11, 17, -94, 492 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 450 },
-			["Tail|razorfen"] = { 0, 6, -47, 492 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 509 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 509 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 510 },
+			["Azn|shekzeer"] = { 11, 17, -94, 552 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 510 },
+			["Tail|razorfen"] = { 0, 6, -47, 552 },
 		},
 	},
 }
