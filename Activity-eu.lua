@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798693223,
-	builtText = "2026-12-31 12:00 AM",
+	built = 1798696821,
+	builtText = "2026-12-31 01:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -33,11 +33,11 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Azn|shekzeer"] = { 10, 10, -60, 1186 },
-			["Dmforboost|garalon"] = { 10, 10, 60, 1185 },
-			["Shoe|shekzeer"] = { 10, 10, 50, 1185 },
-			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 1186 },
-			["Tail|razorfen"] = { 3, 2, 29, 1241 },
+			["Azn|shekzeer"] = { 10, 10, -60, 1246 },
+			["Dmforboost|garalon"] = { 10, 10, 60, 1245 },
+			["Shoe|shekzeer"] = { 10, 10, 50, 1245 },
+			["Mgrllmgrlrr|shekzeer"] = { 7, 8, 11, 1246 },
+			["Tail|razorfen"] = { 3, 2, 29, 1301 },
 		},
 	},
 }
