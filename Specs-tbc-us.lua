@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9349 characters, read 2026-12-30 06:58 PM.
+-- Region tbc-us, 9349 characters, read 2026-12-30 07:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -7849,6 +7849,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["swaang-nightslayer"]=30,
 	["swácked-nightslayer"]=50,
 	["swåcked-nightslayer"]=10,
+	["swackedlol-nightslayer"]=11,
 	["swackedx-dreamscythe"]=50,
 	["swaer-nightslayer"]=70,
 	["swaggarati-nightslayer"]=30,
@@ -7878,7 +7879,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["swipealot-nightslayer"]=41,
 	["swìrly-dreamscythe"]=101,
 	["swk-nightslayer"]=11,
-	["swkslee-nightslayer"]=11,
 	["swolmack-nightslayer"]=10,
 	["swomper-nightslayer"]=20,
 	["swomperx-nightslayer"]=111,
@@ -9428,7 +9428,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["albinotrans-nightslayer"]=1,
 	["albitaa-nightslayer"]=1,
 	["albo-nightslayer"]=4,
-	["albophd-nightslayer"]=1,
+	["albophd-nightslayer"]=12,
 	["alcas-nightslayer"]=10,
 	["aleks-nightslayer"]=2,
 	["aleksandre-nightslayer"]=6,
@@ -15005,7 +15005,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["noxiin-dreamscythe"]=3,
 	["noxw-nightslayer"]=18,
 	["noxwr-nightslayer"]=2,
-	["noxzian-nightslayer"]=4,
+	["noxzian-nightslayer"]=6,
 	["nozrii-nightslayer"]=19,
 	["nsfwmage-nightslayer"]=6,
 	["nsgodx-nightslayer"]=24,
@@ -17180,6 +17180,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["swaang-nightslayer"]=2,
 	["swácked-nightslayer"]=5,
 	["swåcked-nightslayer"]=5,
+	["swackedlol-nightslayer"]=5,
 	["swackedx-dreamscythe"]=5,
 	["swaer-nightslayer"]=13,
 	["swaggarati-nightslayer"]=1,
@@ -17209,7 +17210,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["swipealot-nightslayer"]=3,
 	["swìrly-dreamscythe"]=11,
 	["swk-nightslayer"]=5,
-	["swkslee-nightslayer"]=5,
 	["swolmack-nightslayer"]=2,
 	["swomper-nightslayer"]=10,
 	["swomperx-nightslayer"]=10,
