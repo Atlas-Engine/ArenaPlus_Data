@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2027-01-01 12:58 PM.
+-- Region tbc-eu, season 3, read 2027-01-01 01:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2027-01-01 12:58 PM",
-	checkedEpoch = 1798826337,
+	checked = "2027-01-01 01:58 PM",
+	checkedEpoch = 1798829938,
 	snapshot = "2027-01-01 17:14",
 
 	[1] = {  -- 2v2, 5016 places, down to rating 1474 -- the API stops here, short of the cutoff
@@ -633,26 +633,26 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=593, name="Freezko", realm="spineshatter", rating=2241, won=465, lost=398, faction="ALLIANCE", mr=2411, dr=0, dk=2 },
 		{ rank=593, name="Notpompyro", realm="spineshatter", rating=2241, won=46, lost=27, faction="HORDE", mr=2252, dr=0, dk=2 },
 		{ rank=593, name="Statice", realm="spineshatter", rating=2241, won=193, lost=195, faction="HORDE", dr=0, dk=2 },
-		{ rank=597, name="Arhabi", realm="spineshatter", rating=2239, won=210, lost=190, faction="HORDE", mr=2325, dr=0, dk=2 },
-		{ rank=597, name="Lilorka", realm="spineshatter", rating=2239, won=380, lost=345, faction="ALLIANCE", mr=2410, dr=0, dk=2 },
-		{ rank=599, name="Abyzctrl", realm="spineshatter", rating=2238, won=171, lost=154, faction="HORDE", mr=2368, dr=-16, dk=57 },
-		{ rank=599, name="Jiñzy", realm="spineshatter", rating=2238, won=209, lost=154, faction="ALLIANCE", mr=2373, dr=0, dk=1 },
-		{ rank=599, name="Máelle", realm="spineshatter", rating=2238, won=393, lost=321, faction="ALLIANCE", mr=2362, dr=0, dk=1 },
-		{ rank=599, name="Mcpb", realm="spineshatter", rating=2238, won=128, lost=95, faction="ALLIANCE", mr=2306, dr=0, dk=1 },
-		{ rank=603, name="Crankshãft", realm="spineshatter", rating=2237, won=142, lost=102, faction="ALLIANCE", mr=2294, dr=0, dk=1 },
-		{ rank=603, name="Elwarroo", realm="spineshatter", rating=2237, won=111, lost=89, faction="HORDE", mr=2334, dr=0, dk=1 },
-		{ rank=603, name="Mhugoku", realm="spineshatter", rating=2237, won=353, lost=316, faction="ALLIANCE", mr=2350, dr=0, dk=1 },
-		{ rank=606, name="Maltè", realm="spineshatter", rating=2236, won=45, lost=21, faction="HORDE", dr=0, dk=1 },
-		{ rank=606, name="Muarin", realm="spineshatter", rating=2236, won=121, lost=111, faction="HORDE", mr=2348, dr=0, dk=1 },
-		{ rank=606, name="Sheen", realm="spineshatter", rating=2236, won=88, lost=65, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=606, name="Veyny", realm="spineshatter", rating=2236, won=91, lost=66, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=610, name="Foxyo", realm="spineshatter", rating=2235, won=153, lost=109, faction="ALLIANCE", mr=2326, dr=0, dk=1 },
-		{ rank=610, name="Trafnovic", realm="spineshatter", rating=2235, won=161, lost=122, faction="HORDE", mr=2260, dr=0, dk=1 },
-		{ rank=612, name="Elor", realm="spineshatter", rating=2234, won=103, lost=81, faction="ALLIANCE", mr=2324, dr=0, dk=1 },
-		{ rank=612, name="Ilovejade", realm="spineshatter", rating=2234, won=685, lost=563, faction="ALLIANCE", mr=2516, dr=86, dk=-304 },
-		{ rank=612, name="Invinciblexx", realm="spineshatter", rating=2234, won=526, lost=439, faction="ALLIANCE", mr=2516, dr=86, dk=-304 },
-		{ rank=612, name="Molodenkov", realm="spineshatter", rating=2234, won=119, lost=109, faction="HORDE", mr=2326, dr=0, dk=1 },
-		{ rank=612, name="Rivah", realm="spineshatter", rating=2234, won=79, lost=51, faction="ALLIANCE", dr=0, dk=1 },
+		{ rank=597, name="Ilovejade", realm="spineshatter", rating=2240, won=687, lost=564, faction="ALLIANCE", mr=2516, dr=92, dk=-319 },
+		{ rank=598, name="Arhabi", realm="spineshatter", rating=2239, won=210, lost=190, faction="HORDE", mr=2325, dr=0, dk=3 },
+		{ rank=598, name="Lilorka", realm="spineshatter", rating=2239, won=380, lost=345, faction="ALLIANCE", mr=2410, dr=0, dk=3 },
+		{ rank=600, name="Abyzctrl", realm="spineshatter", rating=2238, won=171, lost=154, faction="HORDE", mr=2368, dr=-16, dk=58 },
+		{ rank=600, name="Jiñzy", realm="spineshatter", rating=2238, won=209, lost=154, faction="ALLIANCE", mr=2373, dr=0, dk=2 },
+		{ rank=600, name="Máelle", realm="spineshatter", rating=2238, won=393, lost=321, faction="ALLIANCE", mr=2362, dr=0, dk=2 },
+		{ rank=600, name="Mcpb", realm="spineshatter", rating=2238, won=128, lost=95, faction="ALLIANCE", mr=2306, dr=0, dk=2 },
+		{ rank=604, name="Crankshãft", realm="spineshatter", rating=2237, won=142, lost=102, faction="ALLIANCE", mr=2294, dr=0, dk=2 },
+		{ rank=604, name="Elwarroo", realm="spineshatter", rating=2237, won=111, lost=89, faction="HORDE", mr=2334, dr=0, dk=2 },
+		{ rank=604, name="Mhugoku", realm="spineshatter", rating=2237, won=353, lost=316, faction="ALLIANCE", mr=2350, dr=0, dk=2 },
+		{ rank=607, name="Maltè", realm="spineshatter", rating=2236, won=45, lost=21, faction="HORDE", dr=0, dk=2 },
+		{ rank=607, name="Muarin", realm="spineshatter", rating=2236, won=121, lost=111, faction="HORDE", mr=2348, dr=0, dk=2 },
+		{ rank=607, name="Sheen", realm="spineshatter", rating=2236, won=88, lost=65, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=607, name="Veyny", realm="spineshatter", rating=2236, won=91, lost=66, faction="ALLIANCE", dr=0, dk=2 },
+		{ rank=611, name="Foxyo", realm="spineshatter", rating=2235, won=153, lost=109, faction="ALLIANCE", mr=2326, dr=0, dk=2 },
+		{ rank=611, name="Trafnovic", realm="spineshatter", rating=2235, won=161, lost=122, faction="HORDE", mr=2260, dr=0, dk=2 },
+		{ rank=613, name="Elor", realm="spineshatter", rating=2234, won=103, lost=81, faction="ALLIANCE", mr=2324, dr=0, dk=2 },
+		{ rank=613, name="Invinciblexx", realm="spineshatter", rating=2234, won=526, lost=439, faction="ALLIANCE", mr=2516, dr=86, dk=-303 },
+		{ rank=613, name="Molodenkov", realm="spineshatter", rating=2234, won=119, lost=109, faction="HORDE", mr=2326, dr=0, dk=2 },
+		{ rank=613, name="Rivah", realm="spineshatter", rating=2234, won=79, lost=51, faction="ALLIANCE", dr=0, dk=2 },
 		{ rank=617, name="Dsmx", realm="spineshatter", rating=2233, won=188, lost=150, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=617, name="Emodsy", realm="spineshatter", rating=2233, won=969, lost=932, faction="HORDE", mr=2381, dr=0, dk=0 },
 		{ rank=617, name="Kremuel", realm="spineshatter", rating=2233, won=65, lost=41, faction="HORDE", mr=2245, dr=0, dk=0 },
