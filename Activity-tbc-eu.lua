@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798793958,
-	builtText = "2027-01-01 03:59 AM",
+	built = 1798797557,
+	builtText = "2027-01-01 04:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,28 +31,26 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Gougerx|spineshatter"] = { 10, 1, 13, 585 },
-			["Glf|spineshatter"] = { 2, 0, 8, 527 },
-			["Kugellblitz|spineshatter"] = { 1, 0, 4, 509 },
-			["Mblol|spineshatter"] = { 0, 1, -20, 666 },
-			["Mdmaxlockx|spineshatter"] = { 1, 0, 5, 556 },
-			["Notagainqt|spineshatter"] = { 0, 1, -17, 666 },
+			["Gougerx|spineshatter"] = { 10, 1, 13, 645 },
+			["Glf|spineshatter"] = { 2, 0, 8, 587 },
+			["Kugellblitz|spineshatter"] = { 1, 0, 4, 569 },
+			["Mdmaxlockx|spineshatter"] = { 1, 0, 5, 616 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 12, 5, 44, 666 },
-			["Guzimir|spineshatter"] = { 12, 4, 62, 1028 },
-			["Luxani|spineshatter"] = { 5, 7, -29, 1042 },
-			["Weavex|spineshatter"] = { 5, 7, -27, 987 },
-			["Gougerx|spineshatter"] = { 10, 1, 13, 585 },
-			["Nimmsi|thunderstrike"] = { 4, 6, -34, 1010 },
-			["Phukkhislife|thunderstrike"] = { 4, 6, -32, 1010 },
-			["Glf|spineshatter"] = { 2, 0, 8, 527 },
-			["Oînk|spineshatter"] = { 0, 2, -42, 1305 },
-			["Kugellblitz|spineshatter"] = { 1, 0, 4, 509 },
-			["Mdmaxlockx|spineshatter"] = { 1, 0, 5, 556 },
-			["Notagainqt|spineshatter"] = { 0, 1, -17, 666 },
+			["Mblol|spineshatter"] = { 12, 5, 44, 726 },
+			["Guzimir|spineshatter"] = { 12, 4, 62, 1088 },
+			["Luxani|spineshatter"] = { 5, 7, -29, 1102 },
+			["Weavex|spineshatter"] = { 5, 7, -27, 1047 },
+			["Gougerx|spineshatter"] = { 10, 1, 13, 645 },
+			["Nimmsi|thunderstrike"] = { 4, 6, -34, 1070 },
+			["Phukkhislife|thunderstrike"] = { 4, 6, -32, 1070 },
+			["Glf|spineshatter"] = { 2, 0, 8, 587 },
+			["Oînk|spineshatter"] = { 0, 2, -42, 1365 },
+			["Kugellblitz|spineshatter"] = { 1, 0, 4, 569 },
+			["Mdmaxlockx|spineshatter"] = { 1, 0, 5, 616 },
+			["Notagainqt|spineshatter"] = { 0, 1, -17, 726 },
 		},
 	},
 }
