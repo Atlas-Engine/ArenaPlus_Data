@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2027-01-01 05:59 AM.
+-- Region us, season 14, read 2027-01-01 06:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2027-01-01 05:59 AM",
-	checkedEpoch = 1798801168,
+	checked = "2027-01-01 06:59 AM",
+	checkedEpoch = 1798804769,
 	snapshot = "2027-01-01 09:14",
 
 	[1] = {  -- 2v2, 5001 places, down to rating 1134 -- the API stops here, short of the cutoff
@@ -3719,7 +3719,7 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=3669, name="Sugarich", realm="pagle", rating=1702, won=83, lost=105, faction="ALLIANCE", dr=0, dk=4 },
 		{ rank=3678, name="Binjito", realm="galakras", rating=1701, won=70, lost=63, faction="HORDE", dr=0, dk=4 },
 		{ rank=3678, name="Chambeazley", realm="pagle", rating=1701, won=24, lost=14, faction="ALLIANCE", dr=0, dk=4 },
-		{ rank=3678, name="Chotter", realm="pagle", rating=1701, won=163, lost=465, faction="ALLIANCE", mr=1768, dr=40, dk=-380 },
+		{ rank=3678, name="Chotter", realm="pagle", rating=1701, won=163, lost=467, faction="ALLIANCE", mr=1768, dr=40, dk=-380 },
 		{ rank=3678, name="Gutennacht", realm="pagle", rating=1701, won=62, lost=82, faction="ALLIANCE", mr=1722, dr=0, dk=4 },
 		{ rank=3678, name="Karthea", realm="raden", rating=1701, won=27, lost=41, faction="ALLIANCE", mr=1705, dr=0, dk=4 },
 		{ rank=3678, name="Legendqt", realm="raden", rating=1701, won=66, lost=79, faction="ALLIANCE", dr=0, dk=4 },
