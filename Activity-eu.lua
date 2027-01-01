@@ -20,34 +20,48 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798830022,
-	builtText = "2027-01-01 02:00 PM",
+	built = 1798833622,
+	builtText = "2027-01-01 03:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
+		[1] = {
+			["Derxibro|shekzeer"] = { 7, 1, 32, 13 },
+			["Тюбик|flamegor"] = { 1, 3, -4, 31 },
+		},
 	},
 	[3] = {  -- the last 3 hour(s)
+		[1] = {
+			["Derxibro|shekzeer"] = { 7, 1, 32, 13 },
+			["Тюбик|flamegor"] = { 1, 3, -4, 31 },
+		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Archïchouett|shekzeer"] = { 2, 2, 39, 229 },
-			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 228 },
-			["Вялыйхант|flamegor"] = { 2, 2, 22, 242 },
+			["Derxibro|shekzeer"] = { 7, 1, 32, 13 },
+			["Archïchouett|shekzeer"] = { 2, 2, 39, 289 },
+			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 288 },
+			["Вялыйхант|flamegor"] = { 2, 2, 22, 302 },
+			["Тюбик|flamegor"] = { 1, 3, -4, 31 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Archïchouett|shekzeer"] = { 2, 2, 39, 229 },
-			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 228 },
-			["Вялыйхант|flamegor"] = { 2, 2, 22, 242 },
+			["Derxibro|shekzeer"] = { 7, 1, 32, 13 },
+			["Archïchouett|shekzeer"] = { 2, 2, 39, 289 },
+			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 288 },
+			["Вялыйхант|flamegor"] = { 2, 2, 22, 302 },
+			["Тюбик|flamegor"] = { 1, 3, -4, 31 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Archïchouett|shekzeer"] = { 2, 2, 39, 229 },
-			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 228 },
-			["Вялыйхант|flamegor"] = { 2, 2, 22, 242 },
-			["Cavernicola|garalon"] = { 1, 0, 15, 1295 },
-			["Haølod|hoptallus"] = { 1, 0, 8, 1296 },
+			["Derxibro|shekzeer"] = { 7, 1, 32, 13 },
+			["Archïchouett|shekzeer"] = { 2, 2, 39, 289 },
+			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 288 },
+			["Вялыйхант|flamegor"] = { 2, 2, 22, 302 },
+			["Тюбик|flamegor"] = { 1, 3, -4, 31 },
+			["Cavernicola|garalon"] = { 1, 0, 15, 1355 },
+			["Haølod|hoptallus"] = { 1, 0, 8, 1356 },
 		},
 	},
 }
