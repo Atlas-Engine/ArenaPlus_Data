@@ -20,39 +20,35 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798761621,
-	builtText = "2026-12-31 07:00 PM",
+	built = 1798765222,
+	builtText = "2026-12-31 08:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
-		[1] = {
-			["Cavernicola|garalon"] = { 1, 0, 15, 155 },
-			["Haølod|hoptallus"] = { 1, 0, 8, 156 },
-		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Cavernicola|garalon"] = { 1, 0, 15, 155 },
-			["Haølod|hoptallus"] = { 1, 0, 8, 156 },
+			["Cavernicola|garalon"] = { 1, 0, 15, 215 },
+			["Haølod|hoptallus"] = { 1, 0, 8, 216 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Cavernicola|garalon"] = { 1, 0, 15, 155 },
-			["Haølod|hoptallus"] = { 1, 0, 8, 156 },
+			["Cavernicola|garalon"] = { 1, 0, 15, 215 },
+			["Haølod|hoptallus"] = { 1, 0, 8, 216 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 929 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 929 },
-			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 930 },
-			["Azn|shekzeer"] = { 11, 17, -94, 972 },
-			["Schaefchen|shekzeer"] = { 12, 0, 82, 930 },
-			["Tail|razorfen"] = { 0, 6, -47, 972 },
-			["Cavernicola|garalon"] = { 1, 0, 15, 155 },
-			["Haølod|hoptallus"] = { 1, 0, 8, 156 },
+			["Dmforboost|garalon"] = { 17, 23, 14, 989 },
+			["Shoe|shekzeer"] = { 17, 23, 8, 989 },
+			["Mgrllmgrlrr|shekzeer"] = { 23, 11, 155, 990 },
+			["Azn|shekzeer"] = { 11, 17, -94, 1032 },
+			["Schaefchen|shekzeer"] = { 12, 0, 82, 990 },
+			["Tail|razorfen"] = { 0, 6, -47, 1032 },
+			["Cavernicola|garalon"] = { 1, 0, 15, 215 },
+			["Haølod|hoptallus"] = { 1, 0, 8, 216 },
 		},
 	},
 }
