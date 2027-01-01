@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["tbc-eu"] = {
-	built = 1798808356,
-	builtText = "2027-01-01 07:59 AM",
+	built = 1798811959,
+	builtText = "2027-01-01 08:59 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -33,17 +33,17 @@ ns.ACTIVITY_BY_REGION["tbc-eu"] = {
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Mblol|spineshatter"] = { 12, 5, 44, 906 },
-			["Guzimir|spineshatter"] = { 12, 4, 62, 1268 },
-			["Luxani|spineshatter"] = { 5, 7, -29, 1282 },
-			["Weavex|spineshatter"] = { 5, 7, -27, 1227 },
-			["Gougerx|spineshatter"] = { 10, 1, 13, 825 },
-			["Nimmsi|thunderstrike"] = { 4, 6, -34, 1250 },
-			["Phukkhislife|thunderstrike"] = { 4, 6, -32, 1250 },
-			["Glf|spineshatter"] = { 2, 0, 8, 767 },
-			["Kugellblitz|spineshatter"] = { 1, 0, 4, 749 },
-			["Mdmaxlockx|spineshatter"] = { 1, 0, 5, 796 },
-			["Notagainqt|spineshatter"] = { 0, 1, -17, 906 },
+			["Mblol|spineshatter"] = { 12, 5, 44, 966 },
+			["Guzimir|spineshatter"] = { 12, 4, 62, 1328 },
+			["Luxani|spineshatter"] = { 5, 7, -29, 1342 },
+			["Weavex|spineshatter"] = { 5, 7, -27, 1287 },
+			["Gougerx|spineshatter"] = { 10, 1, 13, 885 },
+			["Nimmsi|thunderstrike"] = { 4, 6, -34, 1310 },
+			["Phukkhislife|thunderstrike"] = { 4, 6, -32, 1310 },
+			["Glf|spineshatter"] = { 2, 0, 8, 827 },
+			["Kugellblitz|spineshatter"] = { 1, 0, 4, 809 },
+			["Mdmaxlockx|spineshatter"] = { 1, 0, 5, 856 },
+			["Notagainqt|spineshatter"] = { 0, 1, -17, 966 },
 		},
 	},
 }
