@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5200 characters, read 2027-01-01 02:59 AM.
+-- Region us, 5200 characters, read 2027-01-01 03:59 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6602,7 +6602,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["fongula-pagle"]=7,
 	["fontainesdc-arugal-au"]=4,
 	["fooksumbody-pagle"]=13,
-	["forbes-pagle"]=10,
+	["forbes-pagle"]=4,
 	["förbin-raden"]=16,
 	["forever-pagle"]=21,
 	["forgotoshift-pagle"]=5,
@@ -8132,7 +8132,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["nápalm-pagle"]=20,
 	["napigmalvin-raden"]=4,
 	["naples-raden"]=16,
-	["nardine-galakras"]=14,
+	["nardine-galakras"]=29,
 	["nargussy-pagle"]=9,
 	["narni-immerseus"]=9,
 	["nasaric-lei-shen"]=3,
@@ -9650,7 +9650,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["totemhub-galakras"]=15,
 	["totemicoo-nazgrim"]=19,
 	["totemposter-pagle"]=15,
-	["totemzz-immerseus"]=22,
+	["totemzz-immerseus"]=19,
 	["touchmywañd-nazgrim"]=1,
 	["toughstuff-raden"]=7,
 	["tøxic-nazgrim"]=29,
@@ -9666,7 +9666,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["trapaholic-raden"]=3,
 	["trapandcrit-pagle"]=3,
 	["trapbot-raden"]=3,
-	["trapfiendx-raden"]=18,
+	["trapfiendx-raden"]=3,
 	["traplauncher-pagle"]=3,
 	["trapreckly-raden"]=3,
 	["träps-pagle"]=3,

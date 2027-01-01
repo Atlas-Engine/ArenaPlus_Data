@@ -20,8 +20,8 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798790420,
-	builtText = "2027-01-01 03:00 AM",
+	built = 1798794024,
+	builtText = "2027-01-01 04:00 AM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
@@ -31,18 +31,14 @@ ns.ACTIVITY_BY_REGION["eu"] = {
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Cavernicola|garalon"] = { 1, 0, 15, 635 },
-			["Haølod|hoptallus"] = { 1, 0, 8, 636 },
+			["Cavernicola|garalon"] = { 1, 0, 15, 695 },
+			["Haølod|hoptallus"] = { 1, 0, 8, 696 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Dmforboost|garalon"] = { 17, 23, 14, 1409 },
-			["Shoe|shekzeer"] = { 17, 23, 8, 1409 },
-			["Mgrllmgrlrr|shekzeer"] = { 8, 0, 86, 1410 },
-			["Schaefchen|shekzeer"] = { 8, 0, 54, 1410 },
-			["Cavernicola|garalon"] = { 1, 0, 15, 635 },
-			["Haølod|hoptallus"] = { 1, 0, 8, 636 },
+			["Cavernicola|garalon"] = { 1, 0, 15, 695 },
+			["Haølod|hoptallus"] = { 1, 0, 8, 696 },
 		},
 	},
 }

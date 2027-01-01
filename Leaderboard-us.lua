@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region us, season 14, read 2027-01-01 02:59 AM.
+-- Region us, season 14, read 2027-01-01 03:59 AM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -35,8 +35,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["us"] = {
 	region  = "us",
-	checked = "2027-01-01 02:59 AM",
-	checkedEpoch = 1798790369,
+	checked = "2027-01-01 03:59 AM",
+	checkedEpoch = 1798793968,
 	snapshot = "2027-01-01 06:14",
 
 	[1] = {  -- 2v2, 5002 places, down to rating 1134 -- the API stops here, short of the cutoff
@@ -346,13 +346,13 @@ ns.LEADERBOARD_BY_REGION["us"] = {
 		{ rank=304, name="Sloomi", realm="pagle", rating=2387, won=498, lost=442, faction="ALLIANCE", dr=0, dk=9 },
 		{ rank=305, name="Richard", realm="raden", rating=2385, won=72, lost=59, faction="ALLIANCE", dr=0, dk=8 },
 		{ rank=306, name="Babycool", realm="raden", rating=2383, won=119, lost=83, faction="ALLIANCE", dr=0, dk=8 },
-		{ rank=307, name="Codiplay", realm="pagle", rating=2382, won=158, lost=142, faction="ALLIANCE", mr=2397, dr=0, dk=8 },
-		{ rank=307, name="Mekimeij", realm="raden", rating=2382, won=88, lost=39, faction="ALLIANCE", dr=7, dk=1 },
-		{ rank=309, name="Ashkaash", realm="raden", rating=2379, won=162, lost=130, faction="ALLIANCE", mr=2391, dr=0, dk=9 },
-		{ rank=309, name="Evilchicken", realm="raden", rating=2379, won=175, lost=141, faction="ALLIANCE", dr=0, dk=9 },
-		{ rank=309, name="Skésh", realm="raden", rating=2379, won=116, lost=95, faction="ALLIANCE", mr=2478, dr=0, dk=9 },
-		{ rank=312, name="Bistwo", realm="pagle", rating=2378, won=110, lost=81, faction="ALLIANCE", dr=0, dk=9 },
-		{ rank=312, name="Forbes", realm="pagle", rating=2378, won=174, lost=161, faction="HORDE", mr=2381, dr=36, dk=-52 },
+		{ rank=306, name="Forbes", realm="pagle", rating=2383, won=175, lost=161, faction="HORDE", dr=41, dk=-58 },
+		{ rank=308, name="Codiplay", realm="pagle", rating=2382, won=158, lost=142, faction="ALLIANCE", mr=2397, dr=0, dk=9 },
+		{ rank=308, name="Mekimeij", realm="raden", rating=2382, won=88, lost=39, faction="ALLIANCE", dr=7, dk=2 },
+		{ rank=310, name="Ashkaash", realm="raden", rating=2379, won=162, lost=130, faction="ALLIANCE", mr=2391, dr=0, dk=10 },
+		{ rank=310, name="Evilchicken", realm="raden", rating=2379, won=175, lost=141, faction="ALLIANCE", dr=0, dk=10 },
+		{ rank=310, name="Skésh", realm="raden", rating=2379, won=116, lost=95, faction="ALLIANCE", mr=2478, dr=0, dk=10 },
+		{ rank=313, name="Bistwo", realm="pagle", rating=2378, won=110, lost=81, faction="ALLIANCE", dr=0, dk=10 },
 		{ rank=314, name="Nanslayer", realm="raden", rating=2377, won=75, lost=59, faction="ALLIANCE", dr=0, dk=10 },
 		{ rank=315, name="Nalx", realm="raden", rating=2376, won=67, lost=48, faction="ALLIANCE", dr=0, dk=10 },
 		{ rank=316, name="Smokinweedle", realm="raden", rating=2375, won=243, lost=220, faction="ALLIANCE", mr=2461, dr=0, dk=10 },
