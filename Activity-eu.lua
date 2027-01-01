@@ -20,39 +20,38 @@ local ns = ArenaPlusData
 ns.ACTIVITY_BY_REGION = ns.ACTIVITY_BY_REGION or {}
 
 ns.ACTIVITY_BY_REGION["eu"] = {
-	built = 1798822821,
-	builtText = "2027-01-01 12:00 PM",
+	built = 1798826420,
+	builtText = "2027-01-01 01:00 PM",
 	windows = { 1, 3, 6, 12, 24 },
 	[1] = {  -- the last 1 hour(s)
 	},
 	[3] = {  -- the last 3 hour(s)
 		[1] = {
-			["Archïchouett|shekzeer"] = { 2, 2, 39, 109 },
-			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 108 },
-			["Вялыйхант|flamegor"] = { 2, 2, 22, 122 },
+			["Archïchouett|shekzeer"] = { 2, 2, 39, 169 },
+			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 168 },
 		},
 	},
 	[6] = {  -- the last 6 hour(s)
 		[1] = {
-			["Archïchouett|shekzeer"] = { 2, 2, 39, 109 },
-			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 108 },
-			["Вялыйхант|flamegor"] = { 2, 2, 22, 122 },
+			["Archïchouett|shekzeer"] = { 2, 2, 39, 169 },
+			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 168 },
+			["Вялыйхант|flamegor"] = { 2, 2, 22, 182 },
 		},
 	},
 	[12] = {  -- the last 12 hour(s)
 		[1] = {
-			["Archïchouett|shekzeer"] = { 2, 2, 39, 109 },
-			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 108 },
-			["Вялыйхант|flamegor"] = { 2, 2, 22, 122 },
+			["Archïchouett|shekzeer"] = { 2, 2, 39, 169 },
+			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 168 },
+			["Вялыйхант|flamegor"] = { 2, 2, 22, 182 },
 		},
 	},
 	[24] = {  -- the last 24 hour(s)
 		[1] = {
-			["Archïchouett|shekzeer"] = { 2, 2, 39, 109 },
-			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 108 },
-			["Вялыйхант|flamegor"] = { 2, 2, 22, 122 },
-			["Cavernicola|garalon"] = { 1, 0, 15, 1175 },
-			["Haølod|hoptallus"] = { 1, 0, 8, 1176 },
+			["Archïchouett|shekzeer"] = { 2, 2, 39, 169 },
+			["Kîdneyshot|shekzeer"] = { 2, 2, 39, 168 },
+			["Вялыйхант|flamegor"] = { 2, 2, 22, 182 },
+			["Cavernicola|garalon"] = { 1, 0, 15, 1235 },
+			["Haølod|hoptallus"] = { 1, 0, 8, 1236 },
 		},
 	},
 }

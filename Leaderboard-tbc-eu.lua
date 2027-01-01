@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-eu, season 3, read 2027-01-01 11:58 AM.
+-- Region tbc-eu, season 3, read 2027-01-01 12:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,9 +32,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 	region  = "tbc-eu",
-	checked = "2027-01-01 11:58 AM",
-	checkedEpoch = 1798822738,
-	snapshot = "2027-01-01 14:14",
+	checked = "2027-01-01 12:58 PM",
+	checkedEpoch = 1798826337,
+	snapshot = "2027-01-01 17:14",
 
 	[1] = {  -- 2v2, 5016 places, down to rating 1474 -- the API stops here, short of the cutoff
 		{ rank=1, name="Beryboss", realm="spineshatter", rating=2741, won=113, lost=39, faction="HORDE", mr=2744, dr=0, dk=0 },
@@ -535,30 +535,30 @@ ns.LEADERBOARD_BY_REGION["tbc-eu"] = {
 		{ rank=495, name="Jessmanager", realm="spineshatter", rating=2268, won=150, lost=116, faction="ALLIANCE", mr=2298, dr=0, dk=0 },
 		{ rank=495, name="Jesstixk", realm="spineshatter", rating=2268, won=141, lost=115, faction="ALLIANCE", mr=2297, dr=0, dk=0 },
 		{ rank=495, name="Lootmanager", realm="spineshatter", rating=2268, won=125, lost=107, faction="HORDE", dr=0, dk=0 },
+		{ rank=495, name="Maviax", realm="spineshatter", rating=2268, won=97, lost=67, faction="ALLIANCE", dr=8, dk=-21 },
 		{ rank=495, name="Pînnen", realm="thunderstrike", rating=2268, won=249, lost=216, faction="HORDE", dr=0, dk=0 },
+		{ rank=495, name="Pipøup", realm="spineshatter", rating=2268, won=101, lost=69, faction="ALLIANCE", dr=8, dk=-21 },
 		{ rank=495, name="Predatorcxd", realm="spineshatter", rating=2268, won=100, lost=71, faction="HORDE", dr=0, dk=0 },
-		{ rank=501, name="Norrort", realm="thunderstrike", rating=2267, won=265, lost=234, faction="HORDE", dr=0, dk=1 },
-		{ rank=502, name="Madnessxo", realm="spineshatter", rating=2266, won=195, lost=168, faction="ALLIANCE", mr=2290, dr=0, dk=1 },
-		{ rank=503, name="Dairyleadunk", realm="spineshatter", rating=2265, won=244, lost=151, faction="HORDE", mr=2388, dr=0, dk=1 },
-		{ rank=503, name="Metahslayer", realm="spineshatter", rating=2265, won=131, lost=102, faction="HORDE", mr=2467, dr=0, dk=1 },
-		{ rank=505, name="Manbearcatx", realm="spineshatter", rating=2264, won=105, lost=80, faction="ALLIANCE", mr=2268, dr=0, dk=1 },
-		{ rank=505, name="Naëzam", realm="spineshatter", rating=2264, won=126, lost=108, faction="HORDE", mr=2304, dr=0, dk=1 },
-		{ rank=505, name="Smârips", realm="spineshatter", rating=2264, won=522, lost=483, faction="HORDE", mr=2319, dr=0, dk=1 },
-		{ rank=505, name="Supermarius", realm="spineshatter", rating=2264, won=102, lost=77, faction="ALLIANCE", mr=2268, dr=0, dk=1 },
-		{ rank=505, name="Xnatry", realm="spineshatter", rating=2264, won=977, lost=866, faction="ALLIANCE", mr=2396, dr=0, dk=1 },
-		{ rank=510, name="Bobjim", realm="spineshatter", rating=2262, won=63, lost=31, faction="HORDE", dr=0, dk=1 },
-		{ rank=510, name="Drätx", realm="spineshatter", rating=2262, won=112, lost=88, faction="HORDE", mr=2379, dr=0, dk=1 },
-		{ rank=510, name="Iixxqt", realm="spineshatter", rating=2262, won=154, lost=128, faction="HORDE", dr=0, dk=1 },
-		{ rank=510, name="Thedisease", realm="spineshatter", rating=2262, won=104, lost=75, faction="HORDE", mr=2355, dr=0, dk=1 },
-		{ rank=514, name="Djmøngøbøngø", realm="spineshatter", rating=2261, won=75, lost=58, faction="HORDE", mr=2281, dr=0, dk=1 },
-		{ rank=514, name="Revinder", realm="spineshatter", rating=2261, won=73, lost=54, faction="HORDE", dr=0, dk=1 },
-		{ rank=514, name="Thanora", realm="spineshatter", rating=2261, won=180, lost=122, faction="HORDE", mr=2315, dr=0, dk=1 },
-		{ rank=517, name="Bashieq", realm="spineshatter", rating=2260, won=73, lost=55, faction="HORDE", dr=0, dk=1 },
-		{ rank=517, name="Drainèr", realm="spineshatter", rating=2260, won=811, lost=727, faction="ALLIANCE", mr=2347, dr=0, dk=1 },
-		{ rank=517, name="Fatflop", realm="spineshatter", rating=2260, won=73, lost=55, faction="HORDE", dr=0, dk=1 },
-		{ rank=517, name="Maviax", realm="spineshatter", rating=2260, won=96, lost=67, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=517, name="Pipøup", realm="spineshatter", rating=2260, won=100, lost=69, faction="ALLIANCE", dr=0, dk=1 },
-		{ rank=517, name="Saizax", realm="spineshatter", rating=2260, won=176, lost=114, faction="HORDE", mr=2277, dr=0, dk=1 },
+		{ rank=503, name="Norrort", realm="thunderstrike", rating=2267, won=265, lost=234, faction="HORDE", dr=0, dk=3 },
+		{ rank=504, name="Madnessxo", realm="spineshatter", rating=2266, won=195, lost=168, faction="ALLIANCE", mr=2290, dr=0, dk=3 },
+		{ rank=505, name="Dairyleadunk", realm="spineshatter", rating=2265, won=244, lost=151, faction="HORDE", mr=2388, dr=0, dk=3 },
+		{ rank=505, name="Metahslayer", realm="spineshatter", rating=2265, won=131, lost=102, faction="HORDE", mr=2467, dr=0, dk=3 },
+		{ rank=507, name="Manbearcatx", realm="spineshatter", rating=2264, won=105, lost=80, faction="ALLIANCE", mr=2268, dr=0, dk=3 },
+		{ rank=507, name="Naëzam", realm="spineshatter", rating=2264, won=126, lost=108, faction="HORDE", mr=2304, dr=0, dk=3 },
+		{ rank=507, name="Smârips", realm="spineshatter", rating=2264, won=522, lost=483, faction="HORDE", mr=2319, dr=0, dk=3 },
+		{ rank=507, name="Supermarius", realm="spineshatter", rating=2264, won=102, lost=77, faction="ALLIANCE", mr=2268, dr=0, dk=3 },
+		{ rank=507, name="Xnatry", realm="spineshatter", rating=2264, won=977, lost=866, faction="ALLIANCE", mr=2396, dr=0, dk=3 },
+		{ rank=512, name="Bobjim", realm="spineshatter", rating=2262, won=63, lost=31, faction="HORDE", dr=0, dk=3 },
+		{ rank=512, name="Drätx", realm="spineshatter", rating=2262, won=112, lost=88, faction="HORDE", mr=2379, dr=0, dk=3 },
+		{ rank=512, name="Iixxqt", realm="spineshatter", rating=2262, won=154, lost=128, faction="HORDE", dr=0, dk=3 },
+		{ rank=512, name="Thedisease", realm="spineshatter", rating=2262, won=104, lost=75, faction="HORDE", mr=2355, dr=0, dk=3 },
+		{ rank=516, name="Djmøngøbøngø", realm="spineshatter", rating=2261, won=75, lost=58, faction="HORDE", mr=2281, dr=0, dk=3 },
+		{ rank=516, name="Revinder", realm="spineshatter", rating=2261, won=73, lost=54, faction="HORDE", dr=0, dk=3 },
+		{ rank=516, name="Thanora", realm="spineshatter", rating=2261, won=180, lost=122, faction="HORDE", mr=2315, dr=0, dk=3 },
+		{ rank=519, name="Bashieq", realm="spineshatter", rating=2260, won=73, lost=55, faction="HORDE", dr=0, dk=3 },
+		{ rank=519, name="Drainèr", realm="spineshatter", rating=2260, won=811, lost=727, faction="ALLIANCE", mr=2347, dr=0, dk=3 },
+		{ rank=519, name="Fatflop", realm="spineshatter", rating=2260, won=73, lost=55, faction="HORDE", dr=0, dk=3 },
+		{ rank=519, name="Saizax", realm="spineshatter", rating=2260, won=176, lost=114, faction="HORDE", mr=2277, dr=0, dk=3 },
 		{ rank=523, name="Catice", realm="spineshatter", rating=2259, won=159, lost=125, faction="HORDE", mr=2320, dr=0, dk=0 },
 		{ rank=523, name="Døbrich", realm="spineshatter", rating=2259, won=81, lost=63, faction="HORDE", dr=0, dk=0 },
 		{ rank=523, name="Karlaninho", realm="spineshatter", rating=2259, won=123, lost=92, faction="HORDE", mr=2368, dr=0, dk=0 },
