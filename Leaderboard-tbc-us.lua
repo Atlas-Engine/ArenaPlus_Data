@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region tbc-us, season 3, read 2026-12-31 10:58 PM.
+-- Region tbc-us, season 3, read 2026-12-31 11:58 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -32,8 +32,8 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 	region  = "tbc-us",
-	checked = "2026-12-31 10:58 PM",
-	checkedEpoch = 1798775895,
+	checked = "2026-12-31 11:58 PM",
+	checkedEpoch = 1798779495,
 	snapshot = "2027-01-01 03:19",
 
 	[1] = {  -- 2v2, 5003 places, down to rating 1486 -- the API stops here, short of the cutoff
@@ -92,9 +92,9 @@ ns.LEADERBOARD_BY_REGION["tbc-us"] = {
 		{ rank=53, name="Notpants", realm="nightslayer", rating=2400, won=408, lost=300, faction="ALLIANCE", mr=2412, dr=0, dk=0 },
 		{ rank=53, name="Petiteteen", realm="nightslayer", rating=2400, won=466, lost=318, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=55, name="Lokapp", realm="nightslayer", rating=2397, won=67, lost=28, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=56, name="Creationz", realm="nightslayer", rating=2396, won=181, lost=125, faction="HORDE", dr=0, dk=0 },
-		{ rank=56, name="Kayotics", realm="nightslayer", rating=2396, won=120, lost=47, faction="ALLIANCE", mr=2449, dr=0, dk=0 },
-		{ rank=58, name="Mägèbrø", realm="nightslayer", rating=2394, won=98, lost=46, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=55, name="Mägèbrø", realm="nightslayer", rating=2397, won=99, lost=46, faction="ALLIANCE", dr=3, dk=-3 },
+		{ rank=57, name="Creationz", realm="nightslayer", rating=2396, won=181, lost=125, faction="HORDE", dr=0, dk=1 },
+		{ rank=57, name="Kayotics", realm="nightslayer", rating=2396, won=120, lost=47, faction="ALLIANCE", mr=2449, dr=0, dk=1 },
 		{ rank=59, name="Ïxïxïxïx", realm="nightslayer", rating=2393, won=149, lost=110, faction="HORDE", mr=2441, dr=0, dk=0 },
 		{ rank=59, name="Prettyirl", realm="nightslayer", rating=2393, won=381, lost=358, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=59, name="Swácked", realm="nightslayer", rating=2393, won=73, lost=38, faction="HORDE", mr=2414, dr=0, dk=0 },
