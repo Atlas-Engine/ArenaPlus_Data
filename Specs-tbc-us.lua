@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9347 characters, read 2027-01-02 03:58 AM.
+-- Region tbc-us, 9346 characters, read 2027-01-02 04:58 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -1228,7 +1228,6 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["caía-nightslayer"]=101,
 	["cainsmark-nightslayer"]=51,
 	["cajin-nightslayer"]=20,
-	["cakæter-dreamscythe"]=11,
 	["cakesandwich-nightslayer"]=50,
 	["calandre-nightslayer"]=111,
 	["caleros-nightslayer"]=50,
@@ -10480,7 +10479,6 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["caía-nightslayer"]=21,
 	["cainsmark-nightslayer"]=1,
 	["cajin-nightslayer"]=24,
-	["cakæter-dreamscythe"]=23,
 	["cakesandwich-nightslayer"]=1,
 	["calandre-nightslayer"]=19,
 	["caleros-nightslayer"]=1,
@@ -15619,7 +15617,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["proxzz-nightslayer"]=13,
 	["pryydrom-nightslayer"]=13,
 	["psilocin-nightslayer"]=7,
-	["psilocybé-nightslayer"]=21,
+	["psilocybé-nightslayer"]=17,
 	["pssman-nightslayer"]=7,
 	["psychoz-nightslayer"]=13,
 	["psyclonéd-nightslayer"]=7,
