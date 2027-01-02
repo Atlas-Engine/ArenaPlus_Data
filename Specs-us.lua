@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5198 characters, read 2027-01-01 06:59 PM.
+-- Region us, 5199 characters, read 2027-01-01 07:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -4473,6 +4473,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["totemicoo-nazgrim"]=21,
 	["totemposter-pagle"]=80,
 	["totemzz-immerseus"]=30,
+	["touchmethere-raden"]=11,
 	["touchmywañd-nazgrim"]=80,
 	["toughstuff-raden"]=10,
 	["tøxic-nazgrim"]=11,
@@ -9648,6 +9649,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["totemicoo-nazgrim"]=19,
 	["totemposter-pagle"]=15,
 	["totemzz-immerseus"]=19,
+	["touchmethere-raden"]=2,
 	["touchmywañd-nazgrim"]=1,
 	["toughstuff-raden"]=7,
 	["tøxic-nazgrim"]=29,
