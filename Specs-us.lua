@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5201 characters, read 2027-01-02 12:59 AM.
+-- Region us, 5203 characters, read 2027-01-02 01:54 AM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -212,6 +212,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["ancient-raden"]=41,
 	["andreiaa-pagle"]=11,
 	["anêl-pagle"]=50,
+	["angrycubanx-raden"]=11,
 	["anielynnai-pagle"]=11,
 	["anihalator-pagle"]=10,
 	["anikdote-raden"]=11,
@@ -746,6 +747,7 @@ ns.LOOKS_BY_REGION["us"] = {
 	["cdioxide-raden"]=111,
 	["cdioxidez-pagle"]=110,
 	["ceejadin-pagle"]=30,
+	["cehl-pagle"]=100,
 	["celay-galakras"]=41,
 	["celyb-raden"]=10,
 	["cerrith-pagle"]=11,
@@ -5038,7 +5040,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["abruaz-raden"]=1,
 	["absofoo-pagle"]=4,
 	["absolutelyx-pagle"]=29,
-	["absolutzero-nazgrim"]=11,
+	["absolutzero-nazgrim"]=1,
 	["absopally-pagle"]=2,
 	["abusivekitty-galakras"]=12,
 	["academics-raden"]=15,
@@ -5163,6 +5165,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["ancient-raden"]=9,
 	["andreiaa-pagle"]=6,
 	["anêl-pagle"]=21,
+	["angrycubanx-raden"]=2,
 	["anielynnai-pagle"]=2,
 	["anihalator-pagle"]=26,
 	["anikdote-raden"]=16,
@@ -5731,6 +5734,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["cdioxide-raden"]=19,
 	["cdioxidez-pagle"]=19,
 	["ceejadin-pagle"]=2,
+	["cehl-pagle"]=25,
 	["celay-galakras"]=5,
 	["celyb-raden"]=3,
 	["cerrith-pagle"]=6,
