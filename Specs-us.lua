@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region us, 5199 characters, read 2027-01-01 08:59 PM.
+-- Region us, 5199 characters, read 2027-01-01 09:59 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -6680,7 +6680,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["galaxysbtw-raden"]=7,
 	["galek-immerseus"]=22,
 	["galekk-immerseus"]=4,
-	["galey-galakras"]=23,
+	["galey-galakras"]=7,
 	["galica-immerseus"]=7,
 	["gallagher-raden"]=1,
 	["galletica-pagle"]=23,
@@ -7579,7 +7579,7 @@ ns.SPECS_BY_REGION["us"] = {
 	["lameclass-raden"]=7,
 	["lancelobber-raden"]=1,
 	["lanlex-raden"]=7,
-	["lapancha-pagle"]=5,
+	["lapancha-pagle"]=12,
 	["lapanchita-pagle"]=12,
 	["laporemeta-raden"]=5,
 	["laraçroft-raden"]=10,

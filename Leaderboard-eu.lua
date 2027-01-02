@@ -18,7 +18,7 @@ local ns = ArenaPlusData
 --
 -- No class or spec: the leaderboard endpoint carries neither.
 --
--- Region eu, season 14, read 2027-01-01 09:00 PM.
+-- Region eu, season 14, read 2027-01-01 10:00 PM.
 -- Realm display names, because the ladder only carries slugs and no rule
 -- turns one back into the other: raden is Ra-den, lei-shen is Lei Shen and
 -- arugal-au is Arugal (AU). Read from Blizzard's realm index; a slug with no
@@ -34,9 +34,9 @@ ns.LEADERBOARD_BY_REGION = ns.LEADERBOARD_BY_REGION or {}
 
 ns.LEADERBOARD_BY_REGION["eu"] = {
 	region  = "eu",
-	checked = "2027-01-01 09:00 PM",
-	checkedEpoch = 1798855207,
-	snapshot = "2027-01-01 23:15",
+	checked = "2027-01-01 10:00 PM",
+	checkedEpoch = 1798858806,
+	snapshot = "2027-01-02 02:15",
 
 	[1] = {  -- 2v2, 5000 places, down to rating 1047 -- the API stops here, short of the cutoff
 		{ rank=1, name="Satånaz", realm="shekzeer", rating=2949, won=192, lost=38, faction="ALLIANCE", dr=0, dk=0 },
@@ -394,15 +394,15 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=350, name="Sofear", realm="everlook", rating=2403, won=188, lost=165, faction="ALLIANCE", mr=2531, dr=0, dk=0 },
 		{ rank=354, name="Clý", realm="shekzeer", rating=2402, won=68, lost=35, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=354, name="Hadupriest", realm="shekzeer", rating=2402, won=324, lost=277, faction="ALLIANCE", mr=2431, dr=0, dk=0 },
-		{ rank=356, name="Knouckouds", realm="auberdine", rating=2401, won=159, lost=152, faction="HORDE", mr=2407, dr=0, dk=0 },
-		{ rank=357, name="Siqu", realm="shekzeer", rating=2400, won=87, lost=59, faction="ALLIANCE", mr=2407, dr=0, dk=0 },
-		{ rank=358, name="Neatø", realm="shekzeer", rating=2399, won=82, lost=53, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=359, name="Heallnah", realm="shekzeer", rating=2398, won=96, lost=81, faction="ALLIANCE", mr=2439, dr=0, dk=0 },
-		{ rank=360, name="Zabir", realm="everlook", rating=2396, won=180, lost=156, faction="ALLIANCE", mr=2413, dr=0, dk=0 },
-		{ rank=360, name="Санекэ", realm="flamegor", rating=2396, won=122, lost=112, faction="ALLIANCE", mr=2403, dr=0, dk=0 },
-		{ rank=362, name="Maaxxpriest", realm="shekzeer", rating=2395, won=97, lost=46, faction="ALLIANCE", mr=2414, dr=0, dk=0 },
-		{ rank=363, name="Polynesia", realm="shekzeer", rating=2394, won=77, lost=56, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=363, name="Woodsboro", realm="auberdine", rating=2394, won=161, lost=154, faction="HORDE", mr=2407, dr=0, dk=0 },
+		{ rank=356, name="Siqu", realm="shekzeer", rating=2400, won=87, lost=59, faction="ALLIANCE", mr=2407, dr=0, dk=-1 },
+		{ rank=357, name="Neatø", realm="shekzeer", rating=2399, won=82, lost=53, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=358, name="Heallnah", realm="shekzeer", rating=2398, won=96, lost=81, faction="ALLIANCE", mr=2439, dr=0, dk=-1 },
+		{ rank=359, name="Zabir", realm="everlook", rating=2396, won=180, lost=156, faction="ALLIANCE", mr=2413, dr=0, dk=-1 },
+		{ rank=359, name="Санекэ", realm="flamegor", rating=2396, won=122, lost=112, faction="ALLIANCE", mr=2403, dr=0, dk=-1 },
+		{ rank=361, name="Maaxxpriest", realm="shekzeer", rating=2395, won=97, lost=46, faction="ALLIANCE", mr=2414, dr=0, dk=-1 },
+		{ rank=362, name="Knouckouds", realm="auberdine", rating=2394, won=161, lost=154, faction="HORDE", mr=2407, dr=-7, dk=6 },
+		{ rank=362, name="Polynesia", realm="shekzeer", rating=2394, won=77, lost=56, faction="ALLIANCE", dr=0, dk=-1 },
+		{ rank=362, name="Woodsboro", realm="auberdine", rating=2394, won=161, lost=154, faction="HORDE", mr=2407, dr=0, dk=-1 },
 		{ rank=365, name="Erzfeínd", realm="everlook", rating=2392, won=86, lost=57, faction="HORDE", mr=2418, dr=0, dk=0 },
 		{ rank=365, name="Topshotta", realm="everlook", rating=2392, won=136, lost=129, faction="ALLIANCE", mr=2461, dr=0, dk=0 },
 		{ rank=367, name="Pupsik", realm="shekzeer", rating=2391, won=62, lost=31, faction="ALLIANCE", dr=0, dk=0 },
@@ -1409,7 +1409,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=1364, name="Momeny", realm="norushen", rating=2097, won=172, lost=181, faction="HORDE", mr=2120, dr=0, dk=0 },
 		{ rank=1364, name="Матиасалегри", realm="flamegor", rating=2097, won=98, lost=87, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=1370, name="Necroticflow", realm="shekzeer", rating=2096, won=227, lost=196, faction="ALLIANCE", mr=2250, dr=0, dk=0 },
-		{ rank=1370, name="Nightstream", realm="hoptallus", rating=2096, won=182, lost=229, faction="ALLIANCE", dr=0, dk=0 },
+		{ rank=1370, name="Nightstream", realm="hoptallus", rating=2096, won=182, lost=235, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=1370, name="Rp", realm="shekzeer", rating=2096, won=177, lost=169, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=1370, name="Syrebrist", realm="shekzeer", rating=2096, won=100, lost=121, faction="ALLIANCE", mr=2133, dr=0, dk=0 },
 		{ rank=1374, name="Crucifiér", realm="norushen", rating=2095, won=58, lost=46, faction="HORDE", dr=0, dk=0 },
@@ -2574,7 +2574,7 @@ ns.LEADERBOARD_BY_REGION["eu"] = {
 		{ rank=2531, name="Meilev", realm="hoptallus", rating=1899, won=49, lost=67, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=2531, name="Runshtraps", realm="shekzeer", rating=1899, won=43, lost=34, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=2531, name="Xfree", realm="shekzeer", rating=1899, won=90, lost=86, faction="ALLIANCE", dr=0, dk=0 },
-		{ rank=2531, name="Zhili", realm="hoptallus", rating=1899, won=300, lost=405, faction="ALLIANCE", mr=1988, dr=0, dk=0 },
+		{ rank=2531, name="Zhili", realm="hoptallus", rating=1899, won=300, lost=407, faction="ALLIANCE", mr=1988, dr=0, dk=0 },
 		{ rank=2531, name="Тупыль", realm="flamegor", rating=1899, won=36, lost=29, faction="ALLIANCE", dr=0, dk=0 },
 		{ rank=2531, name="Чеплышка", realm="flamegor", rating=1899, won=79, lost=109, faction="HORDE", mr=1907, dr=0, dk=0 },
 		{ rank=2539, name="Bløfke", realm="shekzeer", rating=1898, won=32, lost=19, faction="ALLIANCE", dr=0, dk=0 },
