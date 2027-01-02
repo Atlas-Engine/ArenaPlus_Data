@@ -20,7 +20,7 @@ local ns = ArenaPlusData
 -- transferred or deleted -- is recorded as 0 rather than left out, so it is not
 -- asked about again and the addon can tell hidden from not-yet-known.
 --
--- Region tbc-us, 9347 characters, read 2027-01-01 10:58 PM.
+-- Region tbc-us, 9347 characters, read 2027-01-01 11:58 PM.
 -- Per region, and that is not tidiness.
 --
 -- Both regions build this list in the order they happen to meet each spec, so
@@ -3228,6 +3228,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["gothamcity-nightslayer"]=51,
 	["gothicgooner-nightslayer"]=20,
 	["gothmama-nightslayer"]=31,
+	["gothmoomygf-nightslayer"]=61,
 	["gotty-nightslayer"]=50,
 	["gottytoo-nightslayer"]=50,
 	["gottyy-nightslayer"]=60,
@@ -7321,6 +7322,7 @@ ns.LOOKS_BY_REGION["tbc-us"] = {
 	["skipbtw-nightslayer"]=81,
 	["skippa-nightslayer"]=61,
 	["skippaa-nightslayer"]=50,
+	["skitzomaxxed-nightslayer"]=30,
 	["skiwy-nightslayer"]=11,
 	["skix-nightslayer"]=51,
 	["skkarrface-nightslayer"]=60,
@@ -12504,7 +12506,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["gothamcity-nightslayer"]=5,
 	["gothicgooner-nightslayer"]=13,
 	["gothmama-nightslayer"]=1,
-	["gothmoomygf-nightslayer"]=0,
+	["gothmoomygf-nightslayer"]=24,
 	["gotty-nightslayer"]=6,
 	["gottytoo-nightslayer"]=5,
 	["gottyy-nightslayer"]=22,
@@ -12730,7 +12732,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["healobot-nightslayer"]=7,
 	["healqaida-nightslayer"]=1,
 	["healteamsix-nightslayer"]=1,
-	["healtheory-dreamscythe"]=1,
+	["healtheory-dreamscythe"]=14,
 	["healthls-nightslayer"]=11,
 	["healthz-nightslayer"]=1,
 	["heartwork-nightslayer"]=4,
@@ -16646,7 +16648,7 @@ ns.SPECS_BY_REGION["tbc-us"] = {
 	["skipbtw-nightslayer"]=24,
 	["skippa-nightslayer"]=22,
 	["skippaa-nightslayer"]=5,
-	["skitzomaxxed-nightslayer"]=0,
+	["skitzomaxxed-nightslayer"]=18,
 	["skiwy-nightslayer"]=5,
 	["skix-nightslayer"]=1,
 	["skkarrface-nightslayer"]=10,
